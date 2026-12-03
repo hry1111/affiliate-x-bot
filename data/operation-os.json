@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T18:00:59.501Z",
+  "generatedAt": "2026-12-03T21:59:19.827Z",
   "operationRules": {
     "path": "config/operation-rules.md",
     "status": "template"
@@ -11,236 +11,38 @@
   },
   "research": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-02T18:00:59.501Z",
-    "candidateDataGeneratedAt": "2026-12-02T18:00:59.437Z",
-    "rankingSnapshotGeneratedAt": "2026-12-02T18:00:59.437Z",
+    "generatedAt": "2026-12-03T21:59:19.827Z",
+    "candidateDataGeneratedAt": "2026-12-03T21:59:19.780Z",
+    "rankingSnapshotGeneratedAt": "2026-12-03T21:59:19.780Z",
     "opportunities": [
       {
-        "id": "research:2026-12-02:trend:daily-household:dyson:10002134",
-        "candidateId": "trend:daily-household:dyson:10002134",
-        "genre": "日用品・家事",
-        "target": "毎日の家事を少し楽にしたい人",
-        "candidateType": "research",
-        "selectionStatus": "確認待ち",
-        "offer": {
-          "provider": "rakuten",
-          "name": "【期間限定P10倍】 ダイソン Dyson V8 Slim Fluffy 掃除機 コードレス掃除機 dyson SV25SLM ダイソン公式 新品 ダイソン掃除機 スティック掃除機 コードレス サイクロン ハンディクリーナー ハンディ掃除機 掃除機ダイソン",
-          "price": 27980,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00s44m2.5dkfa9a2.g00s44m2.5dkfb79d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdyson%2F631031-01%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-          "shopName": "Dyson公式 楽天市場店",
-          "rank": 94,
-          "reviewCount": 27,
-          "reviewAverage": 4.48
-        },
-        "demandReason": [
-          "楽天ランキング94位を確認しました。",
-          "有効な季節テーマ「日用品・家事」に一致しています。",
-          "評価4.48、レビュー27件を確認しました。"
-        ],
-        "demandEvidence": [
-          {
-            "type": "楽天ランキング",
-            "source": "https://hb.afl.rakuten.co.jp/hgc/g00s44m2.5dkfa9a2.g00s44m2.5dkfb79d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdyson%2F631031-01%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-            "checkedAt": "2026-12-02T18:00:59.501Z",
-            "detail": "日用品・家事 / リアルタイムランキング 94位"
-          }
-        ],
-        "searchDemand": {
-          "monthlySearchVolume": null,
-          "status": "未取得",
-          "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
-        },
-        "relatedProducts": [
-          {
-            "id": "trend:daily-household:nene777:10000018",
-            "name": "掃除機 コードレス【楽天12連冠達成！吸引力完全進化110Kpa超強力!革新版グリーンLEDライト付＆60分連続稼働＆自立式&次世代LED液晶ディスプレイ】掃除機サイクロン式3段吸引力絡まないヘッド LED液晶ディスプレイ軽量低騒音伸縮パイプ HEPA多重濾過着脱式バッテリー3年保証",
-            "rank": 263
-          }
-        ],
-        "referenceArticles": [],
-        "topReasonAnalysis": [],
-        "structurePatterns": [],
-        "comparisonAxes": [],
-        "demandScore": {
-          "components": [
-            {
-              "name": "楽天ランキング",
-              "available": true,
-              "score": 21,
-              "max": 30,
-              "reason": "楽天ランキング94位を確認しました。"
-            },
-            {
-              "name": "季節一致度",
-              "available": true,
-              "score": 16,
-              "max": 25,
-              "reason": "有効な季節テーマ「日用品・家事」に一致しています。"
-            },
-            {
-              "name": "トレンド上昇",
-              "available": false,
-              "score": null,
-              "max": 20,
-              "reason": "前回比較できる順位履歴がありません。"
-            },
-            {
-              "name": "レビュー根拠",
-              "available": true,
-              "score": 5,
-              "max": 15,
-              "reason": "評価4.48、レビュー27件を確認しました。"
-            },
-            {
-              "name": "競合記事数",
-              "available": false,
-              "score": null,
-              "max": 10,
-              "reason": "競合記事数は未確認です。"
-            }
-          ],
-          "score": 42,
-          "max": 70,
-          "normalized": 60,
-          "priority": "中",
-          "confidence": "中"
-        },
-        "experience": {
-          "type": "none",
-          "experienceId": null,
-          "checkedAt": null
-        },
-        "articlePriority": "中",
-        "confidence": "中",
-        "checkedAt": "2026-12-02T18:00:59.501Z"
-      },
-      {
-        "id": "research:2026-12-02:trend:daily-household:nene777:10000018",
-        "candidateId": "trend:daily-household:nene777:10000018",
-        "genre": "日用品・家事",
-        "target": "毎日の家事を少し楽にしたい人",
-        "candidateType": "research",
-        "selectionStatus": "確認待ち",
-        "offer": {
-          "provider": "rakuten",
-          "name": "掃除機 コードレス【楽天12連冠達成！吸引力完全進化110Kpa超強力!革新版グリーンLEDライト付＆60分連続稼働＆自立式&次世代LED液晶ディスプレイ】掃除機サイクロン式3段吸引力絡まないヘッド LED液晶ディスプレイ軽量低騒音伸縮パイプ HEPA多重濾過着脱式バッテリー3年保証",
-          "price": 12980,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00upsp2.5dkfa34c.g00upsp2.5dkfb26c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnene777%2Fcompass1747365900%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-          "shopName": "NENE777楽天市場店",
-          "rank": 263,
-          "reviewCount": 5598,
-          "reviewAverage": 4.59
-        },
-        "demandReason": [
-          "楽天ランキング263位を確認しました。",
-          "有効な季節テーマ「日用品・家事」に一致しています。",
-          "評価4.59、レビュー5598件を確認しました。"
-        ],
-        "demandEvidence": [
-          {
-            "type": "楽天ランキング",
-            "source": "https://hb.afl.rakuten.co.jp/hgc/g00upsp2.5dkfa34c.g00upsp2.5dkfb26c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnene777%2Fcompass1747365900%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-            "checkedAt": "2026-12-02T18:00:59.501Z",
-            "detail": "日用品・家事 / リアルタイムランキング 263位"
-          }
-        ],
-        "searchDemand": {
-          "monthlySearchVolume": null,
-          "status": "未取得",
-          "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
-        },
-        "relatedProducts": [
-          {
-            "id": "trend:daily-household:dyson:10002134",
-            "name": "【期間限定P10倍】 ダイソン Dyson V8 Slim Fluffy 掃除機 コードレス掃除機 dyson SV25SLM ダイソン公式 新品 ダイソン掃除機 スティック掃除機 コードレス サイクロン ハンディクリーナー ハンディ掃除機 掃除機ダイソン",
-            "rank": 94
-          }
-        ],
-        "referenceArticles": [],
-        "topReasonAnalysis": [],
-        "structurePatterns": [],
-        "comparisonAxes": [],
-        "demandScore": {
-          "components": [
-            {
-              "name": "楽天ランキング",
-              "available": true,
-              "score": 4,
-              "max": 30,
-              "reason": "楽天ランキング263位を確認しました。"
-            },
-            {
-              "name": "季節一致度",
-              "available": true,
-              "score": 16,
-              "max": 25,
-              "reason": "有効な季節テーマ「日用品・家事」に一致しています。"
-            },
-            {
-              "name": "トレンド上昇",
-              "available": false,
-              "score": null,
-              "max": 20,
-              "reason": "前回比較できる順位履歴がありません。"
-            },
-            {
-              "name": "レビュー根拠",
-              "available": true,
-              "score": 14,
-              "max": 15,
-              "reason": "評価4.59、レビュー5598件を確認しました。"
-            },
-            {
-              "name": "競合記事数",
-              "available": false,
-              "score": null,
-              "max": 10,
-              "reason": "競合記事数は未確認です。"
-            }
-          ],
-          "score": 34,
-          "max": 70,
-          "normalized": 49,
-          "priority": "中",
-          "confidence": "中"
-        },
-        "experience": {
-          "type": "none",
-          "experienceId": null,
-          "checkedAt": null
-        },
-        "articlePriority": "中",
-        "confidence": "中",
-        "checkedAt": "2026-12-02T18:00:59.501Z"
-      },
-      {
-        "id": "research:2026-12-02:trend:kitchen:cuisinart-official:10000006",
-        "candidateId": "trend:kitchen:cuisinart-official:10000006",
+        "id": "research:2026-12-03:trend:kitchen:hotch-potch:10017531",
+        "candidateId": "trend:kitchen:hotch-potch:10017531",
         "genre": "キッチン・調理",
         "target": "料理や片付けを効率よくしたい人",
-        "candidateType": "discovery",
+        "candidateType": "research",
         "selectionStatus": "確認待ち",
         "offer": {
           "provider": "rakuten",
-          "name": "【Cuisinart公式ショップ】TOA-29SJ クイジナート ノンフライオーブントースター シルバー レシピブック 魚 ノンフライ 熱風調理 ヘルシー 揚げ直し ノンフライ調理 シンプル操作 スタイリッシュ【Cuisinart公式ショップ】",
-          "price": 15950,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00ucg62.5dkfa796.g00ucg62.5dkfb86c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcuisinart-official%2Ftoa29%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-          "shopName": "クイジナート　公式　楽天市場店",
-          "rank": 22,
-          "reviewCount": 542,
-          "reviewAverage": 4.58
+          "name": "◆楽天1位◆スープメーカー【豪華選べる特典】自動調理ポット【30レシピ付】レコルト recolte 自動調理ポット ブレンダー ミキサー 氷も砕ける フードプロセッサー スープ 豆乳 600ml 豆乳メーカー スムージーメーカー ポタージュ 離乳食 RSY-2【ポイント10倍】",
+          "price": 13200,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00pw1c2.5dkfab8f.g00pw1c2.5dkfbaf4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhotch-potch%2F00014257_cooking_pot%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "shopName": "ホッチポッチ自由が丘 WEB shop",
+          "rank": 110,
+          "reviewCount": 17800,
+          "reviewAverage": 4.69
         },
         "demandReason": [
-          "楽天ランキング22位を確認しました。",
+          "楽天ランキング110位を確認しました。",
           "有効な季節テーマ「キッチン・調理」に一致しています。",
-          "評価4.58、レビュー542件を確認しました。"
+          "評価4.69、レビュー17800件を確認しました。"
         ],
         "demandEvidence": [
           {
             "type": "楽天ランキング",
-            "source": "https://hb.afl.rakuten.co.jp/hgc/g00ucg62.5dkfa796.g00ucg62.5dkfb86c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcuisinart-official%2Ftoa29%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-            "checkedAt": "2026-12-02T18:00:59.501Z",
-            "detail": "キッチン・調理 / リアルタイムランキング 22位"
+            "source": "https://hb.afl.rakuten.co.jp/hgc/g00pw1c2.5dkfab8f.g00pw1c2.5dkfbaf4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhotch-potch%2F00014257_cooking_pot%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+            "checkedAt": "2026-12-03T21:59:19.827Z",
+            "detail": "キッチン・調理 / リアルタイムランキング 110位"
           }
         ],
         "searchDemand": {
@@ -248,7 +50,18 @@
           "status": "未取得",
           "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
         },
-        "relatedProducts": [],
+        "relatedProducts": [
+          {
+            "id": "trend:kitchen:motonland:10000061",
+            "name": "【12/4 20時～1,000円OFFクーポン有】 ＼累計28万個売上／ローストビーフ 3個セット ブラックフライデー ギフト お歳暮 クリスマス おせち 高級 お取り寄せグルメ カナディアン・ローストビーフ 1kg かたまり ブロック 小分け ソース付き オードブル 贈り物 お祝い 低温調理",
+            "rank": 111
+          },
+          {
+            "id": "trend:kitchen:kashiwa01:10000321",
+            "name": "【12/4〜MAX99%OFFクーポン】耐熱ガラス 保存容器 7点セット 密閉 蓋付き 食洗機対応 電子レンジ オーブン 冷凍 保存 240ml 560ml 1370ml バルブ付き つくりおき 作り置き 容器 パッキン 角型 長方形 正方形 透明",
+            "rank": 297
+          }
+        ],
         "referenceArticles": [],
         "topReasonAnalysis": [],
         "structurePatterns": [],
@@ -258,9 +71,9 @@
             {
               "name": "楽天ランキング",
               "available": true,
-              "score": 28,
+              "score": 19,
               "max": 30,
-              "reason": "楽天ランキング22位を確認しました。"
+              "reason": "楽天ランキング110位を確認しました。"
             },
             {
               "name": "季節一致度",
@@ -279,9 +92,9 @@
             {
               "name": "レビュー根拠",
               "available": true,
-              "score": 10,
+              "score": 15,
               "max": 15,
-              "reason": "評価4.58、レビュー542件を確認しました。"
+              "reason": "評価4.69、レビュー17800件を確認しました。"
             },
             {
               "name": "競合記事数",
@@ -291,10 +104,10 @@
               "reason": "競合記事数は未確認です。"
             }
           ],
-          "score": 53,
+          "score": 49,
           "max": 70,
-          "normalized": 76,
-          "priority": "高",
+          "normalized": 70,
+          "priority": "中",
           "confidence": "中"
         },
         "experience": {
@@ -302,38 +115,38 @@
           "experienceId": null,
           "checkedAt": null
         },
-        "articlePriority": "高",
+        "articlePriority": "中",
         "confidence": "中",
-        "checkedAt": "2026-12-02T18:00:59.501Z"
+        "checkedAt": "2026-12-03T21:59:19.827Z"
       },
       {
-        "id": "research:2026-12-02:trend:storage-interior:ease-space:10018687",
-        "candidateId": "trend:storage-interior:ease-space:10018687",
-        "genre": "収納・インテリア",
-        "target": "部屋をすっきり使いたい人",
+        "id": "research:2026-12-03:trend:kitchen:motonland:10000061",
+        "candidateId": "trend:kitchen:motonland:10000061",
+        "genre": "キッチン・調理",
+        "target": "料理や片付けを効率よくしたい人",
         "candidateType": "research",
         "selectionStatus": "確認待ち",
         "offer": {
           "provider": "rakuten",
-          "name": "【4日20時~5%引クーポン】 楽天1位 収納ベッド フレーム単品 / マットレス付き ベッド USB コンセント シングルベッド セミダブルベッド ダブルベッド クイーンベッド 収納付きベッド ベッドフレーム マットレス付 ベットフレーム マットレスセット",
-          "price": 19999,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00qt862.5dkfa6bf.g00qt862.5dkfb203/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fease-space%2F73400026%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-          "shopName": "ベッド寝具専門店 イーズスペース",
-          "rank": 36,
-          "reviewCount": 584,
-          "reviewAverage": 4.14
+          "name": "【12/4 20時～1,000円OFFクーポン有】 ＼累計28万個売上／ローストビーフ 3個セット ブラックフライデー ギフト お歳暮 クリスマス おせち 高級 お取り寄せグルメ カナディアン・ローストビーフ 1kg かたまり ブロック 小分け ソース付き オードブル 贈り物 お祝い 低温調理",
+          "price": 4990,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00qdd52.5dkfa90c.g00qdd52.5dkfbdfe/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmotonland%2F10000060%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "shopName": "カナダビーフ館",
+          "rank": 111,
+          "reviewCount": 3022,
+          "reviewAverage": 4.65
         },
         "demandReason": [
-          "楽天ランキング36位を確認しました。",
-          "有効な季節テーマ「収納・インテリア」に一致しています。",
-          "評価4.14、レビュー584件を確認しました。"
+          "楽天ランキング111位を確認しました。",
+          "有効な季節テーマ「キッチン・調理」に一致しています。",
+          "評価4.65、レビュー3022件を確認しました。"
         ],
         "demandEvidence": [
           {
             "type": "楽天ランキング",
-            "source": "https://hb.afl.rakuten.co.jp/hgc/g00qt862.5dkfa6bf.g00qt862.5dkfb203/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fease-space%2F73400026%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-            "checkedAt": "2026-12-02T18:00:59.501Z",
-            "detail": "収納・インテリア / リアルタイムランキング 36位"
+            "source": "https://hb.afl.rakuten.co.jp/hgc/g00qdd52.5dkfa90c.g00qdd52.5dkfbdfe/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmotonland%2F10000060%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+            "checkedAt": "2026-12-03T21:59:19.827Z",
+            "detail": "キッチン・調理 / リアルタイムランキング 111位"
           }
         ],
         "searchDemand": {
@@ -343,19 +156,14 @@
         },
         "relatedProducts": [
           {
-            "id": "trend:storage-interior:fancl-shop:10010207",
-            "name": "【ポイント10倍 12/4(金) 20:00〜12/11(金) 1:59まで】プレミアム カロリミット 機能性表示食品 ファンケル 公式 ダイエット BMI FANCL ダイエットサポート サプリメント サプリ 中性脂肪 ブラックジンジャー キトサン 桑の葉 糖 脂肪]",
-            "rank": 83
+            "id": "trend:kitchen:hotch-potch:10017531",
+            "name": "◆楽天1位◆スープメーカー【豪華選べる特典】自動調理ポット【30レシピ付】レコルト recolte 自動調理ポット ブレンダー ミキサー 氷も砕ける フードプロセッサー スープ 豆乳 600ml 豆乳メーカー スムージーメーカー ポタージュ 離乳食 RSY-2【ポイント10倍】",
+            "rank": 110
           },
           {
-            "id": "trend:storage-interior:t-interior:10000199",
-            "name": "[先着3名限定]50%OFFクーポン12/4 20時～ ダイニングチェア カンティレバーチェア ラタン レザー ラタンチェア 1脚 2脚セット 肘付き 椅子 おしゃれ Y2K インテリア チェア イス デスクチェア ダイニング スムー fran フラン Branchpoint",
-            "rank": 203
-          },
-          {
-            "id": "trend:storage-interior:andbeauty:10000056",
-            "name": "【楽天ベストコスメ2024 殿堂入り】プレミアムブラックシャンプー ＆GINO（アンドジーノ）楽天市場店 メンズシャンプー メンズ シャンプー スカルプケア 頭皮ケア ノンシリコン 男性",
-            "rank": 288
+            "id": "trend:kitchen:kashiwa01:10000321",
+            "name": "【12/4〜MAX99%OFFクーポン】耐熱ガラス 保存容器 7点セット 密閉 蓋付き 食洗機対応 電子レンジ オーブン 冷凍 保存 240ml 560ml 1370ml バルブ付き つくりおき 作り置き 容器 パッキン 角型 長方形 正方形 透明",
+            "rank": 297
           }
         ],
         "referenceArticles": [],
@@ -367,125 +175,16 @@
             {
               "name": "楽天ランキング",
               "available": true,
-              "score": 27,
+              "score": 19,
               "max": 30,
-              "reason": "楽天ランキング36位を確認しました。"
+              "reason": "楽天ランキング111位を確認しました。"
             },
             {
               "name": "季節一致度",
               "available": true,
               "score": 15,
               "max": 25,
-              "reason": "有効な季節テーマ「収納・インテリア」に一致しています。"
-            },
-            {
-              "name": "トレンド上昇",
-              "available": false,
-              "score": null,
-              "max": 20,
-              "reason": "前回比較できる順位履歴がありません。"
-            },
-            {
-              "name": "レビュー根拠",
-              "available": true,
-              "score": 11,
-              "max": 15,
-              "reason": "評価4.14、レビュー584件を確認しました。"
-            },
-            {
-              "name": "競合記事数",
-              "available": false,
-              "score": null,
-              "max": 10,
-              "reason": "競合記事数は未確認です。"
-            }
-          ],
-          "score": 53,
-          "max": 70,
-          "normalized": 76,
-          "priority": "高",
-          "confidence": "中"
-        },
-        "experience": {
-          "type": "none",
-          "experienceId": null,
-          "checkedAt": null
-        },
-        "articlePriority": "高",
-        "confidence": "中",
-        "checkedAt": "2026-12-02T18:00:59.501Z"
-      },
-      {
-        "id": "research:2026-12-02:trend:storage-interior:fancl-shop:10010207",
-        "candidateId": "trend:storage-interior:fancl-shop:10010207",
-        "genre": "収納・インテリア",
-        "target": "部屋をすっきり使いたい人",
-        "candidateType": "research",
-        "selectionStatus": "確認待ち",
-        "offer": {
-          "provider": "rakuten",
-          "name": "【ポイント10倍 12/4(金) 20:00〜12/11(金) 1:59まで】プレミアム カロリミット 機能性表示食品 ファンケル 公式 ダイエット BMI FANCL ダイエットサポート サプリメント サプリ 中性脂肪 ブラックジンジャー キトサン 桑の葉 糖 脂肪]",
-          "price": 5490,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00sms52.5dkfa458.g00sms52.5dkfbad3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffancl-shop%2Fprecalo%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-          "shopName": "FANCL公式ショップ 楽天市場店",
-          "rank": 83,
-          "reviewCount": 2072,
-          "reviewAverage": 4.32
-        },
-        "demandReason": [
-          "楽天ランキング83位を確認しました。",
-          "有効な季節テーマ「収納・インテリア」に一致しています。",
-          "評価4.32、レビュー2072件を確認しました。"
-        ],
-        "demandEvidence": [
-          {
-            "type": "楽天ランキング",
-            "source": "https://hb.afl.rakuten.co.jp/hgc/g00sms52.5dkfa458.g00sms52.5dkfbad3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffancl-shop%2Fprecalo%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-            "checkedAt": "2026-12-02T18:00:59.501Z",
-            "detail": "収納・インテリア / リアルタイムランキング 83位"
-          }
-        ],
-        "searchDemand": {
-          "monthlySearchVolume": null,
-          "status": "未取得",
-          "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
-        },
-        "relatedProducts": [
-          {
-            "id": "trend:storage-interior:ease-space:10018687",
-            "name": "【4日20時~5%引クーポン】 楽天1位 収納ベッド フレーム単品 / マットレス付き ベッド USB コンセント シングルベッド セミダブルベッド ダブルベッド クイーンベッド 収納付きベッド ベッドフレーム マットレス付 ベットフレーム マットレスセット",
-            "rank": 36
-          },
-          {
-            "id": "trend:storage-interior:t-interior:10000199",
-            "name": "[先着3名限定]50%OFFクーポン12/4 20時～ ダイニングチェア カンティレバーチェア ラタン レザー ラタンチェア 1脚 2脚セット 肘付き 椅子 おしゃれ Y2K インテリア チェア イス デスクチェア ダイニング スムー fran フラン Branchpoint",
-            "rank": 203
-          },
-          {
-            "id": "trend:storage-interior:andbeauty:10000056",
-            "name": "【楽天ベストコスメ2024 殿堂入り】プレミアムブラックシャンプー ＆GINO（アンドジーノ）楽天市場店 メンズシャンプー メンズ シャンプー スカルプケア 頭皮ケア ノンシリコン 男性",
-            "rank": 288
-          }
-        ],
-        "referenceArticles": [],
-        "topReasonAnalysis": [],
-        "structurePatterns": [],
-        "comparisonAxes": [],
-        "demandScore": {
-          "components": [
-            {
-              "name": "楽天ランキング",
-              "available": true,
-              "score": 22,
-              "max": 30,
-              "reason": "楽天ランキング83位を確認しました。"
-            },
-            {
-              "name": "季節一致度",
-              "available": true,
-              "score": 15,
-              "max": 25,
-              "reason": "有効な季節テーマ「収納・インテリア」に一致しています。"
+              "reason": "有効な季節テーマ「キッチン・調理」に一致しています。"
             },
             {
               "name": "トレンド上昇",
@@ -499,1563 +198,7 @@
               "available": true,
               "score": 13,
               "max": 15,
-              "reason": "評価4.32、レビュー2072件を確認しました。"
-            },
-            {
-              "name": "競合記事数",
-              "available": false,
-              "score": null,
-              "max": 10,
-              "reason": "競合記事数は未確認です。"
-            }
-          ],
-          "score": 50,
-          "max": 70,
-          "normalized": 71,
-          "priority": "中",
-          "confidence": "中"
-        },
-        "experience": {
-          "type": "none",
-          "experienceId": null,
-          "checkedAt": null
-        },
-        "articlePriority": "中",
-        "confidence": "中",
-        "checkedAt": "2026-12-02T18:00:59.501Z"
-      },
-      {
-        "id": "research:2026-12-02:trend:storage-interior:t-interior:10000199",
-        "candidateId": "trend:storage-interior:t-interior:10000199",
-        "genre": "収納・インテリア",
-        "target": "部屋をすっきり使いたい人",
-        "candidateType": "research",
-        "selectionStatus": "確認待ち",
-        "offer": {
-          "provider": "rakuten",
-          "name": "[先着3名限定]50%OFFクーポン12/4 20時～ ダイニングチェア カンティレバーチェア ラタン レザー ラタンチェア 1脚 2脚セット 肘付き 椅子 おしゃれ Y2K インテリア チェア イス デスクチェア ダイニング スムー fran フラン Branchpoint",
-          "price": 7980,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00u9h52.5dkfadec.g00u9h52.5dkfb426/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ft-interior%2Faby01%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-          "shopName": "Branchpoint ブランチポイント",
-          "rank": 203,
-          "reviewCount": 215,
-          "reviewAverage": 4.43
-        },
-        "demandReason": [
-          "楽天ランキング203位を確認しました。",
-          "有効な季節テーマ「収納・インテリア」に一致しています。",
-          "評価4.43、レビュー215件を確認しました。"
-        ],
-        "demandEvidence": [
-          {
-            "type": "楽天ランキング",
-            "source": "https://hb.afl.rakuten.co.jp/hgc/g00u9h52.5dkfadec.g00u9h52.5dkfb426/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ft-interior%2Faby01%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-            "checkedAt": "2026-12-02T18:00:59.501Z",
-            "detail": "収納・インテリア / リアルタイムランキング 203位"
-          }
-        ],
-        "searchDemand": {
-          "monthlySearchVolume": null,
-          "status": "未取得",
-          "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
-        },
-        "relatedProducts": [
-          {
-            "id": "trend:storage-interior:ease-space:10018687",
-            "name": "【4日20時~5%引クーポン】 楽天1位 収納ベッド フレーム単品 / マットレス付き ベッド USB コンセント シングルベッド セミダブルベッド ダブルベッド クイーンベッド 収納付きベッド ベッドフレーム マットレス付 ベットフレーム マットレスセット",
-            "rank": 36
-          },
-          {
-            "id": "trend:storage-interior:fancl-shop:10010207",
-            "name": "【ポイント10倍 12/4(金) 20:00〜12/11(金) 1:59まで】プレミアム カロリミット 機能性表示食品 ファンケル 公式 ダイエット BMI FANCL ダイエットサポート サプリメント サプリ 中性脂肪 ブラックジンジャー キトサン 桑の葉 糖 脂肪]",
-            "rank": 83
-          },
-          {
-            "id": "trend:storage-interior:andbeauty:10000056",
-            "name": "【楽天ベストコスメ2024 殿堂入り】プレミアムブラックシャンプー ＆GINO（アンドジーノ）楽天市場店 メンズシャンプー メンズ シャンプー スカルプケア 頭皮ケア ノンシリコン 男性",
-            "rank": 288
-          }
-        ],
-        "referenceArticles": [],
-        "topReasonAnalysis": [],
-        "structurePatterns": [],
-        "comparisonAxes": [],
-        "demandScore": {
-          "components": [
-            {
-              "name": "楽天ランキング",
-              "available": true,
-              "score": 10,
-              "max": 30,
-              "reason": "楽天ランキング203位を確認しました。"
-            },
-            {
-              "name": "季節一致度",
-              "available": true,
-              "score": 15,
-              "max": 25,
-              "reason": "有効な季節テーマ「収納・インテリア」に一致しています。"
-            },
-            {
-              "name": "トレンド上昇",
-              "available": false,
-              "score": null,
-              "max": 20,
-              "reason": "前回比較できる順位履歴がありません。"
-            },
-            {
-              "name": "レビュー根拠",
-              "available": true,
-              "score": 9,
-              "max": 15,
-              "reason": "評価4.43、レビュー215件を確認しました。"
-            },
-            {
-              "name": "競合記事数",
-              "available": false,
-              "score": null,
-              "max": 10,
-              "reason": "競合記事数は未確認です。"
-            }
-          ],
-          "score": 34,
-          "max": 70,
-          "normalized": 49,
-          "priority": "中",
-          "confidence": "中"
-        },
-        "experience": {
-          "type": "none",
-          "experienceId": null,
-          "checkedAt": null
-        },
-        "articlePriority": "中",
-        "confidence": "中",
-        "checkedAt": "2026-12-02T18:00:59.501Z"
-      },
-      {
-        "id": "research:2026-12-02:trend:storage-interior:andbeauty:10000056",
-        "candidateId": "trend:storage-interior:andbeauty:10000056",
-        "genre": "収納・インテリア",
-        "target": "部屋をすっきり使いたい人",
-        "candidateType": "research",
-        "selectionStatus": "確認待ち",
-        "offer": {
-          "provider": "rakuten",
-          "name": "【楽天ベストコスメ2024 殿堂入り】プレミアムブラックシャンプー ＆GINO（アンドジーノ）楽天市場店 メンズシャンプー メンズ シャンプー スカルプケア 頭皮ケア ノンシリコン 男性",
-          "price": 5280,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00qfzu2.5dkfa547.g00qfzu2.5dkfb002/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fandbeauty%2Fbshampoo-001%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-          "shopName": "アールスタイルストア",
-          "rank": 288,
-          "reviewCount": 3924,
-          "reviewAverage": 4.35
-        },
-        "demandReason": [
-          "楽天ランキング288位を確認しました。",
-          "有効な季節テーマ「収納・インテリア」に一致しています。",
-          "評価4.35、レビュー3924件を確認しました。"
-        ],
-        "demandEvidence": [
-          {
-            "type": "楽天ランキング",
-            "source": "https://hb.afl.rakuten.co.jp/hgc/g00qfzu2.5dkfa547.g00qfzu2.5dkfb002/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fandbeauty%2Fbshampoo-001%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-            "checkedAt": "2026-12-02T18:00:59.501Z",
-            "detail": "収納・インテリア / リアルタイムランキング 288位"
-          }
-        ],
-        "searchDemand": {
-          "monthlySearchVolume": null,
-          "status": "未取得",
-          "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
-        },
-        "relatedProducts": [
-          {
-            "id": "trend:storage-interior:ease-space:10018687",
-            "name": "【4日20時~5%引クーポン】 楽天1位 収納ベッド フレーム単品 / マットレス付き ベッド USB コンセント シングルベッド セミダブルベッド ダブルベッド クイーンベッド 収納付きベッド ベッドフレーム マットレス付 ベットフレーム マットレスセット",
-            "rank": 36
-          },
-          {
-            "id": "trend:storage-interior:fancl-shop:10010207",
-            "name": "【ポイント10倍 12/4(金) 20:00〜12/11(金) 1:59まで】プレミアム カロリミット 機能性表示食品 ファンケル 公式 ダイエット BMI FANCL ダイエットサポート サプリメント サプリ 中性脂肪 ブラックジンジャー キトサン 桑の葉 糖 脂肪]",
-            "rank": 83
-          },
-          {
-            "id": "trend:storage-interior:t-interior:10000199",
-            "name": "[先着3名限定]50%OFFクーポン12/4 20時～ ダイニングチェア カンティレバーチェア ラタン レザー ラタンチェア 1脚 2脚セット 肘付き 椅子 おしゃれ Y2K インテリア チェア イス デスクチェア ダイニング スムー fran フラン Branchpoint",
-            "rank": 203
-          }
-        ],
-        "referenceArticles": [],
-        "topReasonAnalysis": [],
-        "structurePatterns": [],
-        "comparisonAxes": [],
-        "demandScore": {
-          "components": [
-            {
-              "name": "楽天ランキング",
-              "available": true,
-              "score": 1,
-              "max": 30,
-              "reason": "楽天ランキング288位を確認しました。"
-            },
-            {
-              "name": "季節一致度",
-              "available": true,
-              "score": 15,
-              "max": 25,
-              "reason": "有効な季節テーマ「収納・インテリア」に一致しています。"
-            },
-            {
-              "name": "トレンド上昇",
-              "available": false,
-              "score": null,
-              "max": 20,
-              "reason": "前回比較できる順位履歴がありません。"
-            },
-            {
-              "name": "レビュー根拠",
-              "available": true,
-              "score": 14,
-              "max": 15,
-              "reason": "評価4.35、レビュー3924件を確認しました。"
-            },
-            {
-              "name": "競合記事数",
-              "available": false,
-              "score": null,
-              "max": 10,
-              "reason": "競合記事数は未確認です。"
-            }
-          ],
-          "score": 30,
-          "max": 70,
-          "normalized": 43,
-          "priority": "低",
-          "confidence": "中"
-        },
-        "experience": {
-          "type": "none",
-          "experienceId": null,
-          "checkedAt": null
-        },
-        "articlePriority": "低",
-        "confidence": "中",
-        "checkedAt": "2026-12-02T18:00:59.501Z"
-      },
-      {
-        "id": "research:2026-12-02:trend:beauty-grooming:wellsuppli:10000228",
-        "candidateId": "trend:beauty-grooming:wellsuppli:10000228",
-        "genre": "美容・身だしなみ",
-        "target": "毎日の身だしなみ用品を見直したい人",
-        "candidateType": "discovery",
-        "selectionStatus": "確認待ち",
-        "offer": {
-          "provider": "rakuten",
-          "name": "クリームシャンプー KAMIKA (カミカ) 送料無料 【定期便なら初回58%OFF／3本セット 7,980円（税込）でお届け】カラーキープ しっとり ヘアケア 頭皮ケア オールインワンケア ダメージケア うねり くせ毛 ハリコシ",
-          "price": 15290,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00s3wq2.5dkfaa1b.g00s3wq2.5dkfb5a3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwellsuppli%2F10000228%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-          "shopName": "ウェルネスサプリ",
-          "rank": 14,
-          "reviewCount": 8724,
-          "reviewAverage": 4.21
-        },
-        "demandReason": [
-          "楽天ランキング14位を確認しました。",
-          "有効な季節テーマ「美容・身だしなみ」に一致しています。",
-          "評価4.21、レビュー8724件を確認しました。"
-        ],
-        "demandEvidence": [
-          {
-            "type": "楽天ランキング",
-            "source": "https://hb.afl.rakuten.co.jp/hgc/g00s3wq2.5dkfaa1b.g00s3wq2.5dkfb5a3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwellsuppli%2F10000228%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-            "checkedAt": "2026-12-02T18:00:59.501Z",
-            "detail": "美容・身だしなみ / リアルタイムランキング 14位"
-          }
-        ],
-        "searchDemand": {
-          "monthlySearchVolume": null,
-          "status": "未取得",
-          "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
-        },
-        "relatedProducts": [
-          {
-            "id": "trend:beauty-grooming:angfa:10000025",
-            "name": "[医薬部外品]スカルプD 薬用スカルプシャンプー 350ml 頭皮タイプ別3種+ニオイ・かゆみ/フケにアプローチする合計5種から選べるシャンプー男性シャンプーシェア1位 シャンプー メンズ クールシャンプー 【全額返金保証】",
-            "rank": 19
-          },
-          {
-            "id": "trend:beauty-grooming:kerastase-varie:10000104",
-            "name": "スペシャルトリートメント マスク クロノロジスト◆ミニサイズ75mL/本体200mLセット◆ヘアケア コンディショナー インバス ツヤ 潤い まとまり ダメージ 切れ毛 ギフト◆ケラスターゼ クロノロジスト ツヤ髪ケア",
-            "rank": 58
-          },
-          {
-            "id": "trend:beauty-grooming:kobe-beauty-labo:10002843",
-            "name": "【 UNIPLEX ユニプレックス ボンド メルティライト シャンプー トリートメント セット 】 世界初 質感改善 シャンプー ダメージケア うねり 広がり ごわつき 髪質改善 なめらか泡 柔らかい髪 ボンディングケア シアーネロリ ジャスミン",
-            "rank": 132
-          },
-          {
-            "id": "trend:beauty-grooming:chap-up:10000016",
-            "name": "【 楽天ランキング1位 】 スカルプシャンプー ノンシリコン アミノ酸シャンプー シャンプー メンズ オールインワン 男女兼用 公式 チャップアップ CHAP UP 敏感肌 スカルプ 頭皮 頭皮ケア ヘアケア メンズシャンプー 300mL 1本 ～",
-            "rank": 140
-          }
-        ],
-        "referenceArticles": [],
-        "topReasonAnalysis": [],
-        "structurePatterns": [],
-        "comparisonAxes": [],
-        "demandScore": {
-          "components": [
-            {
-              "name": "楽天ランキング",
-              "available": true,
-              "score": 29,
-              "max": 30,
-              "reason": "楽天ランキング14位を確認しました。"
-            },
-            {
-              "name": "季節一致度",
-              "available": true,
-              "score": 15,
-              "max": 25,
-              "reason": "有効な季節テーマ「美容・身だしなみ」に一致しています。"
-            },
-            {
-              "name": "トレンド上昇",
-              "available": false,
-              "score": null,
-              "max": 20,
-              "reason": "前回比較できる順位履歴がありません。"
-            },
-            {
-              "name": "レビュー根拠",
-              "available": true,
-              "score": 15,
-              "max": 15,
-              "reason": "評価4.21、レビュー8724件を確認しました。"
-            },
-            {
-              "name": "競合記事数",
-              "available": false,
-              "score": null,
-              "max": 10,
-              "reason": "競合記事数は未確認です。"
-            }
-          ],
-          "score": 59,
-          "max": 70,
-          "normalized": 84,
-          "priority": "高",
-          "confidence": "中"
-        },
-        "experience": {
-          "type": "none",
-          "experienceId": null,
-          "checkedAt": null
-        },
-        "articlePriority": "高",
-        "confidence": "中",
-        "checkedAt": "2026-12-02T18:00:59.501Z"
-      },
-      {
-        "id": "research:2026-12-02:trend:beauty-grooming:angfa:10000025",
-        "candidateId": "trend:beauty-grooming:angfa:10000025",
-        "genre": "美容・身だしなみ",
-        "target": "毎日の身だしなみ用品を見直したい人",
-        "candidateType": "discovery",
-        "selectionStatus": "確認待ち",
-        "offer": {
-          "provider": "rakuten",
-          "name": "[医薬部外品]スカルプD 薬用スカルプシャンプー 350ml 頭皮タイプ別3種+ニオイ・かゆみ/フケにアプローチする合計5種から選べるシャンプー男性シャンプーシェア1位 シャンプー メンズ クールシャンプー 【全額返金保証】",
-          "price": 4300,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00ps332.5dkfa29d.g00ps332.5dkfb2b8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fangfa%2F648226%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-          "shopName": "アンファーストア",
-          "rank": 19,
-          "reviewCount": 78548,
-          "reviewAverage": 4.32
-        },
-        "demandReason": [
-          "楽天ランキング19位を確認しました。",
-          "有効な季節テーマ「美容・身だしなみ」に一致しています。",
-          "評価4.32、レビュー78548件を確認しました。"
-        ],
-        "demandEvidence": [
-          {
-            "type": "楽天ランキング",
-            "source": "https://hb.afl.rakuten.co.jp/hgc/g00ps332.5dkfa29d.g00ps332.5dkfb2b8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fangfa%2F648226%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-            "checkedAt": "2026-12-02T18:00:59.501Z",
-            "detail": "美容・身だしなみ / リアルタイムランキング 19位"
-          }
-        ],
-        "searchDemand": {
-          "monthlySearchVolume": null,
-          "status": "未取得",
-          "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
-        },
-        "relatedProducts": [
-          {
-            "id": "trend:beauty-grooming:wellsuppli:10000228",
-            "name": "クリームシャンプー KAMIKA (カミカ) 送料無料 【定期便なら初回58%OFF／3本セット 7,980円（税込）でお届け】カラーキープ しっとり ヘアケア 頭皮ケア オールインワンケア ダメージケア うねり くせ毛 ハリコシ",
-            "rank": 14
-          },
-          {
-            "id": "trend:beauty-grooming:kerastase-varie:10000104",
-            "name": "スペシャルトリートメント マスク クロノロジスト◆ミニサイズ75mL/本体200mLセット◆ヘアケア コンディショナー インバス ツヤ 潤い まとまり ダメージ 切れ毛 ギフト◆ケラスターゼ クロノロジスト ツヤ髪ケア",
-            "rank": 58
-          },
-          {
-            "id": "trend:beauty-grooming:kobe-beauty-labo:10002843",
-            "name": "【 UNIPLEX ユニプレックス ボンド メルティライト シャンプー トリートメント セット 】 世界初 質感改善 シャンプー ダメージケア うねり 広がり ごわつき 髪質改善 なめらか泡 柔らかい髪 ボンディングケア シアーネロリ ジャスミン",
-            "rank": 132
-          },
-          {
-            "id": "trend:beauty-grooming:chap-up:10000016",
-            "name": "【 楽天ランキング1位 】 スカルプシャンプー ノンシリコン アミノ酸シャンプー シャンプー メンズ オールインワン 男女兼用 公式 チャップアップ CHAP UP 敏感肌 スカルプ 頭皮 頭皮ケア ヘアケア メンズシャンプー 300mL 1本 ～",
-            "rank": 140
-          }
-        ],
-        "referenceArticles": [],
-        "topReasonAnalysis": [],
-        "structurePatterns": [],
-        "comparisonAxes": [],
-        "demandScore": {
-          "components": [
-            {
-              "name": "楽天ランキング",
-              "available": true,
-              "score": 28,
-              "max": 30,
-              "reason": "楽天ランキング19位を確認しました。"
-            },
-            {
-              "name": "季節一致度",
-              "available": true,
-              "score": 15,
-              "max": 25,
-              "reason": "有効な季節テーマ「美容・身だしなみ」に一致しています。"
-            },
-            {
-              "name": "トレンド上昇",
-              "available": false,
-              "score": null,
-              "max": 20,
-              "reason": "前回比較できる順位履歴がありません。"
-            },
-            {
-              "name": "レビュー根拠",
-              "available": true,
-              "score": 15,
-              "max": 15,
-              "reason": "評価4.32、レビュー78548件を確認しました。"
-            },
-            {
-              "name": "競合記事数",
-              "available": false,
-              "score": null,
-              "max": 10,
-              "reason": "競合記事数は未確認です。"
-            }
-          ],
-          "score": 58,
-          "max": 70,
-          "normalized": 83,
-          "priority": "高",
-          "confidence": "中"
-        },
-        "experience": {
-          "type": "none",
-          "experienceId": null,
-          "checkedAt": null
-        },
-        "articlePriority": "高",
-        "confidence": "中",
-        "checkedAt": "2026-12-02T18:00:59.501Z"
-      },
-      {
-        "id": "research:2026-12-02:trend:beauty-grooming:kerastase-varie:10000104",
-        "candidateId": "trend:beauty-grooming:kerastase-varie:10000104",
-        "genre": "美容・身だしなみ",
-        "target": "毎日の身だしなみ用品を見直したい人",
-        "candidateType": "research",
-        "selectionStatus": "確認待ち",
-        "offer": {
-          "provider": "rakuten",
-          "name": "スペシャルトリートメント マスク クロノロジスト◆ミニサイズ75mL/本体200mLセット◆ヘアケア コンディショナー インバス ツヤ 潤い まとまり ダメージ 切れ毛 ギフト◆ケラスターゼ クロノロジスト ツヤ髪ケア",
-          "price": 5500,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00tnoa2.5dkface0.g00tnoa2.5dkfb6fe/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkerastase-varie%2Fch-masqc_200%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-          "shopName": "ケラスターゼ公式ショップ",
-          "rank": 58,
-          "reviewCount": 1425,
-          "reviewAverage": 4.79
-        },
-        "demandReason": [
-          "楽天ランキング58位を確認しました。",
-          "有効な季節テーマ「美容・身だしなみ」に一致しています。",
-          "評価4.79、レビュー1425件を確認しました。"
-        ],
-        "demandEvidence": [
-          {
-            "type": "楽天ランキング",
-            "source": "https://hb.afl.rakuten.co.jp/hgc/g00tnoa2.5dkface0.g00tnoa2.5dkfb6fe/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkerastase-varie%2Fch-masqc_200%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-            "checkedAt": "2026-12-02T18:00:59.501Z",
-            "detail": "美容・身だしなみ / リアルタイムランキング 58位"
-          }
-        ],
-        "searchDemand": {
-          "monthlySearchVolume": null,
-          "status": "未取得",
-          "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
-        },
-        "relatedProducts": [
-          {
-            "id": "trend:beauty-grooming:wellsuppli:10000228",
-            "name": "クリームシャンプー KAMIKA (カミカ) 送料無料 【定期便なら初回58%OFF／3本セット 7,980円（税込）でお届け】カラーキープ しっとり ヘアケア 頭皮ケア オールインワンケア ダメージケア うねり くせ毛 ハリコシ",
-            "rank": 14
-          },
-          {
-            "id": "trend:beauty-grooming:angfa:10000025",
-            "name": "[医薬部外品]スカルプD 薬用スカルプシャンプー 350ml 頭皮タイプ別3種+ニオイ・かゆみ/フケにアプローチする合計5種から選べるシャンプー男性シャンプーシェア1位 シャンプー メンズ クールシャンプー 【全額返金保証】",
-            "rank": 19
-          },
-          {
-            "id": "trend:beauty-grooming:kobe-beauty-labo:10002843",
-            "name": "【 UNIPLEX ユニプレックス ボンド メルティライト シャンプー トリートメント セット 】 世界初 質感改善 シャンプー ダメージケア うねり 広がり ごわつき 髪質改善 なめらか泡 柔らかい髪 ボンディングケア シアーネロリ ジャスミン",
-            "rank": 132
-          },
-          {
-            "id": "trend:beauty-grooming:chap-up:10000016",
-            "name": "【 楽天ランキング1位 】 スカルプシャンプー ノンシリコン アミノ酸シャンプー シャンプー メンズ オールインワン 男女兼用 公式 チャップアップ CHAP UP 敏感肌 スカルプ 頭皮 頭皮ケア ヘアケア メンズシャンプー 300mL 1本 ～",
-            "rank": 140
-          }
-        ],
-        "referenceArticles": [],
-        "topReasonAnalysis": [],
-        "structurePatterns": [],
-        "comparisonAxes": [],
-        "demandScore": {
-          "components": [
-            {
-              "name": "楽天ランキング",
-              "available": true,
-              "score": 24,
-              "max": 30,
-              "reason": "楽天ランキング58位を確認しました。"
-            },
-            {
-              "name": "季節一致度",
-              "available": true,
-              "score": 15,
-              "max": 25,
-              "reason": "有効な季節テーマ「美容・身だしなみ」に一致しています。"
-            },
-            {
-              "name": "トレンド上昇",
-              "available": false,
-              "score": null,
-              "max": 20,
-              "reason": "前回比較できる順位履歴がありません。"
-            },
-            {
-              "name": "レビュー根拠",
-              "available": true,
-              "score": 12,
-              "max": 15,
-              "reason": "評価4.79、レビュー1425件を確認しました。"
-            },
-            {
-              "name": "競合記事数",
-              "available": false,
-              "score": null,
-              "max": 10,
-              "reason": "競合記事数は未確認です。"
-            }
-          ],
-          "score": 51,
-          "max": 70,
-          "normalized": 73,
-          "priority": "中",
-          "confidence": "中"
-        },
-        "experience": {
-          "type": "none",
-          "experienceId": null,
-          "checkedAt": null
-        },
-        "articlePriority": "中",
-        "confidence": "中",
-        "checkedAt": "2026-12-02T18:00:59.501Z"
-      },
-      {
-        "id": "research:2026-12-02:trend:beauty-grooming:kobe-beauty-labo:10002843",
-        "candidateId": "trend:beauty-grooming:kobe-beauty-labo:10002843",
-        "genre": "美容・身だしなみ",
-        "target": "毎日の身だしなみ用品を見直したい人",
-        "candidateType": "research",
-        "selectionStatus": "確認待ち",
-        "offer": {
-          "provider": "rakuten",
-          "name": "【 UNIPLEX ユニプレックス ボンド メルティライト シャンプー トリートメント セット 】 世界初 質感改善 シャンプー ダメージケア うねり 広がり ごわつき 髪質改善 なめらか泡 柔らかい髪 ボンディングケア シアーネロリ ジャスミン",
-          "price": 1870,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00r23n2.5dkfaef8.g00r23n2.5dkfbd14/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkobe-beauty-labo%2Fupx001%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-          "shopName": "アンド ハビット",
-          "rank": 132,
-          "reviewCount": 66,
-          "reviewAverage": 4.67
-        },
-        "demandReason": [
-          "楽天ランキング132位を確認しました。",
-          "有効な季節テーマ「美容・身だしなみ」に一致しています。",
-          "評価4.67、レビュー66件を確認しました。"
-        ],
-        "demandEvidence": [
-          {
-            "type": "楽天ランキング",
-            "source": "https://hb.afl.rakuten.co.jp/hgc/g00r23n2.5dkfaef8.g00r23n2.5dkfbd14/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkobe-beauty-labo%2Fupx001%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-            "checkedAt": "2026-12-02T18:00:59.501Z",
-            "detail": "美容・身だしなみ / リアルタイムランキング 132位"
-          }
-        ],
-        "searchDemand": {
-          "monthlySearchVolume": null,
-          "status": "未取得",
-          "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
-        },
-        "relatedProducts": [
-          {
-            "id": "trend:beauty-grooming:wellsuppli:10000228",
-            "name": "クリームシャンプー KAMIKA (カミカ) 送料無料 【定期便なら初回58%OFF／3本セット 7,980円（税込）でお届け】カラーキープ しっとり ヘアケア 頭皮ケア オールインワンケア ダメージケア うねり くせ毛 ハリコシ",
-            "rank": 14
-          },
-          {
-            "id": "trend:beauty-grooming:angfa:10000025",
-            "name": "[医薬部外品]スカルプD 薬用スカルプシャンプー 350ml 頭皮タイプ別3種+ニオイ・かゆみ/フケにアプローチする合計5種から選べるシャンプー男性シャンプーシェア1位 シャンプー メンズ クールシャンプー 【全額返金保証】",
-            "rank": 19
-          },
-          {
-            "id": "trend:beauty-grooming:kerastase-varie:10000104",
-            "name": "スペシャルトリートメント マスク クロノロジスト◆ミニサイズ75mL/本体200mLセット◆ヘアケア コンディショナー インバス ツヤ 潤い まとまり ダメージ 切れ毛 ギフト◆ケラスターゼ クロノロジスト ツヤ髪ケア",
-            "rank": 58
-          },
-          {
-            "id": "trend:beauty-grooming:chap-up:10000016",
-            "name": "【 楽天ランキング1位 】 スカルプシャンプー ノンシリコン アミノ酸シャンプー シャンプー メンズ オールインワン 男女兼用 公式 チャップアップ CHAP UP 敏感肌 スカルプ 頭皮 頭皮ケア ヘアケア メンズシャンプー 300mL 1本 ～",
-            "rank": 140
-          }
-        ],
-        "referenceArticles": [],
-        "topReasonAnalysis": [],
-        "structurePatterns": [],
-        "comparisonAxes": [],
-        "demandScore": {
-          "components": [
-            {
-              "name": "楽天ランキング",
-              "available": true,
-              "score": 17,
-              "max": 30,
-              "reason": "楽天ランキング132位を確認しました。"
-            },
-            {
-              "name": "季節一致度",
-              "available": true,
-              "score": 15,
-              "max": 25,
-              "reason": "有効な季節テーマ「美容・身だしなみ」に一致しています。"
-            },
-            {
-              "name": "トレンド上昇",
-              "available": false,
-              "score": null,
-              "max": 20,
-              "reason": "前回比較できる順位履歴がありません。"
-            },
-            {
-              "name": "レビュー根拠",
-              "available": true,
-              "score": 7,
-              "max": 15,
-              "reason": "評価4.67、レビュー66件を確認しました。"
-            },
-            {
-              "name": "競合記事数",
-              "available": false,
-              "score": null,
-              "max": 10,
-              "reason": "競合記事数は未確認です。"
-            }
-          ],
-          "score": 39,
-          "max": 70,
-          "normalized": 56,
-          "priority": "中",
-          "confidence": "中"
-        },
-        "experience": {
-          "type": "none",
-          "experienceId": null,
-          "checkedAt": null
-        },
-        "articlePriority": "中",
-        "confidence": "中",
-        "checkedAt": "2026-12-02T18:00:59.501Z"
-      },
-      {
-        "id": "research:2026-12-02:trend:beauty-grooming:chap-up:10000016",
-        "candidateId": "trend:beauty-grooming:chap-up:10000016",
-        "genre": "美容・身だしなみ",
-        "target": "毎日の身だしなみ用品を見直したい人",
-        "candidateType": "research",
-        "selectionStatus": "確認待ち",
-        "offer": {
-          "provider": "rakuten",
-          "name": "【 楽天ランキング1位 】 スカルプシャンプー ノンシリコン アミノ酸シャンプー シャンプー メンズ オールインワン 男女兼用 公式 チャップアップ CHAP UP 敏感肌 スカルプ 頭皮 頭皮ケア ヘアケア メンズシャンプー 300mL 1本 ～",
-          "price": 3980,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00s2ur2.5dkfa6b4.g00s2ur2.5dkfba9b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fchap-up%2Fchapup-shampoo_1_m%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-          "shopName": "チャップアップ　楽天市場店",
-          "rank": 140,
-          "reviewCount": 2983,
-          "reviewAverage": 4.48
-        },
-        "demandReason": [
-          "楽天ランキング140位を確認しました。",
-          "有効な季節テーマ「美容・身だしなみ」に一致しています。",
-          "評価4.48、レビュー2983件を確認しました。"
-        ],
-        "demandEvidence": [
-          {
-            "type": "楽天ランキング",
-            "source": "https://hb.afl.rakuten.co.jp/hgc/g00s2ur2.5dkfa6b4.g00s2ur2.5dkfba9b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fchap-up%2Fchapup-shampoo_1_m%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-            "checkedAt": "2026-12-02T18:00:59.501Z",
-            "detail": "美容・身だしなみ / リアルタイムランキング 140位"
-          }
-        ],
-        "searchDemand": {
-          "monthlySearchVolume": null,
-          "status": "未取得",
-          "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
-        },
-        "relatedProducts": [
-          {
-            "id": "trend:beauty-grooming:wellsuppli:10000228",
-            "name": "クリームシャンプー KAMIKA (カミカ) 送料無料 【定期便なら初回58%OFF／3本セット 7,980円（税込）でお届け】カラーキープ しっとり ヘアケア 頭皮ケア オールインワンケア ダメージケア うねり くせ毛 ハリコシ",
-            "rank": 14
-          },
-          {
-            "id": "trend:beauty-grooming:angfa:10000025",
-            "name": "[医薬部外品]スカルプD 薬用スカルプシャンプー 350ml 頭皮タイプ別3種+ニオイ・かゆみ/フケにアプローチする合計5種から選べるシャンプー男性シャンプーシェア1位 シャンプー メンズ クールシャンプー 【全額返金保証】",
-            "rank": 19
-          },
-          {
-            "id": "trend:beauty-grooming:kerastase-varie:10000104",
-            "name": "スペシャルトリートメント マスク クロノロジスト◆ミニサイズ75mL/本体200mLセット◆ヘアケア コンディショナー インバス ツヤ 潤い まとまり ダメージ 切れ毛 ギフト◆ケラスターゼ クロノロジスト ツヤ髪ケア",
-            "rank": 58
-          },
-          {
-            "id": "trend:beauty-grooming:kobe-beauty-labo:10002843",
-            "name": "【 UNIPLEX ユニプレックス ボンド メルティライト シャンプー トリートメント セット 】 世界初 質感改善 シャンプー ダメージケア うねり 広がり ごわつき 髪質改善 なめらか泡 柔らかい髪 ボンディングケア シアーネロリ ジャスミン",
-            "rank": 132
-          }
-        ],
-        "referenceArticles": [],
-        "topReasonAnalysis": [],
-        "structurePatterns": [],
-        "comparisonAxes": [],
-        "demandScore": {
-          "components": [
-            {
-              "name": "楽天ランキング",
-              "available": true,
-              "score": 16,
-              "max": 30,
-              "reason": "楽天ランキング140位を確認しました。"
-            },
-            {
-              "name": "季節一致度",
-              "available": true,
-              "score": 15,
-              "max": 25,
-              "reason": "有効な季節テーマ「美容・身だしなみ」に一致しています。"
-            },
-            {
-              "name": "トレンド上昇",
-              "available": false,
-              "score": null,
-              "max": 20,
-              "reason": "前回比較できる順位履歴がありません。"
-            },
-            {
-              "name": "レビュー根拠",
-              "available": true,
-              "score": 13,
-              "max": 15,
-              "reason": "評価4.48、レビュー2983件を確認しました。"
-            },
-            {
-              "name": "競合記事数",
-              "available": false,
-              "score": null,
-              "max": 10,
-              "reason": "競合記事数は未確認です。"
-            }
-          ],
-          "score": 44,
-          "max": 70,
-          "normalized": 63,
-          "priority": "中",
-          "confidence": "中"
-        },
-        "experience": {
-          "type": "none",
-          "experienceId": null,
-          "checkedAt": null
-        },
-        "articlePriority": "中",
-        "confidence": "中",
-        "checkedAt": "2026-12-02T18:00:59.501Z"
-      },
-      {
-        "id": "research:2026-12-02:trend:mobile-pc:ease-space:10018687",
-        "candidateId": "trend:mobile-pc:ease-space:10018687",
-        "genre": "スマホ・PC周辺",
-        "target": "スマホやPCを快適に使いたい人",
-        "candidateType": "research",
-        "selectionStatus": "確認待ち",
-        "offer": {
-          "provider": "rakuten",
-          "name": "【4日20時~5%引クーポン】 楽天1位 収納ベッド フレーム単品 / マットレス付き ベッド USB コンセント シングルベッド セミダブルベッド ダブルベッド クイーンベッド 収納付きベッド ベッドフレーム マットレス付 ベットフレーム マットレスセット",
-          "price": 19999,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00qt862.5dkfa6bf.g00qt862.5dkfb203/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fease-space%2F73400026%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-          "shopName": "ベッド寝具専門店 イーズスペース",
-          "rank": 36,
-          "reviewCount": 584,
-          "reviewAverage": 4.14
-        },
-        "demandReason": [
-          "楽天ランキング36位を確認しました。",
-          "有効な季節テーマ「スマホ・PC周辺」に一致しています。",
-          "評価4.14、レビュー584件を確認しました。"
-        ],
-        "demandEvidence": [
-          {
-            "type": "楽天ランキング",
-            "source": "https://hb.afl.rakuten.co.jp/hgc/g00qt862.5dkfa6bf.g00qt862.5dkfb203/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fease-space%2F73400026%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-            "checkedAt": "2026-12-02T18:00:59.501Z",
-            "detail": "スマホ・PC周辺 / リアルタイムランキング 36位"
-          }
-        ],
-        "searchDemand": {
-          "monthlySearchVolume": null,
-          "status": "未取得",
-          "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
-        },
-        "relatedProducts": [
-          {
-            "id": "trend:mobile-pc:anker:10002465",
-            "name": "【期間限定セール実施中 12/11まで】Anker Soundcore Sleep A30 (ワイヤレスイヤホン Bluetooth 5.3) 【睡眠用/完全ワイヤレスイヤホン / IPX4防水規格 / 最大50時間音楽再生 / 専用アプリ対応/睡眠時モニタリング/コンパクト/軽量設計/PSE技術基準適合】",
-            "rank": 159
-          }
-        ],
-        "referenceArticles": [],
-        "topReasonAnalysis": [],
-        "structurePatterns": [],
-        "comparisonAxes": [],
-        "demandScore": {
-          "components": [
-            {
-              "name": "楽天ランキング",
-              "available": true,
-              "score": 27,
-              "max": 30,
-              "reason": "楽天ランキング36位を確認しました。"
-            },
-            {
-              "name": "季節一致度",
-              "available": true,
-              "score": 16,
-              "max": 25,
-              "reason": "有効な季節テーマ「スマホ・PC周辺」に一致しています。"
-            },
-            {
-              "name": "トレンド上昇",
-              "available": false,
-              "score": null,
-              "max": 20,
-              "reason": "前回比較できる順位履歴がありません。"
-            },
-            {
-              "name": "レビュー根拠",
-              "available": true,
-              "score": 11,
-              "max": 15,
-              "reason": "評価4.14、レビュー584件を確認しました。"
-            },
-            {
-              "name": "競合記事数",
-              "available": false,
-              "score": null,
-              "max": 10,
-              "reason": "競合記事数は未確認です。"
-            }
-          ],
-          "score": 54,
-          "max": 70,
-          "normalized": 77,
-          "priority": "高",
-          "confidence": "中"
-        },
-        "experience": {
-          "type": "none",
-          "experienceId": null,
-          "checkedAt": null
-        },
-        "articlePriority": "高",
-        "confidence": "中",
-        "checkedAt": "2026-12-02T18:00:59.501Z"
-      },
-      {
-        "id": "research:2026-12-02:trend:mobile-pc:anker:10002465",
-        "candidateId": "trend:mobile-pc:anker:10002465",
-        "genre": "スマホ・PC周辺",
-        "target": "スマホやPCを快適に使いたい人",
-        "candidateType": "research",
-        "selectionStatus": "確認待ち",
-        "offer": {
-          "provider": "rakuten",
-          "name": "【期間限定セール実施中 12/11まで】Anker Soundcore Sleep A30 (ワイヤレスイヤホン Bluetooth 5.3) 【睡眠用/完全ワイヤレスイヤホン / IPX4防水規格 / 最大50時間音楽再生 / 専用アプリ対応/睡眠時モニタリング/コンパクト/軽量設計/PSE技術基準適合】",
-          "price": 19990,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00rr092.5dkfadb0.g00rr092.5dkfbe71/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fanker%2Fd1301%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-          "shopName": "アンカー・ダイレクト楽天市場店",
-          "rank": 159,
-          "reviewCount": 46,
-          "reviewAverage": 4.37
-        },
-        "demandReason": [
-          "楽天ランキング159位を確認しました。",
-          "有効な季節テーマ「スマホ・PC周辺」に一致しています。",
-          "評価4.37、レビュー46件を確認しました。"
-        ],
-        "demandEvidence": [
-          {
-            "type": "楽天ランキング",
-            "source": "https://hb.afl.rakuten.co.jp/hgc/g00rr092.5dkfadb0.g00rr092.5dkfbe71/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fanker%2Fd1301%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-            "checkedAt": "2026-12-02T18:00:59.501Z",
-            "detail": "スマホ・PC周辺 / リアルタイムランキング 159位"
-          }
-        ],
-        "searchDemand": {
-          "monthlySearchVolume": null,
-          "status": "未取得",
-          "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
-        },
-        "relatedProducts": [
-          {
-            "id": "trend:mobile-pc:ease-space:10018687",
-            "name": "【4日20時~5%引クーポン】 楽天1位 収納ベッド フレーム単品 / マットレス付き ベッド USB コンセント シングルベッド セミダブルベッド ダブルベッド クイーンベッド 収納付きベッド ベッドフレーム マットレス付 ベットフレーム マットレスセット",
-            "rank": 36
-          }
-        ],
-        "referenceArticles": [],
-        "topReasonAnalysis": [],
-        "structurePatterns": [],
-        "comparisonAxes": [],
-        "demandScore": {
-          "components": [
-            {
-              "name": "楽天ランキング",
-              "available": true,
-              "score": 14,
-              "max": 30,
-              "reason": "楽天ランキング159位を確認しました。"
-            },
-            {
-              "name": "季節一致度",
-              "available": true,
-              "score": 16,
-              "max": 25,
-              "reason": "有効な季節テーマ「スマホ・PC周辺」に一致しています。"
-            },
-            {
-              "name": "トレンド上昇",
-              "available": false,
-              "score": null,
-              "max": 20,
-              "reason": "前回比較できる順位履歴がありません。"
-            },
-            {
-              "name": "レビュー根拠",
-              "available": true,
-              "score": 6,
-              "max": 15,
-              "reason": "評価4.37、レビュー46件を確認しました。"
-            },
-            {
-              "name": "競合記事数",
-              "available": false,
-              "score": null,
-              "max": 10,
-              "reason": "競合記事数は未確認です。"
-            }
-          ],
-          "score": 36,
-          "max": 70,
-          "normalized": 51,
-          "priority": "中",
-          "confidence": "中"
-        },
-        "experience": {
-          "type": "none",
-          "experienceId": null,
-          "checkedAt": null
-        },
-        "articlePriority": "中",
-        "confidence": "中",
-        "checkedAt": "2026-12-02T18:00:59.501Z"
-      },
-      {
-        "id": "research:2026-12-02:trend:pet-care:mizuomoi:10000002",
-        "candidateId": "trend:pet-care:mizuomoi:10000002",
-        "genre": "ペット用品",
-        "target": "犬や猫の生活用品を見直したい人",
-        "candidateType": "discovery",
-        "selectionStatus": "確認待ち",
-        "offer": {
-          "provider": "rakuten",
-          "name": "【365日最短当日出荷！】国産 天然水 500ml 42本 水 送料無料 ナチュラルミネラルウォーター 水想い ラベルレス 名峰 蔵王 軟水 宮城県 日本製 ローリングストック ペットボトル 500ミリリットル 備蓄",
-          "price": 2280,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00t98e2.5dkfa658.g00t98e2.5dkfb13b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmizuomoi%2F4571461293004%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-          "shopName": "水想い 公式ストア",
-          "rank": 2,
-          "reviewCount": 26130,
-          "reviewAverage": 4.82
-        },
-        "demandReason": [
-          "楽天ランキング2位を確認しました。",
-          "有効な季節テーマ「ペット用品」に一致しています。",
-          "評価4.82、レビュー26130件を確認しました。"
-        ],
-        "demandEvidence": [
-          {
-            "type": "楽天ランキング",
-            "source": "https://hb.afl.rakuten.co.jp/hgc/g00t98e2.5dkfa658.g00t98e2.5dkfb13b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmizuomoi%2F4571461293004%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-            "checkedAt": "2026-12-02T18:00:59.501Z",
-            "detail": "ペット用品 / リアルタイムランキング 2位"
-          }
-        ],
-        "searchDemand": {
-          "monthlySearchVolume": null,
-          "status": "未取得",
-          "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
-        },
-        "relatedProducts": [
-          {
-            "id": "trend:pet-care:soukaidrink:10014294",
-            "name": "キリン 自然が磨いた天然水 ラベルレス(2L*9本入)【自然が磨いた天然水】[ペットボトル]",
-            "rank": 17
-          },
-          {
-            "id": "trend:pet-care:sweet-pet:10000177",
-            "name": "■最大ポイント10倍【12/4〜要エントリー】ロイヤルカナン FHN インドア 室内で生活する成猫用 生後12ヵ月齢から7歳まで 4kg (猫・キャット)[正規品]",
-            "rank": 30
-          },
-          {
-            "id": "trend:pet-care:sweet-pet:10000042",
-            "name": "■最大ポイント10倍【12/4〜要エントリー】ロイヤルカナン BHN 柴犬 成犬用 生後10ヵ月齢以上 8kg (犬・ドッグ)[正規品]",
-            "rank": 68
-          },
-          {
-            "id": "trend:pet-care:nyanzaq:10035133",
-            "name": "ロイヤルカナン フィーライン ヘルス ニュートリション インドア(4kg)【d_rc】【d_rc15point】【dalc_royalcanin】【ロイヤルカナン(ROYAL CANIN)】[キャットフード]",
-            "rank": 69
-          }
-        ],
-        "referenceArticles": [],
-        "topReasonAnalysis": [],
-        "structurePatterns": [],
-        "comparisonAxes": [],
-        "demandScore": {
-          "components": [
-            {
-              "name": "楽天ランキング",
-              "available": true,
-              "score": 30,
-              "max": 30,
-              "reason": "楽天ランキング2位を確認しました。"
-            },
-            {
-              "name": "季節一致度",
-              "available": true,
-              "score": 14,
-              "max": 25,
-              "reason": "有効な季節テーマ「ペット用品」に一致しています。"
-            },
-            {
-              "name": "トレンド上昇",
-              "available": false,
-              "score": null,
-              "max": 20,
-              "reason": "前回比較できる順位履歴がありません。"
-            },
-            {
-              "name": "レビュー根拠",
-              "available": true,
-              "score": 15,
-              "max": 15,
-              "reason": "評価4.82、レビュー26130件を確認しました。"
-            },
-            {
-              "name": "競合記事数",
-              "available": false,
-              "score": null,
-              "max": 10,
-              "reason": "競合記事数は未確認です。"
-            }
-          ],
-          "score": 59,
-          "max": 70,
-          "normalized": 84,
-          "priority": "高",
-          "confidence": "中"
-        },
-        "experience": {
-          "type": "none",
-          "experienceId": null,
-          "checkedAt": null
-        },
-        "articlePriority": "高",
-        "confidence": "中",
-        "checkedAt": "2026-12-02T18:00:59.501Z"
-      },
-      {
-        "id": "research:2026-12-02:trend:pet-care:soukaidrink:10014294",
-        "candidateId": "trend:pet-care:soukaidrink:10014294",
-        "genre": "ペット用品",
-        "target": "犬や猫の生活用品を見直したい人",
-        "candidateType": "discovery",
-        "selectionStatus": "確認待ち",
-        "offer": {
-          "provider": "rakuten",
-          "name": "キリン 自然が磨いた天然水 ラベルレス(2L*9本入)【自然が磨いた天然水】[ペットボトル]",
-          "price": 1670,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00rzxd2.5dkfaa89.g00rzxd2.5dkfb81e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsoukaidrink%2F4909411090708%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-          "shopName": "楽天24 ドリンク館",
-          "rank": 17,
-          "reviewCount": 718,
-          "reviewAverage": 4.8
-        },
-        "demandReason": [
-          "楽天ランキング17位を確認しました。",
-          "有効な季節テーマ「ペット用品」に一致しています。",
-          "評価4.8、レビュー718件を確認しました。"
-        ],
-        "demandEvidence": [
-          {
-            "type": "楽天ランキング",
-            "source": "https://hb.afl.rakuten.co.jp/hgc/g00rzxd2.5dkfaa89.g00rzxd2.5dkfb81e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsoukaidrink%2F4909411090708%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-            "checkedAt": "2026-12-02T18:00:59.501Z",
-            "detail": "ペット用品 / リアルタイムランキング 17位"
-          }
-        ],
-        "searchDemand": {
-          "monthlySearchVolume": null,
-          "status": "未取得",
-          "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
-        },
-        "relatedProducts": [
-          {
-            "id": "trend:pet-care:mizuomoi:10000002",
-            "name": "【365日最短当日出荷！】国産 天然水 500ml 42本 水 送料無料 ナチュラルミネラルウォーター 水想い ラベルレス 名峰 蔵王 軟水 宮城県 日本製 ローリングストック ペットボトル 500ミリリットル 備蓄",
-            "rank": 2
-          },
-          {
-            "id": "trend:pet-care:sweet-pet:10000177",
-            "name": "■最大ポイント10倍【12/4〜要エントリー】ロイヤルカナン FHN インドア 室内で生活する成猫用 生後12ヵ月齢から7歳まで 4kg (猫・キャット)[正規品]",
-            "rank": 30
-          },
-          {
-            "id": "trend:pet-care:sweet-pet:10000042",
-            "name": "■最大ポイント10倍【12/4〜要エントリー】ロイヤルカナン BHN 柴犬 成犬用 生後10ヵ月齢以上 8kg (犬・ドッグ)[正規品]",
-            "rank": 68
-          },
-          {
-            "id": "trend:pet-care:nyanzaq:10035133",
-            "name": "ロイヤルカナン フィーライン ヘルス ニュートリション インドア(4kg)【d_rc】【d_rc15point】【dalc_royalcanin】【ロイヤルカナン(ROYAL CANIN)】[キャットフード]",
-            "rank": 69
-          }
-        ],
-        "referenceArticles": [],
-        "topReasonAnalysis": [],
-        "structurePatterns": [],
-        "comparisonAxes": [],
-        "demandScore": {
-          "components": [
-            {
-              "name": "楽天ランキング",
-              "available": true,
-              "score": 28,
-              "max": 30,
-              "reason": "楽天ランキング17位を確認しました。"
-            },
-            {
-              "name": "季節一致度",
-              "available": true,
-              "score": 14,
-              "max": 25,
-              "reason": "有効な季節テーマ「ペット用品」に一致しています。"
-            },
-            {
-              "name": "トレンド上昇",
-              "available": false,
-              "score": null,
-              "max": 20,
-              "reason": "前回比較できる順位履歴がありません。"
-            },
-            {
-              "name": "レビュー根拠",
-              "available": true,
-              "score": 11,
-              "max": 15,
-              "reason": "評価4.8、レビュー718件を確認しました。"
-            },
-            {
-              "name": "競合記事数",
-              "available": false,
-              "score": null,
-              "max": 10,
-              "reason": "競合記事数は未確認です。"
-            }
-          ],
-          "score": 53,
-          "max": 70,
-          "normalized": 76,
-          "priority": "高",
-          "confidence": "中"
-        },
-        "experience": {
-          "type": "none",
-          "experienceId": null,
-          "checkedAt": null
-        },
-        "articlePriority": "高",
-        "confidence": "中",
-        "checkedAt": "2026-12-02T18:00:59.501Z"
-      },
-      {
-        "id": "research:2026-12-02:trend:pet-care:sweet-pet:10000177",
-        "candidateId": "trend:pet-care:sweet-pet:10000177",
-        "genre": "ペット用品",
-        "target": "犬や猫の生活用品を見直したい人",
-        "candidateType": "research",
-        "selectionStatus": "確認待ち",
-        "offer": {
-          "provider": "rakuten",
-          "name": "■最大ポイント10倍【12/4〜要エントリー】ロイヤルカナン FHN インドア 室内で生活する成猫用 生後12ヵ月齢から7歳まで 4kg (猫・キャット)[正規品]",
-          "price": 6476,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00s21j2.5dkfaa9e.g00s21j2.5dkfb5e8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsweet-pet%2F77687275%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-          "shopName": "スイートペット",
-          "rank": 30,
-          "reviewCount": 4586,
-          "reviewAverage": 4.82
-        },
-        "demandReason": [
-          "楽天ランキング30位を確認しました。",
-          "有効な季節テーマ「ペット用品」に一致しています。",
-          "評価4.82、レビュー4586件を確認しました。"
-        ],
-        "demandEvidence": [
-          {
-            "type": "楽天ランキング",
-            "source": "https://hb.afl.rakuten.co.jp/hgc/g00s21j2.5dkfaa9e.g00s21j2.5dkfb5e8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsweet-pet%2F77687275%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-            "checkedAt": "2026-12-02T18:00:59.501Z",
-            "detail": "ペット用品 / リアルタイムランキング 30位"
-          }
-        ],
-        "searchDemand": {
-          "monthlySearchVolume": null,
-          "status": "未取得",
-          "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
-        },
-        "relatedProducts": [
-          {
-            "id": "trend:pet-care:mizuomoi:10000002",
-            "name": "【365日最短当日出荷！】国産 天然水 500ml 42本 水 送料無料 ナチュラルミネラルウォーター 水想い ラベルレス 名峰 蔵王 軟水 宮城県 日本製 ローリングストック ペットボトル 500ミリリットル 備蓄",
-            "rank": 2
-          },
-          {
-            "id": "trend:pet-care:soukaidrink:10014294",
-            "name": "キリン 自然が磨いた天然水 ラベルレス(2L*9本入)【自然が磨いた天然水】[ペットボトル]",
-            "rank": 17
-          },
-          {
-            "id": "trend:pet-care:sweet-pet:10000042",
-            "name": "■最大ポイント10倍【12/4〜要エントリー】ロイヤルカナン BHN 柴犬 成犬用 生後10ヵ月齢以上 8kg (犬・ドッグ)[正規品]",
-            "rank": 68
-          },
-          {
-            "id": "trend:pet-care:nyanzaq:10035133",
-            "name": "ロイヤルカナン フィーライン ヘルス ニュートリション インドア(4kg)【d_rc】【d_rc15point】【dalc_royalcanin】【ロイヤルカナン(ROYAL CANIN)】[キャットフード]",
-            "rank": 69
-          }
-        ],
-        "referenceArticles": [],
-        "topReasonAnalysis": [],
-        "structurePatterns": [],
-        "comparisonAxes": [],
-        "demandScore": {
-          "components": [
-            {
-              "name": "楽天ランキング",
-              "available": true,
-              "score": 27,
-              "max": 30,
-              "reason": "楽天ランキング30位を確認しました。"
-            },
-            {
-              "name": "季節一致度",
-              "available": true,
-              "score": 14,
-              "max": 25,
-              "reason": "有効な季節テーマ「ペット用品」に一致しています。"
-            },
-            {
-              "name": "トレンド上昇",
-              "available": false,
-              "score": null,
-              "max": 20,
-              "reason": "前回比較できる順位履歴がありません。"
-            },
-            {
-              "name": "レビュー根拠",
-              "available": true,
-              "score": 14,
-              "max": 15,
-              "reason": "評価4.82、レビュー4586件を確認しました。"
-            },
-            {
-              "name": "競合記事数",
-              "available": false,
-              "score": null,
-              "max": 10,
-              "reason": "競合記事数は未確認です。"
-            }
-          ],
-          "score": 55,
-          "max": 70,
-          "normalized": 79,
-          "priority": "高",
-          "confidence": "中"
-        },
-        "experience": {
-          "type": "none",
-          "experienceId": null,
-          "checkedAt": null
-        },
-        "articlePriority": "高",
-        "confidence": "中",
-        "checkedAt": "2026-12-02T18:00:59.501Z"
-      },
-      {
-        "id": "research:2026-12-02:trend:pet-care:sweet-pet:10000042",
-        "candidateId": "trend:pet-care:sweet-pet:10000042",
-        "genre": "ペット用品",
-        "target": "犬や猫の生活用品を見直したい人",
-        "candidateType": "research",
-        "selectionStatus": "確認待ち",
-        "offer": {
-          "provider": "rakuten",
-          "name": "■最大ポイント10倍【12/4〜要エントリー】ロイヤルカナン BHN 柴犬 成犬用 生後10ヵ月齢以上 8kg (犬・ドッグ)[正規品]",
-          "price": 10600,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00s21j2.5dkfaa9e.g00s21j2.5dkfb5e8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsweet-pet%2F77450156%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-          "shopName": "スイートペット",
-          "rank": 68,
-          "reviewCount": 817,
-          "reviewAverage": 4.76
-        },
-        "demandReason": [
-          "楽天ランキング68位を確認しました。",
-          "有効な季節テーマ「ペット用品」に一致しています。",
-          "評価4.76、レビュー817件を確認しました。"
-        ],
-        "demandEvidence": [
-          {
-            "type": "楽天ランキング",
-            "source": "https://hb.afl.rakuten.co.jp/hgc/g00s21j2.5dkfaa9e.g00s21j2.5dkfb5e8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsweet-pet%2F77450156%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-            "checkedAt": "2026-12-02T18:00:59.501Z",
-            "detail": "ペット用品 / リアルタイムランキング 68位"
-          }
-        ],
-        "searchDemand": {
-          "monthlySearchVolume": null,
-          "status": "未取得",
-          "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
-        },
-        "relatedProducts": [
-          {
-            "id": "trend:pet-care:mizuomoi:10000002",
-            "name": "【365日最短当日出荷！】国産 天然水 500ml 42本 水 送料無料 ナチュラルミネラルウォーター 水想い ラベルレス 名峰 蔵王 軟水 宮城県 日本製 ローリングストック ペットボトル 500ミリリットル 備蓄",
-            "rank": 2
-          },
-          {
-            "id": "trend:pet-care:soukaidrink:10014294",
-            "name": "キリン 自然が磨いた天然水 ラベルレス(2L*9本入)【自然が磨いた天然水】[ペットボトル]",
-            "rank": 17
-          },
-          {
-            "id": "trend:pet-care:sweet-pet:10000177",
-            "name": "■最大ポイント10倍【12/4〜要エントリー】ロイヤルカナン FHN インドア 室内で生活する成猫用 生後12ヵ月齢から7歳まで 4kg (猫・キャット)[正規品]",
-            "rank": 30
-          },
-          {
-            "id": "trend:pet-care:nyanzaq:10035133",
-            "name": "ロイヤルカナン フィーライン ヘルス ニュートリション インドア(4kg)【d_rc】【d_rc15point】【dalc_royalcanin】【ロイヤルカナン(ROYAL CANIN)】[キャットフード]",
-            "rank": 69
-          }
-        ],
-        "referenceArticles": [],
-        "topReasonAnalysis": [],
-        "structurePatterns": [],
-        "comparisonAxes": [],
-        "demandScore": {
-          "components": [
-            {
-              "name": "楽天ランキング",
-              "available": true,
-              "score": 23,
-              "max": 30,
-              "reason": "楽天ランキング68位を確認しました。"
-            },
-            {
-              "name": "季節一致度",
-              "available": true,
-              "score": 14,
-              "max": 25,
-              "reason": "有効な季節テーマ「ペット用品」に一致しています。"
-            },
-            {
-              "name": "トレンド上昇",
-              "available": false,
-              "score": null,
-              "max": 20,
-              "reason": "前回比較できる順位履歴がありません。"
-            },
-            {
-              "name": "レビュー根拠",
-              "available": true,
-              "score": 11,
-              "max": 15,
-              "reason": "評価4.76、レビュー817件を確認しました。"
-            },
-            {
-              "name": "競合記事数",
-              "available": false,
-              "score": null,
-              "max": 10,
-              "reason": "競合記事数は未確認です。"
-            }
-          ],
-          "score": 48,
-          "max": 70,
-          "normalized": 69,
-          "priority": "中",
-          "confidence": "中"
-        },
-        "experience": {
-          "type": "none",
-          "experienceId": null,
-          "checkedAt": null
-        },
-        "articlePriority": "中",
-        "confidence": "中",
-        "checkedAt": "2026-12-02T18:00:59.501Z"
-      },
-      {
-        "id": "research:2026-12-02:trend:pet-care:nyanzaq:10035133",
-        "candidateId": "trend:pet-care:nyanzaq:10035133",
-        "genre": "ペット用品",
-        "target": "犬や猫の生活用品を見直したい人",
-        "candidateType": "research",
-        "selectionStatus": "確認待ち",
-        "offer": {
-          "provider": "rakuten",
-          "name": "ロイヤルカナン フィーライン ヘルス ニュートリション インドア(4kg)【d_rc】【d_rc15point】【dalc_royalcanin】【ロイヤルカナン(ROYAL CANIN)】[キャットフード]",
-          "price": 6476,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00q36g2.5dkfa23b.g00q36g2.5dkfbcb3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnyanzaq%2F3182550706933%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-          "shopName": "楽天24 ペット館",
-          "rank": 69,
-          "reviewCount": 441,
-          "reviewAverage": 4.55
-        },
-        "demandReason": [
-          "楽天ランキング69位を確認しました。",
-          "有効な季節テーマ「ペット用品」に一致しています。",
-          "評価4.55、レビュー441件を確認しました。"
-        ],
-        "demandEvidence": [
-          {
-            "type": "楽天ランキング",
-            "source": "https://hb.afl.rakuten.co.jp/hgc/g00q36g2.5dkfa23b.g00q36g2.5dkfbcb3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnyanzaq%2F3182550706933%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-            "checkedAt": "2026-12-02T18:00:59.501Z",
-            "detail": "ペット用品 / リアルタイムランキング 69位"
-          }
-        ],
-        "searchDemand": {
-          "monthlySearchVolume": null,
-          "status": "未取得",
-          "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
-        },
-        "relatedProducts": [
-          {
-            "id": "trend:pet-care:mizuomoi:10000002",
-            "name": "【365日最短当日出荷！】国産 天然水 500ml 42本 水 送料無料 ナチュラルミネラルウォーター 水想い ラベルレス 名峰 蔵王 軟水 宮城県 日本製 ローリングストック ペットボトル 500ミリリットル 備蓄",
-            "rank": 2
-          },
-          {
-            "id": "trend:pet-care:soukaidrink:10014294",
-            "name": "キリン 自然が磨いた天然水 ラベルレス(2L*9本入)【自然が磨いた天然水】[ペットボトル]",
-            "rank": 17
-          },
-          {
-            "id": "trend:pet-care:sweet-pet:10000177",
-            "name": "■最大ポイント10倍【12/4〜要エントリー】ロイヤルカナン FHN インドア 室内で生活する成猫用 生後12ヵ月齢から7歳まで 4kg (猫・キャット)[正規品]",
-            "rank": 30
-          },
-          {
-            "id": "trend:pet-care:sweet-pet:10000042",
-            "name": "■最大ポイント10倍【12/4〜要エントリー】ロイヤルカナン BHN 柴犬 成犬用 生後10ヵ月齢以上 8kg (犬・ドッグ)[正規品]",
-            "rank": 68
-          }
-        ],
-        "referenceArticles": [],
-        "topReasonAnalysis": [],
-        "structurePatterns": [],
-        "comparisonAxes": [],
-        "demandScore": {
-          "components": [
-            {
-              "name": "楽天ランキング",
-              "available": true,
-              "score": 23,
-              "max": 30,
-              "reason": "楽天ランキング69位を確認しました。"
-            },
-            {
-              "name": "季節一致度",
-              "available": true,
-              "score": 14,
-              "max": 25,
-              "reason": "有効な季節テーマ「ペット用品」に一致しています。"
-            },
-            {
-              "name": "トレンド上昇",
-              "available": false,
-              "score": null,
-              "max": 20,
-              "reason": "前回比較できる順位履歴がありません。"
-            },
-            {
-              "name": "レビュー根拠",
-              "available": true,
-              "score": 10,
-              "max": 15,
-              "reason": "評価4.55、レビュー441件を確認しました。"
+              "reason": "評価4.65、レビュー3022件を確認しました。"
             },
             {
               "name": "競合記事数",
@@ -2078,36 +221,36 @@
         },
         "articlePriority": "中",
         "confidence": "中",
-        "checkedAt": "2026-12-02T18:00:59.501Z"
+        "checkedAt": "2026-12-03T21:59:19.827Z"
       },
       {
-        "id": "research:2026-12-02:trend:baby-kids:babycresco:10000580",
-        "candidateId": "trend:baby-kids:babycresco:10000580",
-        "genre": "子育て・ベビー",
-        "target": "子どもの生活用品を効率よく選びたい人",
-        "candidateType": "discovery",
+        "id": "research:2026-12-03:trend:kitchen:kashiwa01:10000321",
+        "candidateId": "trend:kitchen:kashiwa01:10000321",
+        "genre": "キッチン・調理",
+        "target": "料理や片付けを効率よくしたい人",
+        "candidateType": "research",
         "selectionStatus": "確認待ち",
         "offer": {
           "provider": "rakuten",
-          "name": "アロベビー ミルクローション 大容量サイズ 380ml 選べる本数 【公式】 ベビーローション ALOBABY 送料無料 オーガニック ベビー オイル クリーム ボディミルク スキンケア 赤ちゃん 新生児 子供 キッズ 保湿剤 無添加 国産【142】",
-          "price": 5280,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00rxp32.5dkfa19d.g00rxp32.5dkfb409/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbabycresco%2Falobaby_09%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-          "shopName": "SOLIA SHOP",
-          "rank": 6,
-          "reviewCount": 1564,
-          "reviewAverage": 4.54
+          "name": "【12/4〜MAX99%OFFクーポン】耐熱ガラス 保存容器 7点セット 密閉 蓋付き 食洗機対応 電子レンジ オーブン 冷凍 保存 240ml 560ml 1370ml バルブ付き つくりおき 作り置き 容器 パッキン 角型 長方形 正方形 透明",
+          "price": 9680,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00uoes2.5dkfa216.g00uoes2.5dkfbc13/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkashiwa01%2Fksw-kc0001%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "shopName": "柏楽天市場店",
+          "rank": 297,
+          "reviewCount": 57,
+          "reviewAverage": 4.37
         },
         "demandReason": [
-          "楽天ランキング6位を確認しました。",
-          "有効な季節テーマ「子育て・ベビー」に一致しています。",
-          "評価4.54、レビュー1564件を確認しました。"
+          "楽天ランキング297位を確認しました。",
+          "有効な季節テーマ「キッチン・調理」に一致しています。",
+          "評価4.37、レビュー57件を確認しました。"
         ],
         "demandEvidence": [
           {
             "type": "楽天ランキング",
-            "source": "https://hb.afl.rakuten.co.jp/hgc/g00rxp32.5dkfa19d.g00rxp32.5dkfb409/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbabycresco%2Falobaby_09%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-            "checkedAt": "2026-12-02T18:00:59.501Z",
-            "detail": "子育て・ベビー / リアルタイムランキング 6位"
+            "source": "https://hb.afl.rakuten.co.jp/hgc/g00uoes2.5dkfa216.g00uoes2.5dkfbc13/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkashiwa01%2Fksw-kc0001%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+            "checkedAt": "2026-12-03T21:59:19.827Z",
+            "detail": "キッチン・調理 / リアルタイムランキング 297位"
           }
         ],
         "searchDemand": {
@@ -2117,24 +260,14 @@
         },
         "relatedProducts": [
           {
-            "id": "trend:baby-kids:x-plosion:10000023",
-            "name": "プロテイン WPC エクスプロージョン 3kg ミルクチョコレート味 ホエイプロテイン 3キロ 最安値 大容量 筋肉 タンパク質 高たんぱく 運動 ダイエット 置き換え 男性 女性 子供 こども",
-            "rank": 49
+            "id": "trend:kitchen:hotch-potch:10017531",
+            "name": "◆楽天1位◆スープメーカー【豪華選べる特典】自動調理ポット【30レシピ付】レコルト recolte 自動調理ポット ブレンダー ミキサー 氷も砕ける フードプロセッサー スープ 豆乳 600ml 豆乳メーカー スムージーメーカー ポタージュ 離乳食 RSY-2【ポイント10倍】",
+            "rank": 110
           },
           {
-            "id": "trend:baby-kids:kenkocom:12210207",
-            "name": "リフレ はくパンツ BIG 3L 無地段ケース(14枚×4袋入)【リフレはくパンツSS・BIG】[大人用おむつ 紙パンツ 大きい人 大きめ 介護 オムツ]",
-            "rank": 107
-          },
-          {
-            "id": "trend:baby-kids:babycresco:10000571",
-            "name": "【4日20時よりMAX30%OFF】【公式】 アロベビー ミルクローション 150ml／80ml ベビーローション ベビーオイル ベビースキンケア ベビークリーム 乳液 赤ちゃん 新生児 子供 キッズ オーガニック 国産 無添加 保湿 ALOBABY alobaby 送料無料",
-            "rank": 135
-          },
-          {
-            "id": "trend:baby-kids:netbaby:10024553",
-            "name": "【1種類を選べる】ムーニーマン 紙おむつ パンツ(4個セット)【ムーニーマン低刺激であんしん】[おむつ トイレ ケアグッズ オムツ]",
-            "rank": 169
+            "id": "trend:kitchen:motonland:10000061",
+            "name": "【12/4 20時～1,000円OFFクーポン有】 ＼累計28万個売上／ローストビーフ 3個セット ブラックフライデー ギフト お歳暮 クリスマス おせち 高級 お取り寄せグルメ カナディアン・ローストビーフ 1kg かたまり ブロック 小分け ソース付き オードブル 贈り物 お祝い 低温調理",
+            "rank": 111
           }
         ],
         "referenceArticles": [],
@@ -2146,16 +279,125 @@
             {
               "name": "楽天ランキング",
               "available": true,
-              "score": 30,
+              "score": 1,
               "max": 30,
-              "reason": "楽天ランキング6位を確認しました。"
+              "reason": "楽天ランキング297位を確認しました。"
             },
             {
               "name": "季節一致度",
               "available": true,
-              "score": 14,
+              "score": 15,
               "max": 25,
-              "reason": "有効な季節テーマ「子育て・ベビー」に一致しています。"
+              "reason": "有効な季節テーマ「キッチン・調理」に一致しています。"
+            },
+            {
+              "name": "トレンド上昇",
+              "available": false,
+              "score": null,
+              "max": 20,
+              "reason": "前回比較できる順位履歴がありません。"
+            },
+            {
+              "name": "レビュー根拠",
+              "available": true,
+              "score": 7,
+              "max": 15,
+              "reason": "評価4.37、レビュー57件を確認しました。"
+            },
+            {
+              "name": "競合記事数",
+              "available": false,
+              "score": null,
+              "max": 10,
+              "reason": "競合記事数は未確認です。"
+            }
+          ],
+          "score": 23,
+          "max": 70,
+          "normalized": 33,
+          "priority": "低",
+          "confidence": "中"
+        },
+        "experience": {
+          "type": "none",
+          "experienceId": null,
+          "checkedAt": null
+        },
+        "articlePriority": "低",
+        "confidence": "中",
+        "checkedAt": "2026-12-03T21:59:19.827Z"
+      },
+      {
+        "id": "research:2026-12-03:trend:storage-interior:zoff:10004562",
+        "candidateId": "trend:storage-interior:zoff:10004562",
+        "genre": "収納・インテリア",
+        "target": "部屋をすっきり使いたい人",
+        "candidateType": "discovery",
+        "selectionStatus": "確認待ち",
+        "offer": {
+          "provider": "rakuten",
+          "name": "|【Zoff 福袋2027 】〈27年1月上旬頃から順次発送〉ゾフ店舗で使える10,000円のメガネ券・調光レンズクーポン付き！ 在庫なくなり次第販売終了 LISA LARSON メガネラグ メガネマット メガネ置き リサラーソン マイキー メガネ 福袋 レディース メンズ ブラックフライデー",
+          "price": 6600,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00s2yh2.5dkfa57f.g00s2yh2.5dkfb5cb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fzoff%2Flucky_bag_ec%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "shopName": "Zoff （ゾフ）　楽天市場店",
+          "rank": 33,
+          "reviewCount": 1077,
+          "reviewAverage": 4.39
+        },
+        "demandReason": [
+          "楽天ランキング33位を確認しました。",
+          "有効な季節テーマ「収納・インテリア」に一致しています。",
+          "評価4.39、レビュー1077件を確認しました。"
+        ],
+        "demandEvidence": [
+          {
+            "type": "楽天ランキング",
+            "source": "https://hb.afl.rakuten.co.jp/hgc/g00s2yh2.5dkfa57f.g00s2yh2.5dkfb5cb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fzoff%2Flucky_bag_ec%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+            "checkedAt": "2026-12-03T21:59:19.827Z",
+            "detail": "収納・インテリア / リアルタイムランキング 33位"
+          }
+        ],
+        "searchDemand": {
+          "monthlySearchVolume": null,
+          "status": "未取得",
+          "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
+        },
+        "relatedProducts": [
+          {
+            "id": "trend:storage-interior:motonland:10000061",
+            "name": "【12/4 20時～1,000円OFFクーポン有】 ＼累計28万個売上／ローストビーフ 3個セット ブラックフライデー ギフト お歳暮 クリスマス おせち 高級 お取り寄せグルメ カナディアン・ローストビーフ 1kg かたまり ブロック 小分け ソース付き オードブル 贈り物 お祝い 低温調理",
+            "rank": 111
+          },
+          {
+            "id": "trend:storage-interior:kagu-orangeinterior:10006477",
+            "name": "[10%offクーポン4日〜] ダイニングセット ダイニングテーブルセット 4人掛け 低め ベンチ ダイニングテーブルセット4人 北欧 ソファダイニングセット 4人 テーブルセット ダイニング ホワイト しろ 白い ダイニングテーブル 160 ダイニングチェア",
+            "rank": 235
+          },
+          {
+            "id": "trend:storage-interior:sawaicoffee-tea:10001136",
+            "name": "澤井珈琲｜送料無料 コーヒー コーヒー豆 コーヒー粉 珈琲豆 豆のまま \"グルメ大賞9度受賞の1番選ばれるコーヒーセット\" 1kg 2kg 3kg 抱えきれないコーヒー福袋 フォルティシモ ビクトリー 人気 ブラジル エチオピア 中強煎り 深煎り リラックスタイム 【RD】【TS】",
+            "rank": 274
+          }
+        ],
+        "referenceArticles": [],
+        "topReasonAnalysis": [],
+        "structurePatterns": [],
+        "comparisonAxes": [],
+        "demandScore": {
+          "components": [
+            {
+              "name": "楽天ランキング",
+              "available": true,
+              "score": 27,
+              "max": 30,
+              "reason": "楽天ランキング33位を確認しました。"
+            },
+            {
+              "name": "季節一致度",
+              "available": true,
+              "score": 15,
+              "max": 25,
+              "reason": "有効な季節テーマ「収納・インテリア」に一致しています。"
             },
             {
               "name": "トレンド上昇",
@@ -2169,7 +411,7 @@
               "available": true,
               "score": 12,
               "max": 15,
-              "reason": "評価4.54、レビュー1564件を確認しました。"
+              "reason": "評価4.39、レビュー1077件を確認しました。"
             },
             {
               "name": "競合記事数",
@@ -2179,9 +421,9 @@
               "reason": "競合記事数は未確認です。"
             }
           ],
-          "score": 56,
+          "score": 54,
           "max": 70,
-          "normalized": 80,
+          "normalized": 77,
           "priority": "高",
           "confidence": "中"
         },
@@ -2192,36 +434,36 @@
         },
         "articlePriority": "高",
         "confidence": "中",
-        "checkedAt": "2026-12-02T18:00:59.501Z"
+        "checkedAt": "2026-12-03T21:59:19.827Z"
       },
       {
-        "id": "research:2026-12-02:trend:baby-kids:x-plosion:10000023",
-        "candidateId": "trend:baby-kids:x-plosion:10000023",
-        "genre": "子育て・ベビー",
-        "target": "子どもの生活用品を効率よく選びたい人",
+        "id": "research:2026-12-03:trend:storage-interior:motonland:10000061",
+        "candidateId": "trend:storage-interior:motonland:10000061",
+        "genre": "収納・インテリア",
+        "target": "部屋をすっきり使いたい人",
         "candidateType": "research",
         "selectionStatus": "確認待ち",
         "offer": {
           "provider": "rakuten",
-          "name": "プロテイン WPC エクスプロージョン 3kg ミルクチョコレート味 ホエイプロテイン 3キロ 最安値 大容量 筋肉 タンパク質 高たんぱく 運動 ダイエット 置き換え 男性 女性 子供 こども",
-          "price": 13790,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00sxk42.5dkfacca.g00sxk42.5dkfb4c0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fx-plosion%2F10000019%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-          "shopName": "X-PLOSION 公式オンラインショップ",
-          "rank": 49,
-          "reviewCount": 2462,
-          "reviewAverage": 4.44
+          "name": "【12/4 20時～1,000円OFFクーポン有】 ＼累計28万個売上／ローストビーフ 3個セット ブラックフライデー ギフト お歳暮 クリスマス おせち 高級 お取り寄せグルメ カナディアン・ローストビーフ 1kg かたまり ブロック 小分け ソース付き オードブル 贈り物 お祝い 低温調理",
+          "price": 4990,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00qdd52.5dkfa90c.g00qdd52.5dkfbdfe/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmotonland%2F10000060%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "shopName": "カナダビーフ館",
+          "rank": 111,
+          "reviewCount": 3022,
+          "reviewAverage": 4.65
         },
         "demandReason": [
-          "楽天ランキング49位を確認しました。",
-          "有効な季節テーマ「子育て・ベビー」に一致しています。",
-          "評価4.44、レビュー2462件を確認しました。"
+          "楽天ランキング111位を確認しました。",
+          "有効な季節テーマ「収納・インテリア」に一致しています。",
+          "評価4.65、レビュー3022件を確認しました。"
         ],
         "demandEvidence": [
           {
             "type": "楽天ランキング",
-            "source": "https://hb.afl.rakuten.co.jp/hgc/g00sxk42.5dkfacca.g00sxk42.5dkfb4c0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fx-plosion%2F10000019%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-            "checkedAt": "2026-12-02T18:00:59.501Z",
-            "detail": "子育て・ベビー / リアルタイムランキング 49位"
+            "source": "https://hb.afl.rakuten.co.jp/hgc/g00qdd52.5dkfa90c.g00qdd52.5dkfbdfe/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmotonland%2F10000060%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+            "checkedAt": "2026-12-03T21:59:19.827Z",
+            "detail": "収納・インテリア / リアルタイムランキング 111位"
           }
         ],
         "searchDemand": {
@@ -2231,24 +473,19 @@
         },
         "relatedProducts": [
           {
-            "id": "trend:baby-kids:babycresco:10000580",
-            "name": "アロベビー ミルクローション 大容量サイズ 380ml 選べる本数 【公式】 ベビーローション ALOBABY 送料無料 オーガニック ベビー オイル クリーム ボディミルク スキンケア 赤ちゃん 新生児 子供 キッズ 保湿剤 無添加 国産【142】",
-            "rank": 6
+            "id": "trend:storage-interior:zoff:10004562",
+            "name": "|【Zoff 福袋2027 】〈27年1月上旬頃から順次発送〉ゾフ店舗で使える10,000円のメガネ券・調光レンズクーポン付き！ 在庫なくなり次第販売終了 LISA LARSON メガネラグ メガネマット メガネ置き リサラーソン マイキー メガネ 福袋 レディース メンズ ブラックフライデー",
+            "rank": 33
           },
           {
-            "id": "trend:baby-kids:kenkocom:12210207",
-            "name": "リフレ はくパンツ BIG 3L 無地段ケース(14枚×4袋入)【リフレはくパンツSS・BIG】[大人用おむつ 紙パンツ 大きい人 大きめ 介護 オムツ]",
-            "rank": 107
+            "id": "trend:storage-interior:kagu-orangeinterior:10006477",
+            "name": "[10%offクーポン4日〜] ダイニングセット ダイニングテーブルセット 4人掛け 低め ベンチ ダイニングテーブルセット4人 北欧 ソファダイニングセット 4人 テーブルセット ダイニング ホワイト しろ 白い ダイニングテーブル 160 ダイニングチェア",
+            "rank": 235
           },
           {
-            "id": "trend:baby-kids:babycresco:10000571",
-            "name": "【4日20時よりMAX30%OFF】【公式】 アロベビー ミルクローション 150ml／80ml ベビーローション ベビーオイル ベビースキンケア ベビークリーム 乳液 赤ちゃん 新生児 子供 キッズ オーガニック 国産 無添加 保湿 ALOBABY alobaby 送料無料",
-            "rank": 135
-          },
-          {
-            "id": "trend:baby-kids:netbaby:10024553",
-            "name": "【1種類を選べる】ムーニーマン 紙おむつ パンツ(4個セット)【ムーニーマン低刺激であんしん】[おむつ トイレ ケアグッズ オムツ]",
-            "rank": 169
+            "id": "trend:storage-interior:sawaicoffee-tea:10001136",
+            "name": "澤井珈琲｜送料無料 コーヒー コーヒー豆 コーヒー粉 珈琲豆 豆のまま \"グルメ大賞9度受賞の1番選ばれるコーヒーセット\" 1kg 2kg 3kg 抱えきれないコーヒー福袋 フォルティシモ ビクトリー 人気 ブラジル エチオピア 中強煎り 深煎り リラックスタイム 【RD】【TS】",
+            "rank": 274
           }
         ],
         "referenceArticles": [],
@@ -2260,16 +497,16 @@
             {
               "name": "楽天ランキング",
               "available": true,
-              "score": 25,
+              "score": 19,
               "max": 30,
-              "reason": "楽天ランキング49位を確認しました。"
+              "reason": "楽天ランキング111位を確認しました。"
             },
             {
               "name": "季節一致度",
               "available": true,
-              "score": 14,
+              "score": 15,
               "max": 25,
-              "reason": "有効な季節テーマ「子育て・ベビー」に一致しています。"
+              "reason": "有効な季節テーマ「収納・インテリア」に一致しています。"
             },
             {
               "name": "トレンド上昇",
@@ -2283,7 +520,869 @@
               "available": true,
               "score": 13,
               "max": 15,
-              "reason": "評価4.44、レビュー2462件を確認しました。"
+              "reason": "評価4.65、レビュー3022件を確認しました。"
+            },
+            {
+              "name": "競合記事数",
+              "available": false,
+              "score": null,
+              "max": 10,
+              "reason": "競合記事数は未確認です。"
+            }
+          ],
+          "score": 47,
+          "max": 70,
+          "normalized": 67,
+          "priority": "中",
+          "confidence": "中"
+        },
+        "experience": {
+          "type": "none",
+          "experienceId": null,
+          "checkedAt": null
+        },
+        "articlePriority": "中",
+        "confidence": "中",
+        "checkedAt": "2026-12-03T21:59:19.827Z"
+      },
+      {
+        "id": "research:2026-12-03:trend:storage-interior:kagu-orangeinterior:10006477",
+        "candidateId": "trend:storage-interior:kagu-orangeinterior:10006477",
+        "genre": "収納・インテリア",
+        "target": "部屋をすっきり使いたい人",
+        "candidateType": "research",
+        "selectionStatus": "確認待ち",
+        "offer": {
+          "provider": "rakuten",
+          "name": "[10%offクーポン4日〜] ダイニングセット ダイニングテーブルセット 4人掛け 低め ベンチ ダイニングテーブルセット4人 北欧 ソファダイニングセット 4人 テーブルセット ダイニング ホワイト しろ 白い ダイニングテーブル 160 ダイニングチェア",
+          "price": 19800,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00qvn72.5dkfa91d.g00qvn72.5dkfba79/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkagu-orangeinterior%2F10006477%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "shopName": "オレンジインテリア",
+          "rank": 235,
+          "reviewCount": 134,
+          "reviewAverage": 4.27
+        },
+        "demandReason": [
+          "楽天ランキング235位を確認しました。",
+          "有効な季節テーマ「収納・インテリア」に一致しています。",
+          "評価4.27、レビュー134件を確認しました。"
+        ],
+        "demandEvidence": [
+          {
+            "type": "楽天ランキング",
+            "source": "https://hb.afl.rakuten.co.jp/hgc/g00qvn72.5dkfa91d.g00qvn72.5dkfba79/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkagu-orangeinterior%2F10006477%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+            "checkedAt": "2026-12-03T21:59:19.827Z",
+            "detail": "収納・インテリア / リアルタイムランキング 235位"
+          }
+        ],
+        "searchDemand": {
+          "monthlySearchVolume": null,
+          "status": "未取得",
+          "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
+        },
+        "relatedProducts": [
+          {
+            "id": "trend:storage-interior:zoff:10004562",
+            "name": "|【Zoff 福袋2027 】〈27年1月上旬頃から順次発送〉ゾフ店舗で使える10,000円のメガネ券・調光レンズクーポン付き！ 在庫なくなり次第販売終了 LISA LARSON メガネラグ メガネマット メガネ置き リサラーソン マイキー メガネ 福袋 レディース メンズ ブラックフライデー",
+            "rank": 33
+          },
+          {
+            "id": "trend:storage-interior:motonland:10000061",
+            "name": "【12/4 20時～1,000円OFFクーポン有】 ＼累計28万個売上／ローストビーフ 3個セット ブラックフライデー ギフト お歳暮 クリスマス おせち 高級 お取り寄せグルメ カナディアン・ローストビーフ 1kg かたまり ブロック 小分け ソース付き オードブル 贈り物 お祝い 低温調理",
+            "rank": 111
+          },
+          {
+            "id": "trend:storage-interior:sawaicoffee-tea:10001136",
+            "name": "澤井珈琲｜送料無料 コーヒー コーヒー豆 コーヒー粉 珈琲豆 豆のまま \"グルメ大賞9度受賞の1番選ばれるコーヒーセット\" 1kg 2kg 3kg 抱えきれないコーヒー福袋 フォルティシモ ビクトリー 人気 ブラジル エチオピア 中強煎り 深煎り リラックスタイム 【RD】【TS】",
+            "rank": 274
+          }
+        ],
+        "referenceArticles": [],
+        "topReasonAnalysis": [],
+        "structurePatterns": [],
+        "comparisonAxes": [],
+        "demandScore": {
+          "components": [
+            {
+              "name": "楽天ランキング",
+              "available": true,
+              "score": 7,
+              "max": 30,
+              "reason": "楽天ランキング235位を確認しました。"
+            },
+            {
+              "name": "季節一致度",
+              "available": true,
+              "score": 15,
+              "max": 25,
+              "reason": "有効な季節テーマ「収納・インテリア」に一致しています。"
+            },
+            {
+              "name": "トレンド上昇",
+              "available": false,
+              "score": null,
+              "max": 20,
+              "reason": "前回比較できる順位履歴がありません。"
+            },
+            {
+              "name": "レビュー根拠",
+              "available": true,
+              "score": 8,
+              "max": 15,
+              "reason": "評価4.27、レビュー134件を確認しました。"
+            },
+            {
+              "name": "競合記事数",
+              "available": false,
+              "score": null,
+              "max": 10,
+              "reason": "競合記事数は未確認です。"
+            }
+          ],
+          "score": 30,
+          "max": 70,
+          "normalized": 43,
+          "priority": "低",
+          "confidence": "中"
+        },
+        "experience": {
+          "type": "none",
+          "experienceId": null,
+          "checkedAt": null
+        },
+        "articlePriority": "低",
+        "confidence": "中",
+        "checkedAt": "2026-12-03T21:59:19.827Z"
+      },
+      {
+        "id": "research:2026-12-03:trend:storage-interior:sawaicoffee-tea:10001136",
+        "candidateId": "trend:storage-interior:sawaicoffee-tea:10001136",
+        "genre": "収納・インテリア",
+        "target": "部屋をすっきり使いたい人",
+        "candidateType": "research",
+        "selectionStatus": "確認待ち",
+        "offer": {
+          "provider": "rakuten",
+          "name": "澤井珈琲｜送料無料 コーヒー コーヒー豆 コーヒー粉 珈琲豆 豆のまま \"グルメ大賞9度受賞の1番選ばれるコーヒーセット\" 1kg 2kg 3kg 抱えきれないコーヒー福袋 フォルティシモ ビクトリー 人気 ブラジル エチオピア 中強煎り 深煎り リラックスタイム 【RD】【TS】",
+          "price": 2788,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00powb2.5dkfa82b.g00powb2.5dkfbecc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsawaicoffee-tea%2Fac-sale-1960%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "shopName": "澤井珈琲Beans＆Leaf",
+          "rank": 274,
+          "reviewCount": 50634,
+          "reviewAverage": 4.7
+        },
+        "demandReason": [
+          "楽天ランキング274位を確認しました。",
+          "有効な季節テーマ「収納・インテリア」に一致しています。",
+          "評価4.7、レビュー50634件を確認しました。"
+        ],
+        "demandEvidence": [
+          {
+            "type": "楽天ランキング",
+            "source": "https://hb.afl.rakuten.co.jp/hgc/g00powb2.5dkfa82b.g00powb2.5dkfbecc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsawaicoffee-tea%2Fac-sale-1960%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+            "checkedAt": "2026-12-03T21:59:19.827Z",
+            "detail": "収納・インテリア / リアルタイムランキング 274位"
+          }
+        ],
+        "searchDemand": {
+          "monthlySearchVolume": null,
+          "status": "未取得",
+          "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
+        },
+        "relatedProducts": [
+          {
+            "id": "trend:storage-interior:zoff:10004562",
+            "name": "|【Zoff 福袋2027 】〈27年1月上旬頃から順次発送〉ゾフ店舗で使える10,000円のメガネ券・調光レンズクーポン付き！ 在庫なくなり次第販売終了 LISA LARSON メガネラグ メガネマット メガネ置き リサラーソン マイキー メガネ 福袋 レディース メンズ ブラックフライデー",
+            "rank": 33
+          },
+          {
+            "id": "trend:storage-interior:motonland:10000061",
+            "name": "【12/4 20時～1,000円OFFクーポン有】 ＼累計28万個売上／ローストビーフ 3個セット ブラックフライデー ギフト お歳暮 クリスマス おせち 高級 お取り寄せグルメ カナディアン・ローストビーフ 1kg かたまり ブロック 小分け ソース付き オードブル 贈り物 お祝い 低温調理",
+            "rank": 111
+          },
+          {
+            "id": "trend:storage-interior:kagu-orangeinterior:10006477",
+            "name": "[10%offクーポン4日〜] ダイニングセット ダイニングテーブルセット 4人掛け 低め ベンチ ダイニングテーブルセット4人 北欧 ソファダイニングセット 4人 テーブルセット ダイニング ホワイト しろ 白い ダイニングテーブル 160 ダイニングチェア",
+            "rank": 235
+          }
+        ],
+        "referenceArticles": [],
+        "topReasonAnalysis": [],
+        "structurePatterns": [],
+        "comparisonAxes": [],
+        "demandScore": {
+          "components": [
+            {
+              "name": "楽天ランキング",
+              "available": true,
+              "score": 3,
+              "max": 30,
+              "reason": "楽天ランキング274位を確認しました。"
+            },
+            {
+              "name": "季節一致度",
+              "available": true,
+              "score": 15,
+              "max": 25,
+              "reason": "有効な季節テーマ「収納・インテリア」に一致しています。"
+            },
+            {
+              "name": "トレンド上昇",
+              "available": false,
+              "score": null,
+              "max": 20,
+              "reason": "前回比較できる順位履歴がありません。"
+            },
+            {
+              "name": "レビュー根拠",
+              "available": true,
+              "score": 15,
+              "max": 15,
+              "reason": "評価4.7、レビュー50634件を確認しました。"
+            },
+            {
+              "name": "競合記事数",
+              "available": false,
+              "score": null,
+              "max": 10,
+              "reason": "競合記事数は未確認です。"
+            }
+          ],
+          "score": 33,
+          "max": 70,
+          "normalized": 47,
+          "priority": "中",
+          "confidence": "中"
+        },
+        "experience": {
+          "type": "none",
+          "experienceId": null,
+          "checkedAt": null
+        },
+        "articlePriority": "中",
+        "confidence": "中",
+        "checkedAt": "2026-12-03T21:59:19.827Z"
+      },
+      {
+        "id": "research:2026-12-03:trend:beauty-grooming:suisosum-shop:10000305",
+        "candidateId": "trend:beauty-grooming:suisosum-shop:10000305",
+        "genre": "美容・身だしなみ",
+        "target": "毎日の身だしなみ用品を見直したい人",
+        "candidateType": "discovery",
+        "selectionStatus": "確認待ち",
+        "offer": {
+          "provider": "rakuten",
+          "name": "【12月4日19:59まで】＼赤字覚悟の60％→2960円／ ヘアケアセット ヘアオイル 酸熱トリートメント ヘアウォーター ヘアミスト 酸熱 トリートメント オーガニック 成分配合 アウトバス トリートメント スタイリング 80ml 香り ダメージケア",
+          "price": 2960,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00szo92.5dkfa7ef.g00szo92.5dkfb446/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsuisosum-shop%2Fh_and_haircare_c_set%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "shopName": "SUISOSUM公式 楽天市場店",
+          "rank": 9,
+          "reviewCount": 63,
+          "reviewAverage": 4.16
+        },
+        "demandReason": [
+          "楽天ランキング9位を確認しました。",
+          "有効な季節テーマ「美容・身だしなみ」に一致しています。",
+          "評価4.16、レビュー63件を確認しました。"
+        ],
+        "demandEvidence": [
+          {
+            "type": "楽天ランキング",
+            "source": "https://hb.afl.rakuten.co.jp/hgc/g00szo92.5dkfa7ef.g00szo92.5dkfb446/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsuisosum-shop%2Fh_and_haircare_c_set%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+            "checkedAt": "2026-12-03T21:59:19.827Z",
+            "detail": "美容・身だしなみ / リアルタイムランキング 9位"
+          }
+        ],
+        "searchDemand": {
+          "monthlySearchVolume": null,
+          "status": "未取得",
+          "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
+        },
+        "relatedProducts": [
+          {
+            "id": "trend:beauty-grooming:kobe-beauty-labo:10002843",
+            "name": "【 UNIPLEX ユニプレックス ボンド メルティライト シャンプー トリートメント セット 】 世界初 質感改善 シャンプー ダメージケア うねり 広がり ごわつき 髪質改善 なめらか泡 柔らかい髪 ボンディングケア シアーネロリ ジャスミン",
+            "rank": 79
+          },
+          {
+            "id": "trend:beauty-grooming:attenir:10000252",
+            "name": "【ポイント10倍！12月4日20:00〜12月11日01:59】 大容量 スキンクリア クレンズ オイル 350mL 大容量 ボトル / つめかえ用 (4種) [クレンジング クレンジングオイル メイク落とし 毛穴 くすみ エイジングケア 洗顔 角質 角栓 詰め替え 毛穴クレンジング アテニア 公式]",
+            "rank": 142
+          },
+          {
+            "id": "trend:beauty-grooming:loa-official:10000000",
+            "name": "【楽天ベスコス受賞】【公式】LOA THE OIL ロア ザ オイル 30ml/100ml ヘアオイル ロアオイル スタイリング剤 ボディオイル アウトバス 洗い流さないトリートメント パフュームオイル 送料無料 メーカー公式 ギフト LOATHEOIL",
+            "rank": 153
+          }
+        ],
+        "referenceArticles": [],
+        "topReasonAnalysis": [],
+        "structurePatterns": [],
+        "comparisonAxes": [],
+        "demandScore": {
+          "components": [
+            {
+              "name": "楽天ランキング",
+              "available": true,
+              "score": 29,
+              "max": 30,
+              "reason": "楽天ランキング9位を確認しました。"
+            },
+            {
+              "name": "季節一致度",
+              "available": true,
+              "score": 15,
+              "max": 25,
+              "reason": "有効な季節テーマ「美容・身だしなみ」に一致しています。"
+            },
+            {
+              "name": "トレンド上昇",
+              "available": false,
+              "score": null,
+              "max": 20,
+              "reason": "前回比較できる順位履歴がありません。"
+            },
+            {
+              "name": "レビュー根拠",
+              "available": true,
+              "score": 7,
+              "max": 15,
+              "reason": "評価4.16、レビュー63件を確認しました。"
+            },
+            {
+              "name": "競合記事数",
+              "available": false,
+              "score": null,
+              "max": 10,
+              "reason": "競合記事数は未確認です。"
+            }
+          ],
+          "score": 51,
+          "max": 70,
+          "normalized": 73,
+          "priority": "中",
+          "confidence": "中"
+        },
+        "experience": {
+          "type": "none",
+          "experienceId": null,
+          "checkedAt": null
+        },
+        "articlePriority": "中",
+        "confidence": "中",
+        "checkedAt": "2026-12-03T21:59:19.827Z"
+      },
+      {
+        "id": "research:2026-12-03:trend:beauty-grooming:kobe-beauty-labo:10002843",
+        "candidateId": "trend:beauty-grooming:kobe-beauty-labo:10002843",
+        "genre": "美容・身だしなみ",
+        "target": "毎日の身だしなみ用品を見直したい人",
+        "candidateType": "research",
+        "selectionStatus": "確認待ち",
+        "offer": {
+          "provider": "rakuten",
+          "name": "【 UNIPLEX ユニプレックス ボンド メルティライト シャンプー トリートメント セット 】 世界初 質感改善 シャンプー ダメージケア うねり 広がり ごわつき 髪質改善 なめらか泡 柔らかい髪 ボンディングケア シアーネロリ ジャスミン",
+          "price": 1870,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00r23n2.5dkfaef8.g00r23n2.5dkfbd14/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkobe-beauty-labo%2Fupx001%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "shopName": "アンド ハビット",
+          "rank": 79,
+          "reviewCount": 66,
+          "reviewAverage": 4.67
+        },
+        "demandReason": [
+          "楽天ランキング79位を確認しました。",
+          "有効な季節テーマ「美容・身だしなみ」に一致しています。",
+          "前回比: 順位53位上昇、レビュー0件増加。",
+          "評価4.67、レビュー66件を確認しました。"
+        ],
+        "demandEvidence": [
+          {
+            "type": "楽天ランキング",
+            "source": "https://hb.afl.rakuten.co.jp/hgc/g00r23n2.5dkfaef8.g00r23n2.5dkfbd14/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkobe-beauty-labo%2Fupx001%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+            "checkedAt": "2026-12-03T21:59:19.827Z",
+            "detail": "美容・身だしなみ / リアルタイムランキング 79位"
+          }
+        ],
+        "searchDemand": {
+          "monthlySearchVolume": null,
+          "status": "未取得",
+          "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
+        },
+        "relatedProducts": [
+          {
+            "id": "trend:beauty-grooming:suisosum-shop:10000305",
+            "name": "【12月4日19:59まで】＼赤字覚悟の60％→2960円／ ヘアケアセット ヘアオイル 酸熱トリートメント ヘアウォーター ヘアミスト 酸熱 トリートメント オーガニック 成分配合 アウトバス トリートメント スタイリング 80ml 香り ダメージケア",
+            "rank": 9
+          },
+          {
+            "id": "trend:beauty-grooming:attenir:10000252",
+            "name": "【ポイント10倍！12月4日20:00〜12月11日01:59】 大容量 スキンクリア クレンズ オイル 350mL 大容量 ボトル / つめかえ用 (4種) [クレンジング クレンジングオイル メイク落とし 毛穴 くすみ エイジングケア 洗顔 角質 角栓 詰め替え 毛穴クレンジング アテニア 公式]",
+            "rank": 142
+          },
+          {
+            "id": "trend:beauty-grooming:loa-official:10000000",
+            "name": "【楽天ベスコス受賞】【公式】LOA THE OIL ロア ザ オイル 30ml/100ml ヘアオイル ロアオイル スタイリング剤 ボディオイル アウトバス 洗い流さないトリートメント パフュームオイル 送料無料 メーカー公式 ギフト LOATHEOIL",
+            "rank": 153
+          }
+        ],
+        "referenceArticles": [],
+        "topReasonAnalysis": [],
+        "structurePatterns": [],
+        "comparisonAxes": [],
+        "demandScore": {
+          "components": [
+            {
+              "name": "楽天ランキング",
+              "available": true,
+              "score": 22,
+              "max": 30,
+              "reason": "楽天ランキング79位を確認しました。"
+            },
+            {
+              "name": "季節一致度",
+              "available": true,
+              "score": 15,
+              "max": 25,
+              "reason": "有効な季節テーマ「美容・身だしなみ」に一致しています。"
+            },
+            {
+              "name": "トレンド上昇",
+              "available": true,
+              "score": 20,
+              "max": 20,
+              "reason": "前回比: 順位53位上昇、レビュー0件増加。"
+            },
+            {
+              "name": "レビュー根拠",
+              "available": true,
+              "score": 7,
+              "max": 15,
+              "reason": "評価4.67、レビュー66件を確認しました。"
+            },
+            {
+              "name": "競合記事数",
+              "available": false,
+              "score": null,
+              "max": 10,
+              "reason": "競合記事数は未確認です。"
+            }
+          ],
+          "score": 64,
+          "max": 90,
+          "normalized": 71,
+          "priority": "中",
+          "confidence": "高"
+        },
+        "experience": {
+          "type": "none",
+          "experienceId": null,
+          "checkedAt": null
+        },
+        "articlePriority": "中",
+        "confidence": "高",
+        "checkedAt": "2026-12-03T21:59:19.827Z"
+      },
+      {
+        "id": "research:2026-12-03:trend:beauty-grooming:attenir:10000252",
+        "candidateId": "trend:beauty-grooming:attenir:10000252",
+        "genre": "美容・身だしなみ",
+        "target": "毎日の身だしなみ用品を見直したい人",
+        "candidateType": "discovery",
+        "selectionStatus": "確認待ち",
+        "offer": {
+          "provider": "rakuten",
+          "name": "【ポイント10倍！12月4日20:00〜12月11日01:59】 大容量 スキンクリア クレンズ オイル 350mL 大容量 ボトル / つめかえ用 (4種) [クレンジング クレンジングオイル メイク落とし 毛穴 くすみ エイジングケア 洗顔 角質 角栓 詰め替え 毛穴クレンジング アテニア 公式]",
+          "price": 3630,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00tna62.5dkfa056.g00tna62.5dkfb68b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fattenir%2F166013%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "shopName": "アテニア公式ショップ　楽天市場店",
+          "rank": 142,
+          "reviewCount": 50833,
+          "reviewAverage": 4.8
+        },
+        "demandReason": [
+          "楽天ランキング142位を確認しました。",
+          "有効な季節テーマ「美容・身だしなみ」に一致しています。",
+          "評価4.8、レビュー50833件を確認しました。"
+        ],
+        "demandEvidence": [
+          {
+            "type": "楽天ランキング",
+            "source": "https://hb.afl.rakuten.co.jp/hgc/g00tna62.5dkfa056.g00tna62.5dkfb68b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fattenir%2F166013%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+            "checkedAt": "2026-12-03T21:59:19.827Z",
+            "detail": "美容・身だしなみ / リアルタイムランキング 142位"
+          }
+        ],
+        "searchDemand": {
+          "monthlySearchVolume": null,
+          "status": "未取得",
+          "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
+        },
+        "relatedProducts": [
+          {
+            "id": "trend:beauty-grooming:suisosum-shop:10000305",
+            "name": "【12月4日19:59まで】＼赤字覚悟の60％→2960円／ ヘアケアセット ヘアオイル 酸熱トリートメント ヘアウォーター ヘアミスト 酸熱 トリートメント オーガニック 成分配合 アウトバス トリートメント スタイリング 80ml 香り ダメージケア",
+            "rank": 9
+          },
+          {
+            "id": "trend:beauty-grooming:kobe-beauty-labo:10002843",
+            "name": "【 UNIPLEX ユニプレックス ボンド メルティライト シャンプー トリートメント セット 】 世界初 質感改善 シャンプー ダメージケア うねり 広がり ごわつき 髪質改善 なめらか泡 柔らかい髪 ボンディングケア シアーネロリ ジャスミン",
+            "rank": 79
+          },
+          {
+            "id": "trend:beauty-grooming:loa-official:10000000",
+            "name": "【楽天ベスコス受賞】【公式】LOA THE OIL ロア ザ オイル 30ml/100ml ヘアオイル ロアオイル スタイリング剤 ボディオイル アウトバス 洗い流さないトリートメント パフュームオイル 送料無料 メーカー公式 ギフト LOATHEOIL",
+            "rank": 153
+          }
+        ],
+        "referenceArticles": [],
+        "topReasonAnalysis": [],
+        "structurePatterns": [],
+        "comparisonAxes": [],
+        "demandScore": {
+          "components": [
+            {
+              "name": "楽天ランキング",
+              "available": true,
+              "score": 16,
+              "max": 30,
+              "reason": "楽天ランキング142位を確認しました。"
+            },
+            {
+              "name": "季節一致度",
+              "available": true,
+              "score": 15,
+              "max": 25,
+              "reason": "有効な季節テーマ「美容・身だしなみ」に一致しています。"
+            },
+            {
+              "name": "トレンド上昇",
+              "available": false,
+              "score": null,
+              "max": 20,
+              "reason": "前回比較できる順位履歴がありません。"
+            },
+            {
+              "name": "レビュー根拠",
+              "available": true,
+              "score": 15,
+              "max": 15,
+              "reason": "評価4.8、レビュー50833件を確認しました。"
+            },
+            {
+              "name": "競合記事数",
+              "available": false,
+              "score": null,
+              "max": 10,
+              "reason": "競合記事数は未確認です。"
+            }
+          ],
+          "score": 46,
+          "max": 70,
+          "normalized": 66,
+          "priority": "中",
+          "confidence": "中"
+        },
+        "experience": {
+          "type": "none",
+          "experienceId": null,
+          "checkedAt": null
+        },
+        "articlePriority": "中",
+        "confidence": "中",
+        "checkedAt": "2026-12-03T21:59:19.827Z"
+      },
+      {
+        "id": "research:2026-12-03:trend:beauty-grooming:loa-official:10000000",
+        "candidateId": "trend:beauty-grooming:loa-official:10000000",
+        "genre": "美容・身だしなみ",
+        "target": "毎日の身だしなみ用品を見直したい人",
+        "candidateType": "research",
+        "selectionStatus": "確認待ち",
+        "offer": {
+          "provider": "rakuten",
+          "name": "【楽天ベスコス受賞】【公式】LOA THE OIL ロア ザ オイル 30ml/100ml ヘアオイル ロアオイル スタイリング剤 ボディオイル アウトバス 洗い流さないトリートメント パフュームオイル 送料無料 メーカー公式 ギフト LOATHEOIL",
+          "price": 3520,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00urst2.5dkfac80.g00urst2.5dkfb8d1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Floa-official%2Floaoil%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "shopName": "LOA 公式ショップ",
+          "rank": 153,
+          "reviewCount": 756,
+          "reviewAverage": 4.58
+        },
+        "demandReason": [
+          "楽天ランキング153位を確認しました。",
+          "有効な季節テーマ「美容・身だしなみ」に一致しています。",
+          "評価4.58、レビュー756件を確認しました。"
+        ],
+        "demandEvidence": [
+          {
+            "type": "楽天ランキング",
+            "source": "https://hb.afl.rakuten.co.jp/hgc/g00urst2.5dkfac80.g00urst2.5dkfb8d1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Floa-official%2Floaoil%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+            "checkedAt": "2026-12-03T21:59:19.827Z",
+            "detail": "美容・身だしなみ / リアルタイムランキング 153位"
+          }
+        ],
+        "searchDemand": {
+          "monthlySearchVolume": null,
+          "status": "未取得",
+          "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
+        },
+        "relatedProducts": [
+          {
+            "id": "trend:beauty-grooming:suisosum-shop:10000305",
+            "name": "【12月4日19:59まで】＼赤字覚悟の60％→2960円／ ヘアケアセット ヘアオイル 酸熱トリートメント ヘアウォーター ヘアミスト 酸熱 トリートメント オーガニック 成分配合 アウトバス トリートメント スタイリング 80ml 香り ダメージケア",
+            "rank": 9
+          },
+          {
+            "id": "trend:beauty-grooming:kobe-beauty-labo:10002843",
+            "name": "【 UNIPLEX ユニプレックス ボンド メルティライト シャンプー トリートメント セット 】 世界初 質感改善 シャンプー ダメージケア うねり 広がり ごわつき 髪質改善 なめらか泡 柔らかい髪 ボンディングケア シアーネロリ ジャスミン",
+            "rank": 79
+          },
+          {
+            "id": "trend:beauty-grooming:attenir:10000252",
+            "name": "【ポイント10倍！12月4日20:00〜12月11日01:59】 大容量 スキンクリア クレンズ オイル 350mL 大容量 ボトル / つめかえ用 (4種) [クレンジング クレンジングオイル メイク落とし 毛穴 くすみ エイジングケア 洗顔 角質 角栓 詰め替え 毛穴クレンジング アテニア 公式]",
+            "rank": 142
+          }
+        ],
+        "referenceArticles": [],
+        "topReasonAnalysis": [],
+        "structurePatterns": [],
+        "comparisonAxes": [],
+        "demandScore": {
+          "components": [
+            {
+              "name": "楽天ランキング",
+              "available": true,
+              "score": 15,
+              "max": 30,
+              "reason": "楽天ランキング153位を確認しました。"
+            },
+            {
+              "name": "季節一致度",
+              "available": true,
+              "score": 15,
+              "max": 25,
+              "reason": "有効な季節テーマ「美容・身だしなみ」に一致しています。"
+            },
+            {
+              "name": "トレンド上昇",
+              "available": false,
+              "score": null,
+              "max": 20,
+              "reason": "前回比較できる順位履歴がありません。"
+            },
+            {
+              "name": "レビュー根拠",
+              "available": true,
+              "score": 11,
+              "max": 15,
+              "reason": "評価4.58、レビュー756件を確認しました。"
+            },
+            {
+              "name": "競合記事数",
+              "available": false,
+              "score": null,
+              "max": 10,
+              "reason": "競合記事数は未確認です。"
+            }
+          ],
+          "score": 41,
+          "max": 70,
+          "normalized": 59,
+          "priority": "中",
+          "confidence": "中"
+        },
+        "experience": {
+          "type": "none",
+          "experienceId": null,
+          "checkedAt": null
+        },
+        "articlePriority": "中",
+        "confidence": "中",
+        "checkedAt": "2026-12-03T21:59:19.827Z"
+      },
+      {
+        "id": "research:2026-12-03:trend:mobile-pc:kures-store:10000373",
+        "candidateId": "trend:mobile-pc:kures-store:10000373",
+        "genre": "スマホ・PC周辺",
+        "target": "スマホやPCを快適に使いたい人",
+        "candidateType": "discovery",
+        "selectionStatus": "確認待ち",
+        "offer": {
+          "provider": "rakuten",
+          "name": "【先着限定★クーポン利用で8,310円~】 「楽天1位」 スーツケース キャリーケース シルバー キャリーバッグ アルミ合金フレームタイプ ストッパー付き 機内持ち込み S/M/Lサイズ USB充電ポート カップホルダー 軽量 大容量 ダイヤルロック ダブルキャスター 1-3泊 4-6泊 7泊",
+          "price": 17680,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00u3km2.5dkfa357.g00u3km2.5dkfba5a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkures-store%2F801lgx%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "shopName": "ACLUO楽天市場店",
+          "rank": 102,
+          "reviewCount": 4214,
+          "reviewAverage": 4.31
+        },
+        "demandReason": [
+          "楽天ランキング102位を確認しました。",
+          "有効な季節テーマ「スマホ・PC周辺」に一致しています。",
+          "評価4.31、レビュー4214件を確認しました。"
+        ],
+        "demandEvidence": [
+          {
+            "type": "楽天ランキング",
+            "source": "https://hb.afl.rakuten.co.jp/hgc/g00u3km2.5dkfa357.g00u3km2.5dkfba5a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkures-store%2F801lgx%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+            "checkedAt": "2026-12-03T21:59:19.827Z",
+            "detail": "スマホ・PC周辺 / リアルタイムランキング 102位"
+          }
+        ],
+        "searchDemand": {
+          "monthlySearchVolume": null,
+          "status": "未取得",
+          "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
+        },
+        "relatedProducts": [],
+        "referenceArticles": [],
+        "topReasonAnalysis": [],
+        "structurePatterns": [],
+        "comparisonAxes": [],
+        "demandScore": {
+          "components": [
+            {
+              "name": "楽天ランキング",
+              "available": true,
+              "score": 20,
+              "max": 30,
+              "reason": "楽天ランキング102位を確認しました。"
+            },
+            {
+              "name": "季節一致度",
+              "available": true,
+              "score": 16,
+              "max": 25,
+              "reason": "有効な季節テーマ「スマホ・PC周辺」に一致しています。"
+            },
+            {
+              "name": "トレンド上昇",
+              "available": false,
+              "score": null,
+              "max": 20,
+              "reason": "前回比較できる順位履歴がありません。"
+            },
+            {
+              "name": "レビュー根拠",
+              "available": true,
+              "score": 14,
+              "max": 15,
+              "reason": "評価4.31、レビュー4214件を確認しました。"
+            },
+            {
+              "name": "競合記事数",
+              "available": false,
+              "score": null,
+              "max": 10,
+              "reason": "競合記事数は未確認です。"
+            }
+          ],
+          "score": 50,
+          "max": 70,
+          "normalized": 71,
+          "priority": "中",
+          "confidence": "中"
+        },
+        "experience": {
+          "type": "none",
+          "experienceId": null,
+          "checkedAt": null
+        },
+        "articlePriority": "中",
+        "confidence": "中",
+        "checkedAt": "2026-12-03T21:59:19.827Z"
+      },
+      {
+        "id": "research:2026-12-03:trend:pet-care:sopoa-store:10000017",
+        "candidateId": "trend:pet-care:sopoa-store:10000017",
+        "genre": "ペット用品",
+        "target": "犬や猫の生活用品を見直したい人",
+        "candidateType": "discovery",
+        "selectionStatus": "確認待ち",
+        "offer": {
+          "provider": "rakuten",
+          "name": "10週連続ランキング1位受賞！ sopoa®公式 【天然無垢材・宇宙船付★】 キャットタワー 165cm おしゃれ 北欧 天然無垢材 宇宙船 透明カプセル 頑丈 安定感 木製 据え置き 大型猫 多頭飼い シニア 猫タワー 爪とぎ クリアボウル 組み立て簡単 送料無料",
+          "price": 29800,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00ui7v2.5dkfa62b.g00ui7v2.5dkfb38d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsopoa-store%2Fcattree2-2%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "shopName": "sopoa",
+          "rank": 18,
+          "reviewCount": 395,
+          "reviewAverage": 4.41
+        },
+        "demandReason": [
+          "楽天ランキング18位を確認しました。",
+          "有効な季節テーマ「ペット用品」に一致しています。",
+          "評価4.41、レビュー395件を確認しました。"
+        ],
+        "demandEvidence": [
+          {
+            "type": "楽天ランキング",
+            "source": "https://hb.afl.rakuten.co.jp/hgc/g00ui7v2.5dkfa62b.g00ui7v2.5dkfb38d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsopoa-store%2Fcattree2-2%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+            "checkedAt": "2026-12-03T21:59:19.827Z",
+            "detail": "ペット用品 / リアルタイムランキング 18位"
+          }
+        ],
+        "searchDemand": {
+          "monthlySearchVolume": null,
+          "status": "未取得",
+          "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
+        },
+        "relatedProducts": [
+          {
+            "id": "trend:pet-care:vetzpetz:10000016",
+            "name": "【公式】 アンチノール プラス ペット サプリ サプリメント 犬用 ペット用 関節 健康 皮膚 免疫 腎臓 脳 高齢 シニア モエギイガイ ナチュラル 動物 DHA EPA",
+            "rank": 54
+          },
+          {
+            "id": "trend:pet-care:qucover:10000507",
+            "name": "【12/11まで先着30%OFFク一ポン⭐特割セール実施中！！】 ⭐楽天1位⭐ペットドライヤー 小型犬 ドライルーム 低騒音 温度調節 ペットドライヤー ボックス ペットドライヤー ハウス 犬 ドライヤー 猫 ドライヤー ペットドライルーム ペット乾燥機 多頭飼い 過熱保護 53L 65L",
+            "rank": 77
+          },
+          {
+            "id": "trend:pet-care:kures-store:10000373",
+            "name": "【先着限定★クーポン利用で8,310円~】 「楽天1位」 スーツケース キャリーケース シルバー キャリーバッグ アルミ合金フレームタイプ ストッパー付き 機内持ち込み S/M/Lサイズ USB充電ポート カップホルダー 軽量 大容量 ダイヤルロック ダブルキャスター 1-3泊 4-6泊 7泊",
+            "rank": 102
+          },
+          {
+            "id": "trend:pet-care:zaiho:10000022",
+            "name": "【高評価★4.7以上】 財宝 温泉水 水 ミネラルウォーター 2リットル 12本 ペットボトル 2l 送料無料 シリカ水 みず 国産 天然水 2L 軟水 ギフト 天然アルカリ温泉水 財宝温泉 アルカリ水 PFAS 検査済 お歳暮 のし対応",
+            "rank": 191
+          }
+        ],
+        "referenceArticles": [],
+        "topReasonAnalysis": [],
+        "structurePatterns": [],
+        "comparisonAxes": [],
+        "demandScore": {
+          "components": [
+            {
+              "name": "楽天ランキング",
+              "available": true,
+              "score": 28,
+              "max": 30,
+              "reason": "楽天ランキング18位を確認しました。"
+            },
+            {
+              "name": "季節一致度",
+              "available": true,
+              "score": 14,
+              "max": 25,
+              "reason": "有効な季節テーマ「ペット用品」に一致しています。"
+            },
+            {
+              "name": "トレンド上昇",
+              "available": false,
+              "score": null,
+              "max": 20,
+              "reason": "前回比較できる順位履歴がありません。"
+            },
+            {
+              "name": "レビュー根拠",
+              "available": true,
+              "score": 10,
+              "max": 15,
+              "reason": "評価4.41、レビュー395件を確認しました。"
             },
             {
               "name": "競合記事数",
@@ -2306,36 +1405,36 @@
         },
         "articlePriority": "中",
         "confidence": "中",
-        "checkedAt": "2026-12-02T18:00:59.501Z"
+        "checkedAt": "2026-12-03T21:59:19.827Z"
       },
       {
-        "id": "research:2026-12-02:trend:baby-kids:kenkocom:12210207",
-        "candidateId": "trend:baby-kids:kenkocom:12210207",
-        "genre": "子育て・ベビー",
-        "target": "子どもの生活用品を効率よく選びたい人",
+        "id": "research:2026-12-03:trend:pet-care:vetzpetz:10000016",
+        "candidateId": "trend:pet-care:vetzpetz:10000016",
+        "genre": "ペット用品",
+        "target": "犬や猫の生活用品を見直したい人",
         "candidateType": "research",
         "selectionStatus": "確認待ち",
         "offer": {
           "provider": "rakuten",
-          "name": "リフレ はくパンツ BIG 3L 無地段ケース(14枚×4袋入)【リフレはくパンツSS・BIG】[大人用おむつ 紙パンツ 大きい人 大きめ 介護 オムツ]",
-          "price": 8716,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00pl1p2.5dkfa870.g00pl1p2.5dkfba76/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkenkocom%2F4904585050152%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-          "shopName": "楽天24 ヘルスケア館",
-          "rank": 107,
-          "reviewCount": 25,
-          "reviewAverage": 4.76
+          "name": "【公式】 アンチノール プラス ペット サプリ サプリメント 犬用 ペット用 関節 健康 皮膚 免疫 腎臓 脳 高齢 シニア モエギイガイ ナチュラル 動物 DHA EPA",
+          "price": 4342,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00uetr2.5dkfa2f1.g00uetr2.5dkfb9d2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvetzpetz%2Fv_43447442374805%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "shopName": "ベッツペッツ公式ショップ",
+          "rank": 54,
+          "reviewCount": 1452,
+          "reviewAverage": 4.68
         },
         "demandReason": [
-          "楽天ランキング107位を確認しました。",
-          "有効な季節テーマ「子育て・ベビー」に一致しています。",
-          "評価4.76、レビュー25件を確認しました。"
+          "楽天ランキング54位を確認しました。",
+          "有効な季節テーマ「ペット用品」に一致しています。",
+          "評価4.68、レビュー1452件を確認しました。"
         ],
         "demandEvidence": [
           {
             "type": "楽天ランキング",
-            "source": "https://hb.afl.rakuten.co.jp/hgc/g00pl1p2.5dkfa870.g00pl1p2.5dkfba76/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkenkocom%2F4904585050152%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-            "checkedAt": "2026-12-02T18:00:59.501Z",
-            "detail": "子育て・ベビー / リアルタイムランキング 107位"
+            "source": "https://hb.afl.rakuten.co.jp/hgc/g00uetr2.5dkfa2f1.g00uetr2.5dkfb9d2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvetzpetz%2Fv_43447442374805%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+            "checkedAt": "2026-12-03T21:59:19.827Z",
+            "detail": "ペット用品 / リアルタイムランキング 54位"
           }
         ],
         "searchDemand": {
@@ -2345,24 +1444,24 @@
         },
         "relatedProducts": [
           {
-            "id": "trend:baby-kids:babycresco:10000580",
-            "name": "アロベビー ミルクローション 大容量サイズ 380ml 選べる本数 【公式】 ベビーローション ALOBABY 送料無料 オーガニック ベビー オイル クリーム ボディミルク スキンケア 赤ちゃん 新生児 子供 キッズ 保湿剤 無添加 国産【142】",
-            "rank": 6
+            "id": "trend:pet-care:sopoa-store:10000017",
+            "name": "10週連続ランキング1位受賞！ sopoa®公式 【天然無垢材・宇宙船付★】 キャットタワー 165cm おしゃれ 北欧 天然無垢材 宇宙船 透明カプセル 頑丈 安定感 木製 据え置き 大型猫 多頭飼い シニア 猫タワー 爪とぎ クリアボウル 組み立て簡単 送料無料",
+            "rank": 18
           },
           {
-            "id": "trend:baby-kids:x-plosion:10000023",
-            "name": "プロテイン WPC エクスプロージョン 3kg ミルクチョコレート味 ホエイプロテイン 3キロ 最安値 大容量 筋肉 タンパク質 高たんぱく 運動 ダイエット 置き換え 男性 女性 子供 こども",
-            "rank": 49
+            "id": "trend:pet-care:qucover:10000507",
+            "name": "【12/11まで先着30%OFFク一ポン⭐特割セール実施中！！】 ⭐楽天1位⭐ペットドライヤー 小型犬 ドライルーム 低騒音 温度調節 ペットドライヤー ボックス ペットドライヤー ハウス 犬 ドライヤー 猫 ドライヤー ペットドライルーム ペット乾燥機 多頭飼い 過熱保護 53L 65L",
+            "rank": 77
           },
           {
-            "id": "trend:baby-kids:babycresco:10000571",
-            "name": "【4日20時よりMAX30%OFF】【公式】 アロベビー ミルクローション 150ml／80ml ベビーローション ベビーオイル ベビースキンケア ベビークリーム 乳液 赤ちゃん 新生児 子供 キッズ オーガニック 国産 無添加 保湿 ALOBABY alobaby 送料無料",
-            "rank": 135
+            "id": "trend:pet-care:kures-store:10000373",
+            "name": "【先着限定★クーポン利用で8,310円~】 「楽天1位」 スーツケース キャリーケース シルバー キャリーバッグ アルミ合金フレームタイプ ストッパー付き 機内持ち込み S/M/Lサイズ USB充電ポート カップホルダー 軽量 大容量 ダイヤルロック ダブルキャスター 1-3泊 4-6泊 7泊",
+            "rank": 102
           },
           {
-            "id": "trend:baby-kids:netbaby:10024553",
-            "name": "【1種類を選べる】ムーニーマン 紙おむつ パンツ(4個セット)【ムーニーマン低刺激であんしん】[おむつ トイレ ケアグッズ オムツ]",
-            "rank": 169
+            "id": "trend:pet-care:zaiho:10000022",
+            "name": "【高評価★4.7以上】 財宝 温泉水 水 ミネラルウォーター 2リットル 12本 ペットボトル 2l 送料無料 シリカ水 みず 国産 天然水 2L 軟水 ギフト 天然アルカリ温泉水 財宝温泉 アルカリ水 PFAS 検査済 お歳暮 のし対応",
+            "rank": 191
           }
         ],
         "referenceArticles": [],
@@ -2374,16 +1473,16 @@
             {
               "name": "楽天ランキング",
               "available": true,
-              "score": 19,
+              "score": 25,
               "max": 30,
-              "reason": "楽天ランキング107位を確認しました。"
+              "reason": "楽天ランキング54位を確認しました。"
             },
             {
               "name": "季節一致度",
               "available": true,
               "score": 14,
               "max": 25,
-              "reason": "有効な季節テーマ「子育て・ベビー」に一致しています。"
+              "reason": "有効な季節テーマ「ペット用品」に一致しています。"
             },
             {
               "name": "トレンド上昇",
@@ -2395,9 +1494,9 @@
             {
               "name": "レビュー根拠",
               "available": true,
-              "score": 5,
+              "score": 12,
               "max": 15,
-              "reason": "評価4.76、レビュー25件を確認しました。"
+              "reason": "評価4.68、レビュー1452件を確認しました。"
             },
             {
               "name": "競合記事数",
@@ -2407,9 +1506,9 @@
               "reason": "競合記事数は未確認です。"
             }
           ],
-          "score": 38,
+          "score": 51,
           "max": 70,
-          "normalized": 54,
+          "normalized": 73,
           "priority": "中",
           "confidence": "中"
         },
@@ -2420,36 +1519,36 @@
         },
         "articlePriority": "中",
         "confidence": "中",
-        "checkedAt": "2026-12-02T18:00:59.501Z"
+        "checkedAt": "2026-12-03T21:59:19.827Z"
       },
       {
-        "id": "research:2026-12-02:trend:baby-kids:babycresco:10000571",
-        "candidateId": "trend:baby-kids:babycresco:10000571",
-        "genre": "子育て・ベビー",
-        "target": "子どもの生活用品を効率よく選びたい人",
+        "id": "research:2026-12-03:trend:pet-care:qucover:10000507",
+        "candidateId": "trend:pet-care:qucover:10000507",
+        "genre": "ペット用品",
+        "target": "犬や猫の生活用品を見直したい人",
         "candidateType": "research",
         "selectionStatus": "確認待ち",
         "offer": {
           "provider": "rakuten",
-          "name": "【4日20時よりMAX30%OFF】【公式】 アロベビー ミルクローション 150ml／80ml ベビーローション ベビーオイル ベビースキンケア ベビークリーム 乳液 赤ちゃん 新生児 子供 キッズ オーガニック 国産 無添加 保湿 ALOBABY alobaby 送料無料",
-          "price": 1480,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00rxp32.5dkfa19d.g00rxp32.5dkfb409/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbabycresco%2Falobaby_01%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-          "shopName": "SOLIA SHOP",
-          "rank": 135,
-          "reviewCount": 4447,
-          "reviewAverage": 4.4
+          "name": "【12/11まで先着30%OFFク一ポン⭐特割セール実施中！！】 ⭐楽天1位⭐ペットドライヤー 小型犬 ドライルーム 低騒音 温度調節 ペットドライヤー ボックス ペットドライヤー ハウス 犬 ドライヤー 猫 ドライヤー ペットドライルーム ペット乾燥機 多頭飼い 過熱保護 53L 65L",
+          "price": 16980,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00tqxs2.5dkfaa6b.g00tqxs2.5dkfb786/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fqucover%2F1023272%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "shopName": "QUCOVER 楽天市場店",
+          "rank": 77,
+          "reviewCount": 69,
+          "reviewAverage": 4.61
         },
         "demandReason": [
-          "楽天ランキング135位を確認しました。",
-          "有効な季節テーマ「子育て・ベビー」に一致しています。",
-          "評価4.4、レビュー4447件を確認しました。"
+          "楽天ランキング77位を確認しました。",
+          "有効な季節テーマ「ペット用品」に一致しています。",
+          "評価4.61、レビュー69件を確認しました。"
         ],
         "demandEvidence": [
           {
             "type": "楽天ランキング",
-            "source": "https://hb.afl.rakuten.co.jp/hgc/g00rxp32.5dkfa19d.g00rxp32.5dkfb409/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbabycresco%2Falobaby_01%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-            "checkedAt": "2026-12-02T18:00:59.501Z",
-            "detail": "子育て・ベビー / リアルタイムランキング 135位"
+            "source": "https://hb.afl.rakuten.co.jp/hgc/g00tqxs2.5dkfaa6b.g00tqxs2.5dkfb786/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fqucover%2F1023272%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+            "checkedAt": "2026-12-03T21:59:19.827Z",
+            "detail": "ペット用品 / リアルタイムランキング 77位"
           }
         ],
         "searchDemand": {
@@ -2459,24 +1558,24 @@
         },
         "relatedProducts": [
           {
-            "id": "trend:baby-kids:babycresco:10000580",
-            "name": "アロベビー ミルクローション 大容量サイズ 380ml 選べる本数 【公式】 ベビーローション ALOBABY 送料無料 オーガニック ベビー オイル クリーム ボディミルク スキンケア 赤ちゃん 新生児 子供 キッズ 保湿剤 無添加 国産【142】",
-            "rank": 6
+            "id": "trend:pet-care:sopoa-store:10000017",
+            "name": "10週連続ランキング1位受賞！ sopoa®公式 【天然無垢材・宇宙船付★】 キャットタワー 165cm おしゃれ 北欧 天然無垢材 宇宙船 透明カプセル 頑丈 安定感 木製 据え置き 大型猫 多頭飼い シニア 猫タワー 爪とぎ クリアボウル 組み立て簡単 送料無料",
+            "rank": 18
           },
           {
-            "id": "trend:baby-kids:x-plosion:10000023",
-            "name": "プロテイン WPC エクスプロージョン 3kg ミルクチョコレート味 ホエイプロテイン 3キロ 最安値 大容量 筋肉 タンパク質 高たんぱく 運動 ダイエット 置き換え 男性 女性 子供 こども",
-            "rank": 49
+            "id": "trend:pet-care:vetzpetz:10000016",
+            "name": "【公式】 アンチノール プラス ペット サプリ サプリメント 犬用 ペット用 関節 健康 皮膚 免疫 腎臓 脳 高齢 シニア モエギイガイ ナチュラル 動物 DHA EPA",
+            "rank": 54
           },
           {
-            "id": "trend:baby-kids:kenkocom:12210207",
-            "name": "リフレ はくパンツ BIG 3L 無地段ケース(14枚×4袋入)【リフレはくパンツSS・BIG】[大人用おむつ 紙パンツ 大きい人 大きめ 介護 オムツ]",
-            "rank": 107
+            "id": "trend:pet-care:kures-store:10000373",
+            "name": "【先着限定★クーポン利用で8,310円~】 「楽天1位」 スーツケース キャリーケース シルバー キャリーバッグ アルミ合金フレームタイプ ストッパー付き 機内持ち込み S/M/Lサイズ USB充電ポート カップホルダー 軽量 大容量 ダイヤルロック ダブルキャスター 1-3泊 4-6泊 7泊",
+            "rank": 102
           },
           {
-            "id": "trend:baby-kids:netbaby:10024553",
-            "name": "【1種類を選べる】ムーニーマン 紙おむつ パンツ(4個セット)【ムーニーマン低刺激であんしん】[おむつ トイレ ケアグッズ オムツ]",
-            "rank": 169
+            "id": "trend:pet-care:zaiho:10000022",
+            "name": "【高評価★4.7以上】 財宝 温泉水 水 ミネラルウォーター 2リットル 12本 ペットボトル 2l 送料無料 シリカ水 みず 国産 天然水 2L 軟水 ギフト 天然アルカリ温泉水 財宝温泉 アルカリ水 PFAS 検査済 お歳暮 のし対応",
+            "rank": 191
           }
         ],
         "referenceArticles": [],
@@ -2488,16 +1587,16 @@
             {
               "name": "楽天ランキング",
               "available": true,
-              "score": 17,
+              "score": 22,
               "max": 30,
-              "reason": "楽天ランキング135位を確認しました。"
+              "reason": "楽天ランキング77位を確認しました。"
             },
             {
               "name": "季節一致度",
               "available": true,
               "score": 14,
               "max": 25,
-              "reason": "有効な季節テーマ「子育て・ベビー」に一致しています。"
+              "reason": "有効な季節テーマ「ペット用品」に一致しています。"
             },
             {
               "name": "トレンド上昇",
@@ -2509,9 +1608,9 @@
             {
               "name": "レビュー根拠",
               "available": true,
-              "score": 14,
+              "score": 7,
               "max": 15,
-              "reason": "評価4.4、レビュー4447件を確認しました。"
+              "reason": "評価4.61、レビュー69件を確認しました。"
             },
             {
               "name": "競合記事数",
@@ -2521,9 +1620,9 @@
               "reason": "競合記事数は未確認です。"
             }
           ],
-          "score": 45,
+          "score": 43,
           "max": 70,
-          "normalized": 64,
+          "normalized": 61,
           "priority": "中",
           "confidence": "中"
         },
@@ -2534,36 +1633,36 @@
         },
         "articlePriority": "中",
         "confidence": "中",
-        "checkedAt": "2026-12-02T18:00:59.501Z"
+        "checkedAt": "2026-12-03T21:59:19.827Z"
       },
       {
-        "id": "research:2026-12-02:trend:baby-kids:netbaby:10024553",
-        "candidateId": "trend:baby-kids:netbaby:10024553",
-        "genre": "子育て・ベビー",
-        "target": "子どもの生活用品を効率よく選びたい人",
+        "id": "research:2026-12-03:trend:pet-care:kures-store:10000373",
+        "candidateId": "trend:pet-care:kures-store:10000373",
+        "genre": "ペット用品",
+        "target": "犬や猫の生活用品を見直したい人",
         "candidateType": "research",
         "selectionStatus": "確認待ち",
         "offer": {
           "provider": "rakuten",
-          "name": "【1種類を選べる】ムーニーマン 紙おむつ パンツ(4個セット)【ムーニーマン低刺激であんしん】[おむつ トイレ ケアグッズ オムツ]",
-          "price": 7158,
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00pzd42.5dkfaa59.g00pzd42.5dkfb1ad/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnetbaby%2Fa63051xxx%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-          "shopName": "楽天24 ベビー館",
-          "rank": 169,
-          "reviewCount": 405,
-          "reviewAverage": 4.65
+          "name": "【先着限定★クーポン利用で8,310円~】 「楽天1位」 スーツケース キャリーケース シルバー キャリーバッグ アルミ合金フレームタイプ ストッパー付き 機内持ち込み S/M/Lサイズ USB充電ポート カップホルダー 軽量 大容量 ダイヤルロック ダブルキャスター 1-3泊 4-6泊 7泊",
+          "price": 17680,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00u3km2.5dkfa357.g00u3km2.5dkfba5a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkures-store%2F801lgx%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "shopName": "ACLUO楽天市場店",
+          "rank": 102,
+          "reviewCount": 4214,
+          "reviewAverage": 4.31
         },
         "demandReason": [
-          "楽天ランキング169位を確認しました。",
-          "有効な季節テーマ「子育て・ベビー」に一致しています。",
-          "評価4.65、レビュー405件を確認しました。"
+          "楽天ランキング102位を確認しました。",
+          "有効な季節テーマ「ペット用品」に一致しています。",
+          "評価4.31、レビュー4214件を確認しました。"
         ],
         "demandEvidence": [
           {
             "type": "楽天ランキング",
-            "source": "https://hb.afl.rakuten.co.jp/hgc/g00pzd42.5dkfaa59.g00pzd42.5dkfb1ad/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnetbaby%2Fa63051xxx%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-            "checkedAt": "2026-12-02T18:00:59.501Z",
-            "detail": "子育て・ベビー / リアルタイムランキング 169位"
+            "source": "https://hb.afl.rakuten.co.jp/hgc/g00u3km2.5dkfa357.g00u3km2.5dkfba5a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkures-store%2F801lgx%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+            "checkedAt": "2026-12-03T21:59:19.827Z",
+            "detail": "ペット用品 / リアルタイムランキング 102位"
           }
         ],
         "searchDemand": {
@@ -2573,24 +1672,24 @@
         },
         "relatedProducts": [
           {
-            "id": "trend:baby-kids:babycresco:10000580",
-            "name": "アロベビー ミルクローション 大容量サイズ 380ml 選べる本数 【公式】 ベビーローション ALOBABY 送料無料 オーガニック ベビー オイル クリーム ボディミルク スキンケア 赤ちゃん 新生児 子供 キッズ 保湿剤 無添加 国産【142】",
-            "rank": 6
+            "id": "trend:pet-care:sopoa-store:10000017",
+            "name": "10週連続ランキング1位受賞！ sopoa®公式 【天然無垢材・宇宙船付★】 キャットタワー 165cm おしゃれ 北欧 天然無垢材 宇宙船 透明カプセル 頑丈 安定感 木製 据え置き 大型猫 多頭飼い シニア 猫タワー 爪とぎ クリアボウル 組み立て簡単 送料無料",
+            "rank": 18
           },
           {
-            "id": "trend:baby-kids:x-plosion:10000023",
-            "name": "プロテイン WPC エクスプロージョン 3kg ミルクチョコレート味 ホエイプロテイン 3キロ 最安値 大容量 筋肉 タンパク質 高たんぱく 運動 ダイエット 置き換え 男性 女性 子供 こども",
-            "rank": 49
+            "id": "trend:pet-care:vetzpetz:10000016",
+            "name": "【公式】 アンチノール プラス ペット サプリ サプリメント 犬用 ペット用 関節 健康 皮膚 免疫 腎臓 脳 高齢 シニア モエギイガイ ナチュラル 動物 DHA EPA",
+            "rank": 54
           },
           {
-            "id": "trend:baby-kids:kenkocom:12210207",
-            "name": "リフレ はくパンツ BIG 3L 無地段ケース(14枚×4袋入)【リフレはくパンツSS・BIG】[大人用おむつ 紙パンツ 大きい人 大きめ 介護 オムツ]",
-            "rank": 107
+            "id": "trend:pet-care:qucover:10000507",
+            "name": "【12/11まで先着30%OFFク一ポン⭐特割セール実施中！！】 ⭐楽天1位⭐ペットドライヤー 小型犬 ドライルーム 低騒音 温度調節 ペットドライヤー ボックス ペットドライヤー ハウス 犬 ドライヤー 猫 ドライヤー ペットドライルーム ペット乾燥機 多頭飼い 過熱保護 53L 65L",
+            "rank": 77
           },
           {
-            "id": "trend:baby-kids:babycresco:10000571",
-            "name": "【4日20時よりMAX30%OFF】【公式】 アロベビー ミルクローション 150ml／80ml ベビーローション ベビーオイル ベビースキンケア ベビークリーム 乳液 赤ちゃん 新生児 子供 キッズ オーガニック 国産 無添加 保湿 ALOBABY alobaby 送料無料",
-            "rank": 135
+            "id": "trend:pet-care:zaiho:10000022",
+            "name": "【高評価★4.7以上】 財宝 温泉水 水 ミネラルウォーター 2リットル 12本 ペットボトル 2l 送料無料 シリカ水 みず 国産 天然水 2L 軟水 ギフト 天然アルカリ温泉水 財宝温泉 アルカリ水 PFAS 検査済 お歳暮 のし対応",
+            "rank": 191
           }
         ],
         "referenceArticles": [],
@@ -2602,16 +1701,16 @@
             {
               "name": "楽天ランキング",
               "available": true,
-              "score": 13,
+              "score": 20,
               "max": 30,
-              "reason": "楽天ランキング169位を確認しました。"
+              "reason": "楽天ランキング102位を確認しました。"
             },
             {
               "name": "季節一致度",
               "available": true,
               "score": 14,
               "max": 25,
-              "reason": "有効な季節テーマ「子育て・ベビー」に一致しています。"
+              "reason": "有効な季節テーマ「ペット用品」に一致しています。"
             },
             {
               "name": "トレンド上昇",
@@ -2623,9 +1722,123 @@
             {
               "name": "レビュー根拠",
               "available": true,
-              "score": 10,
+              "score": 14,
               "max": 15,
-              "reason": "評価4.65、レビュー405件を確認しました。"
+              "reason": "評価4.31、レビュー4214件を確認しました。"
+            },
+            {
+              "name": "競合記事数",
+              "available": false,
+              "score": null,
+              "max": 10,
+              "reason": "競合記事数は未確認です。"
+            }
+          ],
+          "score": 48,
+          "max": 70,
+          "normalized": 69,
+          "priority": "中",
+          "confidence": "中"
+        },
+        "experience": {
+          "type": "none",
+          "experienceId": null,
+          "checkedAt": null
+        },
+        "articlePriority": "中",
+        "confidence": "中",
+        "checkedAt": "2026-12-03T21:59:19.827Z"
+      },
+      {
+        "id": "research:2026-12-03:trend:pet-care:zaiho:10000022",
+        "candidateId": "trend:pet-care:zaiho:10000022",
+        "genre": "ペット用品",
+        "target": "犬や猫の生活用品を見直したい人",
+        "candidateType": "research",
+        "selectionStatus": "確認待ち",
+        "offer": {
+          "provider": "rakuten",
+          "name": "【高評価★4.7以上】 財宝 温泉水 水 ミネラルウォーター 2リットル 12本 ペットボトル 2l 送料無料 シリカ水 みず 国産 天然水 2L 軟水 ギフト 天然アルカリ温泉水 財宝温泉 アルカリ水 PFAS 検査済 お歳暮 のし対応",
+          "price": 3880,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00scqs2.5dkfa118.g00scqs2.5dkfb10e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fzaiho%2F3-c1%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "shopName": "財宝公式通販　楽天市場店",
+          "rank": 191,
+          "reviewCount": 1684,
+          "reviewAverage": 4.79
+        },
+        "demandReason": [
+          "楽天ランキング191位を確認しました。",
+          "有効な季節テーマ「ペット用品」に一致しています。",
+          "評価4.79、レビュー1684件を確認しました。"
+        ],
+        "demandEvidence": [
+          {
+            "type": "楽天ランキング",
+            "source": "https://hb.afl.rakuten.co.jp/hgc/g00scqs2.5dkfa118.g00scqs2.5dkfb10e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fzaiho%2F3-c1%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+            "checkedAt": "2026-12-03T21:59:19.827Z",
+            "detail": "ペット用品 / リアルタイムランキング 191位"
+          }
+        ],
+        "searchDemand": {
+          "monthlySearchVolume": null,
+          "status": "未取得",
+          "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
+        },
+        "relatedProducts": [
+          {
+            "id": "trend:pet-care:sopoa-store:10000017",
+            "name": "10週連続ランキング1位受賞！ sopoa®公式 【天然無垢材・宇宙船付★】 キャットタワー 165cm おしゃれ 北欧 天然無垢材 宇宙船 透明カプセル 頑丈 安定感 木製 据え置き 大型猫 多頭飼い シニア 猫タワー 爪とぎ クリアボウル 組み立て簡単 送料無料",
+            "rank": 18
+          },
+          {
+            "id": "trend:pet-care:vetzpetz:10000016",
+            "name": "【公式】 アンチノール プラス ペット サプリ サプリメント 犬用 ペット用 関節 健康 皮膚 免疫 腎臓 脳 高齢 シニア モエギイガイ ナチュラル 動物 DHA EPA",
+            "rank": 54
+          },
+          {
+            "id": "trend:pet-care:qucover:10000507",
+            "name": "【12/11まで先着30%OFFク一ポン⭐特割セール実施中！！】 ⭐楽天1位⭐ペットドライヤー 小型犬 ドライルーム 低騒音 温度調節 ペットドライヤー ボックス ペットドライヤー ハウス 犬 ドライヤー 猫 ドライヤー ペットドライルーム ペット乾燥機 多頭飼い 過熱保護 53L 65L",
+            "rank": 77
+          },
+          {
+            "id": "trend:pet-care:kures-store:10000373",
+            "name": "【先着限定★クーポン利用で8,310円~】 「楽天1位」 スーツケース キャリーケース シルバー キャリーバッグ アルミ合金フレームタイプ ストッパー付き 機内持ち込み S/M/Lサイズ USB充電ポート カップホルダー 軽量 大容量 ダイヤルロック ダブルキャスター 1-3泊 4-6泊 7泊",
+            "rank": 102
+          }
+        ],
+        "referenceArticles": [],
+        "topReasonAnalysis": [],
+        "structurePatterns": [],
+        "comparisonAxes": [],
+        "demandScore": {
+          "components": [
+            {
+              "name": "楽天ランキング",
+              "available": true,
+              "score": 11,
+              "max": 30,
+              "reason": "楽天ランキング191位を確認しました。"
+            },
+            {
+              "name": "季節一致度",
+              "available": true,
+              "score": 14,
+              "max": 25,
+              "reason": "有効な季節テーマ「ペット用品」に一致しています。"
+            },
+            {
+              "name": "トレンド上昇",
+              "available": false,
+              "score": null,
+              "max": 20,
+              "reason": "前回比較できる順位履歴がありません。"
+            },
+            {
+              "name": "レビュー根拠",
+              "available": true,
+              "score": 12,
+              "max": 15,
+              "reason": "評価4.79、レビュー1684件を確認しました。"
             },
             {
               "name": "競合記事数",
@@ -2648,10 +1861,580 @@
         },
         "articlePriority": "中",
         "confidence": "中",
-        "checkedAt": "2026-12-02T18:00:59.501Z"
+        "checkedAt": "2026-12-03T21:59:19.827Z"
       },
       {
-        "id": "research:2026-12-02:cicibella-4way-handy-fan-pro",
+        "id": "research:2026-12-03:trend:baby-kids:auroraselect:10000113",
+        "candidateId": "trend:baby-kids:auroraselect:10000113",
+        "genre": "子育て・ベビー",
+        "target": "子どもの生活用品を効率よく選びたい人",
+        "candidateType": "discovery",
+        "selectionStatus": "確認待ち",
+        "offer": {
+          "provider": "rakuten",
+          "name": "【⭐️クーポンで6280円⭐️ランキング1位 ⭐️ 】バランスドーム 半円型 国内品質検査済み 金具取付対応 バランスボール 46cm 58cm 子供 大人 体幹トレーニング 室内遊び 静音 滑り止め 半球 バランスディスク トランポリン 宅トレ 知育遊具",
+          "price": 4680,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00uso12.5dkfaecb.g00uso12.5dkfb9a0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauroraselect%2Fbsq003%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "shopName": "AURORA SELECT",
+          "rank": 25,
+          "reviewCount": 1099,
+          "reviewAverage": 4.56
+        },
+        "demandReason": [
+          "楽天ランキング25位を確認しました。",
+          "有効な季節テーマ「子育て・ベビー」に一致しています。",
+          "評価4.56、レビュー1099件を確認しました。"
+        ],
+        "demandEvidence": [
+          {
+            "type": "楽天ランキング",
+            "source": "https://hb.afl.rakuten.co.jp/hgc/g00uso12.5dkfaecb.g00uso12.5dkfb9a0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauroraselect%2Fbsq003%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+            "checkedAt": "2026-12-03T21:59:19.827Z",
+            "detail": "子育て・ベビー / リアルタイムランキング 25位"
+          }
+        ],
+        "searchDemand": {
+          "monthlySearchVolume": null,
+          "status": "未取得",
+          "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
+        },
+        "relatedProducts": [
+          {
+            "id": "trend:baby-kids:bmaxshop:10000003",
+            "name": "【今だけ！55%OFF＆レビューでケース特典】タブレット 10インチ Wi-Fiモデル Android16 128GB 新品 android タブレット 本体 10.1インチ アンドロイド タブレット 子供用 キッズタブレット 学習用 動画視聴 電子書籍 タブレット端末 タブレットPC BMAX I9Plus I10Plus",
+            "rank": 47
+          },
+          {
+            "id": "trend:baby-kids:recred-online:10000005",
+            "name": "【公式】MiNiPiC®【No.1受賞】レビュー9000件突破☆4.55 ◆日本企業◆最大1年保証 【さらに改善】キッズカメラ ミニピク 【スマホ転送可能】大容量SDカード付き ゲームなし 大人＆お子さま専用説明書 【使い方がわかりやすい】 知育玩具",
+            "rank": 75
+          },
+          {
+            "id": "trend:baby-kids:d-fit:10007262",
+            "name": "【★50%OFF】歯ブラシ 子供 まとめ買い キャラクター子ども歯ブラシ30本 (トミカ・キティ・ドラえもん・シナモロール・なまえ・スヌーピー・最強王図鑑) (メール便2点まで) 【メール便選択で送料無料】",
+            "rank": 101
+          },
+          {
+            "id": "trend:baby-kids:rack-kan:10006208",
+            "name": "超★激アツ★チェスト 全サイズ天板付き 4段 5段 6段 7段 白 完成品 タンス プラスチック スリム/ワイド幅33/56/73/80.5cm 高さ81/100/119/138cm 奥行41/51cm衣装ケース クローゼット子供 寝室アイリスオーヤマ[RNG]［2612SS］",
+            "rank": 119
+          }
+        ],
+        "referenceArticles": [],
+        "topReasonAnalysis": [],
+        "structurePatterns": [],
+        "comparisonAxes": [],
+        "demandScore": {
+          "components": [
+            {
+              "name": "楽天ランキング",
+              "available": true,
+              "score": 28,
+              "max": 30,
+              "reason": "楽天ランキング25位を確認しました。"
+            },
+            {
+              "name": "季節一致度",
+              "available": true,
+              "score": 14,
+              "max": 25,
+              "reason": "有効な季節テーマ「子育て・ベビー」に一致しています。"
+            },
+            {
+              "name": "トレンド上昇",
+              "available": false,
+              "score": null,
+              "max": 20,
+              "reason": "前回比較できる順位履歴がありません。"
+            },
+            {
+              "name": "レビュー根拠",
+              "available": true,
+              "score": 12,
+              "max": 15,
+              "reason": "評価4.56、レビュー1099件を確認しました。"
+            },
+            {
+              "name": "競合記事数",
+              "available": false,
+              "score": null,
+              "max": 10,
+              "reason": "競合記事数は未確認です。"
+            }
+          ],
+          "score": 54,
+          "max": 70,
+          "normalized": 77,
+          "priority": "高",
+          "confidence": "中"
+        },
+        "experience": {
+          "type": "none",
+          "experienceId": null,
+          "checkedAt": null
+        },
+        "articlePriority": "高",
+        "confidence": "中",
+        "checkedAt": "2026-12-03T21:59:19.827Z"
+      },
+      {
+        "id": "research:2026-12-03:trend:baby-kids:bmaxshop:10000003",
+        "candidateId": "trend:baby-kids:bmaxshop:10000003",
+        "genre": "子育て・ベビー",
+        "target": "子どもの生活用品を効率よく選びたい人",
+        "candidateType": "research",
+        "selectionStatus": "確認待ち",
+        "offer": {
+          "provider": "rakuten",
+          "name": "【今だけ！55%OFF＆レビューでケース特典】タブレット 10インチ Wi-Fiモデル Android16 128GB 新品 android タブレット 本体 10.1インチ アンドロイド タブレット 子供用 キッズタブレット 学習用 動画視聴 電子書籍 タブレット端末 タブレットPC BMAX I9Plus I10Plus",
+          "price": 11880,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00uu5e2.5dkfa94e.g00uu5e2.5dkfb386/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbmaxshop%2Fxxtb01%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "shopName": "BMAX本店",
+          "rank": 47,
+          "reviewCount": 2662,
+          "reviewAverage": 4.5
+        },
+        "demandReason": [
+          "楽天ランキング47位を確認しました。",
+          "有効な季節テーマ「子育て・ベビー」に一致しています。",
+          "評価4.5、レビュー2662件を確認しました。"
+        ],
+        "demandEvidence": [
+          {
+            "type": "楽天ランキング",
+            "source": "https://hb.afl.rakuten.co.jp/hgc/g00uu5e2.5dkfa94e.g00uu5e2.5dkfb386/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbmaxshop%2Fxxtb01%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+            "checkedAt": "2026-12-03T21:59:19.827Z",
+            "detail": "子育て・ベビー / リアルタイムランキング 47位"
+          }
+        ],
+        "searchDemand": {
+          "monthlySearchVolume": null,
+          "status": "未取得",
+          "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
+        },
+        "relatedProducts": [
+          {
+            "id": "trend:baby-kids:auroraselect:10000113",
+            "name": "【⭐️クーポンで6280円⭐️ランキング1位 ⭐️ 】バランスドーム 半円型 国内品質検査済み 金具取付対応 バランスボール 46cm 58cm 子供 大人 体幹トレーニング 室内遊び 静音 滑り止め 半球 バランスディスク トランポリン 宅トレ 知育遊具",
+            "rank": 25
+          },
+          {
+            "id": "trend:baby-kids:recred-online:10000005",
+            "name": "【公式】MiNiPiC®【No.1受賞】レビュー9000件突破☆4.55 ◆日本企業◆最大1年保証 【さらに改善】キッズカメラ ミニピク 【スマホ転送可能】大容量SDカード付き ゲームなし 大人＆お子さま専用説明書 【使い方がわかりやすい】 知育玩具",
+            "rank": 75
+          },
+          {
+            "id": "trend:baby-kids:d-fit:10007262",
+            "name": "【★50%OFF】歯ブラシ 子供 まとめ買い キャラクター子ども歯ブラシ30本 (トミカ・キティ・ドラえもん・シナモロール・なまえ・スヌーピー・最強王図鑑) (メール便2点まで) 【メール便選択で送料無料】",
+            "rank": 101
+          },
+          {
+            "id": "trend:baby-kids:rack-kan:10006208",
+            "name": "超★激アツ★チェスト 全サイズ天板付き 4段 5段 6段 7段 白 完成品 タンス プラスチック スリム/ワイド幅33/56/73/80.5cm 高さ81/100/119/138cm 奥行41/51cm衣装ケース クローゼット子供 寝室アイリスオーヤマ[RNG]［2612SS］",
+            "rank": 119
+          }
+        ],
+        "referenceArticles": [],
+        "topReasonAnalysis": [],
+        "structurePatterns": [],
+        "comparisonAxes": [],
+        "demandScore": {
+          "components": [
+            {
+              "name": "楽天ランキング",
+              "available": true,
+              "score": 25,
+              "max": 30,
+              "reason": "楽天ランキング47位を確認しました。"
+            },
+            {
+              "name": "季節一致度",
+              "available": true,
+              "score": 14,
+              "max": 25,
+              "reason": "有効な季節テーマ「子育て・ベビー」に一致しています。"
+            },
+            {
+              "name": "トレンド上昇",
+              "available": false,
+              "score": null,
+              "max": 20,
+              "reason": "前回比較できる順位履歴がありません。"
+            },
+            {
+              "name": "レビュー根拠",
+              "available": true,
+              "score": 13,
+              "max": 15,
+              "reason": "評価4.5、レビュー2662件を確認しました。"
+            },
+            {
+              "name": "競合記事数",
+              "available": false,
+              "score": null,
+              "max": 10,
+              "reason": "競合記事数は未確認です。"
+            }
+          ],
+          "score": 52,
+          "max": 70,
+          "normalized": 74,
+          "priority": "中",
+          "confidence": "中"
+        },
+        "experience": {
+          "type": "none",
+          "experienceId": null,
+          "checkedAt": null
+        },
+        "articlePriority": "中",
+        "confidence": "中",
+        "checkedAt": "2026-12-03T21:59:19.827Z"
+      },
+      {
+        "id": "research:2026-12-03:trend:baby-kids:recred-online:10000005",
+        "candidateId": "trend:baby-kids:recred-online:10000005",
+        "genre": "子育て・ベビー",
+        "target": "子どもの生活用品を効率よく選びたい人",
+        "candidateType": "research",
+        "selectionStatus": "確認待ち",
+        "offer": {
+          "provider": "rakuten",
+          "name": "【公式】MiNiPiC®【No.1受賞】レビュー9000件突破☆4.55 ◆日本企業◆最大1年保証 【さらに改善】キッズカメラ ミニピク 【スマホ転送可能】大容量SDカード付き ゲームなし 大人＆お子さま専用説明書 【使い方がわかりやすい】 知育玩具",
+          "price": 6980,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00uf6f2.5dkfa46b.g00uf6f2.5dkfbf8d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frecred-online%2Fminipic-pb%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "shopName": "レクリッドオンライン",
+          "rank": 75,
+          "reviewCount": 9893,
+          "reviewAverage": 4.55
+        },
+        "demandReason": [
+          "楽天ランキング75位を確認しました。",
+          "有効な季節テーマ「子育て・ベビー」に一致しています。",
+          "評価4.55、レビュー9893件を確認しました。"
+        ],
+        "demandEvidence": [
+          {
+            "type": "楽天ランキング",
+            "source": "https://hb.afl.rakuten.co.jp/hgc/g00uf6f2.5dkfa46b.g00uf6f2.5dkfbf8d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frecred-online%2Fminipic-pb%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+            "checkedAt": "2026-12-03T21:59:19.827Z",
+            "detail": "子育て・ベビー / リアルタイムランキング 75位"
+          }
+        ],
+        "searchDemand": {
+          "monthlySearchVolume": null,
+          "status": "未取得",
+          "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
+        },
+        "relatedProducts": [
+          {
+            "id": "trend:baby-kids:auroraselect:10000113",
+            "name": "【⭐️クーポンで6280円⭐️ランキング1位 ⭐️ 】バランスドーム 半円型 国内品質検査済み 金具取付対応 バランスボール 46cm 58cm 子供 大人 体幹トレーニング 室内遊び 静音 滑り止め 半球 バランスディスク トランポリン 宅トレ 知育遊具",
+            "rank": 25
+          },
+          {
+            "id": "trend:baby-kids:bmaxshop:10000003",
+            "name": "【今だけ！55%OFF＆レビューでケース特典】タブレット 10インチ Wi-Fiモデル Android16 128GB 新品 android タブレット 本体 10.1インチ アンドロイド タブレット 子供用 キッズタブレット 学習用 動画視聴 電子書籍 タブレット端末 タブレットPC BMAX I9Plus I10Plus",
+            "rank": 47
+          },
+          {
+            "id": "trend:baby-kids:d-fit:10007262",
+            "name": "【★50%OFF】歯ブラシ 子供 まとめ買い キャラクター子ども歯ブラシ30本 (トミカ・キティ・ドラえもん・シナモロール・なまえ・スヌーピー・最強王図鑑) (メール便2点まで) 【メール便選択で送料無料】",
+            "rank": 101
+          },
+          {
+            "id": "trend:baby-kids:rack-kan:10006208",
+            "name": "超★激アツ★チェスト 全サイズ天板付き 4段 5段 6段 7段 白 完成品 タンス プラスチック スリム/ワイド幅33/56/73/80.5cm 高さ81/100/119/138cm 奥行41/51cm衣装ケース クローゼット子供 寝室アイリスオーヤマ[RNG]［2612SS］",
+            "rank": 119
+          }
+        ],
+        "referenceArticles": [],
+        "topReasonAnalysis": [],
+        "structurePatterns": [],
+        "comparisonAxes": [],
+        "demandScore": {
+          "components": [
+            {
+              "name": "楽天ランキング",
+              "available": true,
+              "score": 23,
+              "max": 30,
+              "reason": "楽天ランキング75位を確認しました。"
+            },
+            {
+              "name": "季節一致度",
+              "available": true,
+              "score": 14,
+              "max": 25,
+              "reason": "有効な季節テーマ「子育て・ベビー」に一致しています。"
+            },
+            {
+              "name": "トレンド上昇",
+              "available": false,
+              "score": null,
+              "max": 20,
+              "reason": "前回比較できる順位履歴がありません。"
+            },
+            {
+              "name": "レビュー根拠",
+              "available": true,
+              "score": 15,
+              "max": 15,
+              "reason": "評価4.55、レビュー9893件を確認しました。"
+            },
+            {
+              "name": "競合記事数",
+              "available": false,
+              "score": null,
+              "max": 10,
+              "reason": "競合記事数は未確認です。"
+            }
+          ],
+          "score": 52,
+          "max": 70,
+          "normalized": 74,
+          "priority": "中",
+          "confidence": "中"
+        },
+        "experience": {
+          "type": "none",
+          "experienceId": null,
+          "checkedAt": null
+        },
+        "articlePriority": "中",
+        "confidence": "中",
+        "checkedAt": "2026-12-03T21:59:19.827Z"
+      },
+      {
+        "id": "research:2026-12-03:trend:baby-kids:d-fit:10007262",
+        "candidateId": "trend:baby-kids:d-fit:10007262",
+        "genre": "子育て・ベビー",
+        "target": "子どもの生活用品を効率よく選びたい人",
+        "candidateType": "research",
+        "selectionStatus": "確認待ち",
+        "offer": {
+          "provider": "rakuten",
+          "name": "【★50%OFF】歯ブラシ 子供 まとめ買い キャラクター子ども歯ブラシ30本 (トミカ・キティ・ドラえもん・シナモロール・なまえ・スヌーピー・最強王図鑑) (メール便2点まで) 【メール便選択で送料無料】",
+          "price": 2090,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00r6h32.5dkfac48.g00r6h32.5dkfb56f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fd-fit%2F03952%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "shopName": "歯科医院専売品のデンタルフィット",
+          "rank": 101,
+          "reviewCount": 4179,
+          "reviewAverage": 4.76
+        },
+        "demandReason": [
+          "楽天ランキング101位を確認しました。",
+          "有効な季節テーマ「子育て・ベビー」に一致しています。",
+          "評価4.76、レビュー4179件を確認しました。"
+        ],
+        "demandEvidence": [
+          {
+            "type": "楽天ランキング",
+            "source": "https://hb.afl.rakuten.co.jp/hgc/g00r6h32.5dkfac48.g00r6h32.5dkfb56f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fd-fit%2F03952%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+            "checkedAt": "2026-12-03T21:59:19.827Z",
+            "detail": "子育て・ベビー / リアルタイムランキング 101位"
+          }
+        ],
+        "searchDemand": {
+          "monthlySearchVolume": null,
+          "status": "未取得",
+          "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
+        },
+        "relatedProducts": [
+          {
+            "id": "trend:baby-kids:auroraselect:10000113",
+            "name": "【⭐️クーポンで6280円⭐️ランキング1位 ⭐️ 】バランスドーム 半円型 国内品質検査済み 金具取付対応 バランスボール 46cm 58cm 子供 大人 体幹トレーニング 室内遊び 静音 滑り止め 半球 バランスディスク トランポリン 宅トレ 知育遊具",
+            "rank": 25
+          },
+          {
+            "id": "trend:baby-kids:bmaxshop:10000003",
+            "name": "【今だけ！55%OFF＆レビューでケース特典】タブレット 10インチ Wi-Fiモデル Android16 128GB 新品 android タブレット 本体 10.1インチ アンドロイド タブレット 子供用 キッズタブレット 学習用 動画視聴 電子書籍 タブレット端末 タブレットPC BMAX I9Plus I10Plus",
+            "rank": 47
+          },
+          {
+            "id": "trend:baby-kids:recred-online:10000005",
+            "name": "【公式】MiNiPiC®【No.1受賞】レビュー9000件突破☆4.55 ◆日本企業◆最大1年保証 【さらに改善】キッズカメラ ミニピク 【スマホ転送可能】大容量SDカード付き ゲームなし 大人＆お子さま専用説明書 【使い方がわかりやすい】 知育玩具",
+            "rank": 75
+          },
+          {
+            "id": "trend:baby-kids:rack-kan:10006208",
+            "name": "超★激アツ★チェスト 全サイズ天板付き 4段 5段 6段 7段 白 完成品 タンス プラスチック スリム/ワイド幅33/56/73/80.5cm 高さ81/100/119/138cm 奥行41/51cm衣装ケース クローゼット子供 寝室アイリスオーヤマ[RNG]［2612SS］",
+            "rank": 119
+          }
+        ],
+        "referenceArticles": [],
+        "topReasonAnalysis": [],
+        "structurePatterns": [],
+        "comparisonAxes": [],
+        "demandScore": {
+          "components": [
+            {
+              "name": "楽天ランキング",
+              "available": true,
+              "score": 20,
+              "max": 30,
+              "reason": "楽天ランキング101位を確認しました。"
+            },
+            {
+              "name": "季節一致度",
+              "available": true,
+              "score": 14,
+              "max": 25,
+              "reason": "有効な季節テーマ「子育て・ベビー」に一致しています。"
+            },
+            {
+              "name": "トレンド上昇",
+              "available": false,
+              "score": null,
+              "max": 20,
+              "reason": "前回比較できる順位履歴がありません。"
+            },
+            {
+              "name": "レビュー根拠",
+              "available": true,
+              "score": 14,
+              "max": 15,
+              "reason": "評価4.76、レビュー4179件を確認しました。"
+            },
+            {
+              "name": "競合記事数",
+              "available": false,
+              "score": null,
+              "max": 10,
+              "reason": "競合記事数は未確認です。"
+            }
+          ],
+          "score": 48,
+          "max": 70,
+          "normalized": 69,
+          "priority": "中",
+          "confidence": "中"
+        },
+        "experience": {
+          "type": "none",
+          "experienceId": null,
+          "checkedAt": null
+        },
+        "articlePriority": "中",
+        "confidence": "中",
+        "checkedAt": "2026-12-03T21:59:19.827Z"
+      },
+      {
+        "id": "research:2026-12-03:trend:baby-kids:rack-kan:10006208",
+        "candidateId": "trend:baby-kids:rack-kan:10006208",
+        "genre": "子育て・ベビー",
+        "target": "子どもの生活用品を効率よく選びたい人",
+        "candidateType": "research",
+        "selectionStatus": "確認待ち",
+        "offer": {
+          "provider": "rakuten",
+          "name": "超★激アツ★チェスト 全サイズ天板付き 4段 5段 6段 7段 白 完成品 タンス プラスチック スリム/ワイド幅33/56/73/80.5cm 高さ81/100/119/138cm 奥行41/51cm衣装ケース クローゼット子供 寝室アイリスオーヤマ[RNG]［2612SS］",
+          "price": 8880,
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00pr3y2.5dkfa8a4.g00pr3y2.5dkfbff5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frack-kan%2F577042%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "shopName": "収納・家具・寝具の収納宅配館",
+          "rank": 119,
+          "reviewCount": 4955,
+          "reviewAverage": 4.31
+        },
+        "demandReason": [
+          "楽天ランキング119位を確認しました。",
+          "有効な季節テーマ「子育て・ベビー」に一致しています。",
+          "評価4.31、レビュー4955件を確認しました。"
+        ],
+        "demandEvidence": [
+          {
+            "type": "楽天ランキング",
+            "source": "https://hb.afl.rakuten.co.jp/hgc/g00pr3y2.5dkfa8a4.g00pr3y2.5dkfbff5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frack-kan%2F577042%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+            "checkedAt": "2026-12-03T21:59:19.827Z",
+            "detail": "子育て・ベビー / リアルタイムランキング 119位"
+          }
+        ],
+        "searchDemand": {
+          "monthlySearchVolume": null,
+          "status": "未取得",
+          "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
+        },
+        "relatedProducts": [
+          {
+            "id": "trend:baby-kids:auroraselect:10000113",
+            "name": "【⭐️クーポンで6280円⭐️ランキング1位 ⭐️ 】バランスドーム 半円型 国内品質検査済み 金具取付対応 バランスボール 46cm 58cm 子供 大人 体幹トレーニング 室内遊び 静音 滑り止め 半球 バランスディスク トランポリン 宅トレ 知育遊具",
+            "rank": 25
+          },
+          {
+            "id": "trend:baby-kids:bmaxshop:10000003",
+            "name": "【今だけ！55%OFF＆レビューでケース特典】タブレット 10インチ Wi-Fiモデル Android16 128GB 新品 android タブレット 本体 10.1インチ アンドロイド タブレット 子供用 キッズタブレット 学習用 動画視聴 電子書籍 タブレット端末 タブレットPC BMAX I9Plus I10Plus",
+            "rank": 47
+          },
+          {
+            "id": "trend:baby-kids:recred-online:10000005",
+            "name": "【公式】MiNiPiC®【No.1受賞】レビュー9000件突破☆4.55 ◆日本企業◆最大1年保証 【さらに改善】キッズカメラ ミニピク 【スマホ転送可能】大容量SDカード付き ゲームなし 大人＆お子さま専用説明書 【使い方がわかりやすい】 知育玩具",
+            "rank": 75
+          },
+          {
+            "id": "trend:baby-kids:d-fit:10007262",
+            "name": "【★50%OFF】歯ブラシ 子供 まとめ買い キャラクター子ども歯ブラシ30本 (トミカ・キティ・ドラえもん・シナモロール・なまえ・スヌーピー・最強王図鑑) (メール便2点まで) 【メール便選択で送料無料】",
+            "rank": 101
+          }
+        ],
+        "referenceArticles": [],
+        "topReasonAnalysis": [],
+        "structurePatterns": [],
+        "comparisonAxes": [],
+        "demandScore": {
+          "components": [
+            {
+              "name": "楽天ランキング",
+              "available": true,
+              "score": 18,
+              "max": 30,
+              "reason": "楽天ランキング119位を確認しました。"
+            },
+            {
+              "name": "季節一致度",
+              "available": true,
+              "score": 14,
+              "max": 25,
+              "reason": "有効な季節テーマ「子育て・ベビー」に一致しています。"
+            },
+            {
+              "name": "トレンド上昇",
+              "available": false,
+              "score": null,
+              "max": 20,
+              "reason": "前回比較できる順位履歴がありません。"
+            },
+            {
+              "name": "レビュー根拠",
+              "available": true,
+              "score": 14,
+              "max": 15,
+              "reason": "評価4.31、レビュー4955件を確認しました。"
+            },
+            {
+              "name": "競合記事数",
+              "available": false,
+              "score": null,
+              "max": 10,
+              "reason": "競合記事数は未確認です。"
+            }
+          ],
+          "score": 46,
+          "max": 70,
+          "normalized": 66,
+          "priority": "中",
+          "confidence": "中"
+        },
+        "experience": {
+          "type": "none",
+          "experienceId": null,
+          "checkedAt": null
+        },
+        "articlePriority": "中",
+        "confidence": "中",
+        "checkedAt": "2026-12-03T21:59:19.827Z"
+      },
+      {
+        "id": "research:2026-12-03:cicibella-4way-handy-fan-pro",
         "candidateId": "cicibella-4way-handy-fan-pro",
         "genre": "夏の暮らし",
         "target": "通勤・買い物・屋外イベントで持ち運べる暑さ対策を探している人",
@@ -2801,23 +2584,23 @@
         },
         "articlePriority": "高",
         "confidence": "中",
-        "checkedAt": "2026-12-02T18:00:59.501Z"
+        "checkedAt": "2026-12-03T21:59:19.827Z"
       }
     ]
   },
   "articles": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-02T18:00:59.501Z",
+    "generatedAt": "2026-12-03T21:59:19.827Z",
     "drafts": [
       {
-        "id": "article:research:2026-12-02:cicibella-4way-handy-fan-pro:problem",
+        "id": "article:research:2026-12-03:cicibella-4way-handy-fan-pro:problem",
         "style": "problem",
         "status": "確認待ち",
         "autoPublish": false,
-        "generatedAt": "2026-12-02T18:00:59.501Z",
+        "generatedAt": "2026-12-03T21:59:19.827Z",
         "disclosureText": "【PR】",
         "genre": "夏の暮らし",
-        "researchId": "research:2026-12-02:cicibella-4way-handy-fan-pro",
+        "researchId": "research:2026-12-03:cicibella-4way-handy-fan-pro",
         "curatedProductId": "cicibella-4way-handy-fan-pro",
         "target": "通勤・買い物・屋外イベントで持ち運べる暑さ対策を探している人",
         "searchIntent": "夏の暮らしの商品を、用途・条件・比較軸で失敗なく選びたい。",
@@ -2863,7 +2646,7 @@
         "productEvaluations": [
           {
             "productName": "CICIBELLA 4way 冷却ハンディファンPRO",
-            "sourceFacts": "楽天ランキング未取得位、レビュー未取得件（2026-12-02T18:00:59.501Z確認）。",
+            "sourceFacts": "楽天ランキング未取得位、レビュー未取得件（2026-12-03T21:59:19.827Z確認）。",
             "evaluation": "仕様と比較軸を確認してから、Hiroが追記する。"
           }
         ],
@@ -2885,7 +2668,7 @@
         "purchaseGuide": {
           "label": "販売ページで価格・仕様・在庫を確認する",
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00sa332.5dkfaffc.g00sa332.5dkfb63a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcicib%2Fe1-2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcicib%2Fi%2F10003314%2F&rafcid=wsc_i_is_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-          "checkedAt": "2026-12-02T18:00:59.501Z",
+          "checkedAt": "2026-12-03T21:59:19.827Z",
           "note": "価格、在庫、キャンペーン条件は変動するため、購入直前に再確認する。"
         },
         "cautions": [
@@ -2933,14 +2716,14 @@
         "articlePriority": "高"
       },
       {
-        "id": "article:research:2026-12-02:cicibella-4way-handy-fan-pro:comparison",
+        "id": "article:research:2026-12-03:cicibella-4way-handy-fan-pro:comparison",
         "style": "comparison",
         "status": "確認待ち",
         "autoPublish": false,
-        "generatedAt": "2026-12-02T18:00:59.501Z",
+        "generatedAt": "2026-12-03T21:59:19.827Z",
         "disclosureText": "【PR】",
         "genre": "夏の暮らし",
-        "researchId": "research:2026-12-02:cicibella-4way-handy-fan-pro",
+        "researchId": "research:2026-12-03:cicibella-4way-handy-fan-pro",
         "curatedProductId": "cicibella-4way-handy-fan-pro",
         "target": "通勤・買い物・屋外イベントで持ち運べる暑さ対策を探している人",
         "searchIntent": "夏の暮らしの商品を、用途・条件・比較軸で失敗なく選びたい。",
@@ -2986,7 +2769,7 @@
         "productEvaluations": [
           {
             "productName": "CICIBELLA 4way 冷却ハンディファンPRO",
-            "sourceFacts": "楽天ランキング未取得位、レビュー未取得件（2026-12-02T18:00:59.501Z確認）。",
+            "sourceFacts": "楽天ランキング未取得位、レビュー未取得件（2026-12-03T21:59:19.827Z確認）。",
             "evaluation": "仕様と比較軸を確認してから、Hiroが追記する。"
           }
         ],
@@ -3008,7 +2791,7 @@
         "purchaseGuide": {
           "label": "販売ページで価格・仕様・在庫を確認する",
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00sa332.5dkfaffc.g00sa332.5dkfb63a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcicib%2Fe1-2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcicib%2Fi%2F10003314%2F&rafcid=wsc_i_is_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-          "checkedAt": "2026-12-02T18:00:59.501Z",
+          "checkedAt": "2026-12-03T21:59:19.827Z",
           "note": "価格、在庫、キャンペーン条件は変動するため、購入直前に再確認する。"
         },
         "cautions": [
@@ -3056,14 +2839,14 @@
         "articlePriority": "高"
       },
       {
-        "id": "article:research:2026-12-02:cicibella-4way-handy-fan-pro:avoid",
+        "id": "article:research:2026-12-03:cicibella-4way-handy-fan-pro:avoid",
         "style": "avoid",
         "status": "確認待ち",
         "autoPublish": false,
-        "generatedAt": "2026-12-02T18:00:59.501Z",
+        "generatedAt": "2026-12-03T21:59:19.827Z",
         "disclosureText": "【PR】",
         "genre": "夏の暮らし",
-        "researchId": "research:2026-12-02:cicibella-4way-handy-fan-pro",
+        "researchId": "research:2026-12-03:cicibella-4way-handy-fan-pro",
         "curatedProductId": "cicibella-4way-handy-fan-pro",
         "target": "通勤・買い物・屋外イベントで持ち運べる暑さ対策を探している人",
         "searchIntent": "夏の暮らしの商品を、用途・条件・比較軸で失敗なく選びたい。",
@@ -3109,7 +2892,7 @@
         "productEvaluations": [
           {
             "productName": "CICIBELLA 4way 冷却ハンディファンPRO",
-            "sourceFacts": "楽天ランキング未取得位、レビュー未取得件（2026-12-02T18:00:59.501Z確認）。",
+            "sourceFacts": "楽天ランキング未取得位、レビュー未取得件（2026-12-03T21:59:19.827Z確認）。",
             "evaluation": "仕様と比較軸を確認してから、Hiroが追記する。"
           }
         ],
@@ -3131,7 +2914,7 @@
         "purchaseGuide": {
           "label": "販売ページで価格・仕様・在庫を確認する",
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00sa332.5dkfaffc.g00sa332.5dkfb63a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcicib%2Fe1-2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcicib%2Fi%2F10003314%2F&rafcid=wsc_i_is_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-          "checkedAt": "2026-12-02T18:00:59.501Z",
+          "checkedAt": "2026-12-03T21:59:19.827Z",
           "note": "価格、在庫、キャンペーン条件は変動するため、購入直前に再確認する。"
         },
         "cautions": [
@@ -3183,13 +2966,13 @@
   },
   "quality": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-02T18:00:59.521Z",
+    "generatedAt": "2026-12-03T21:59:19.843Z",
     "results": [
       {
-        "articleId": "article:research:2026-12-02:cicibella-4way-handy-fan-pro:problem",
+        "articleId": "article:research:2026-12-03:cicibella-4way-handy-fan-pro:problem",
         "status": "合格",
         "autoPublish": false,
-        "checkedAt": "2026-12-02T18:00:59.521Z",
+        "checkedAt": "2026-12-03T21:59:19.843Z",
         "checks": [
           {
             "name": "一次情報",
@@ -3248,10 +3031,10 @@
         ]
       },
       {
-        "articleId": "article:research:2026-12-02:cicibella-4way-handy-fan-pro:comparison",
+        "articleId": "article:research:2026-12-03:cicibella-4way-handy-fan-pro:comparison",
         "status": "合格",
         "autoPublish": false,
-        "checkedAt": "2026-12-02T18:00:59.521Z",
+        "checkedAt": "2026-12-03T21:59:19.843Z",
         "checks": [
           {
             "name": "一次情報",
@@ -3310,10 +3093,10 @@
         ]
       },
       {
-        "articleId": "article:research:2026-12-02:cicibella-4way-handy-fan-pro:avoid",
+        "articleId": "article:research:2026-12-03:cicibella-4way-handy-fan-pro:avoid",
         "status": "合格",
         "autoPublish": false,
-        "checkedAt": "2026-12-02T18:00:59.521Z",
+        "checkedAt": "2026-12-03T21:59:19.843Z",
         "checks": [
           {
             "name": "一次情報",
@@ -3375,13 +3158,13 @@
   },
   "social": {
     "schemaVersion": 1,
-    "generatedAt": "2026-12-02T18:00:59.501Z",
+    "generatedAt": "2026-12-03T21:59:19.827Z",
     "drafts": [
       {
-        "articleId": "article:research:2026-12-02:cicibella-4way-handy-fan-pro:problem",
+        "articleId": "article:research:2026-12-03:cicibella-4way-handy-fan-pro:problem",
         "status": "確認待ち",
         "autoPost": false,
-        "generatedAt": "2026-12-02T18:00:59.501Z",
+        "generatedAt": "2026-12-03T21:59:19.827Z",
         "xPosts": [
           "通勤・買い物・屋外イベントで持ち運べる暑さ対策を探している人へ。\n\nCICIBELLA 4way 冷却ハンディファンPROを選ぶ前に、風量を確認すると失敗しにくい。\n\n【PR】\nhttps://hb.afl.rakuten.co.jp/hgc/g00sa332.5dkfaffc.g00sa332.5dkfb63a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcicib%2Fe1-2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcicib%2Fi%2F10003314%2F&rafcid=wsc_i_is_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
           "買う前に確認したいのは、価格だけじゃない。\nCICIBELLA 4way 冷却ハンディファンPROは風量・静音性を見てから。\n\n【PR】\nhttps://hb.afl.rakuten.co.jp/hgc/g00sa332.5dkfaffc.g00sa332.5dkfb63a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcicib%2Fe1-2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcicib%2Fi%2F10003314%2F&rafcid=wsc_i_is_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
@@ -3398,10 +3181,10 @@
         "saleDay": "【PR】CICIBELLA 4way 冷却ハンディファンPRO\n【ここにセール情報：確認日時つきの価格・キャンペーン名】\nhttps://hb.afl.rakuten.co.jp/hgc/g00sa332.5dkfaffc.g00sa332.5dkfb63a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcicib%2Fe1-2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcicib%2Fi%2F10003314%2F&rafcid=wsc_i_is_4983bc6c-1131-4fb7-83e5-3dab8e588d76"
       },
       {
-        "articleId": "article:research:2026-12-02:cicibella-4way-handy-fan-pro:comparison",
+        "articleId": "article:research:2026-12-03:cicibella-4way-handy-fan-pro:comparison",
         "status": "確認待ち",
         "autoPost": false,
-        "generatedAt": "2026-12-02T18:00:59.501Z",
+        "generatedAt": "2026-12-03T21:59:19.827Z",
         "xPosts": [
           "通勤・買い物・屋外イベントで持ち運べる暑さ対策を探している人へ。\n\nCICIBELLA 4way 冷却ハンディファンPROを選ぶ前に、風量を確認すると失敗しにくい。\n\n【PR】\nhttps://hb.afl.rakuten.co.jp/hgc/g00sa332.5dkfaffc.g00sa332.5dkfb63a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcicib%2Fe1-2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcicib%2Fi%2F10003314%2F&rafcid=wsc_i_is_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
           "買う前に確認したいのは、価格だけじゃない。\nCICIBELLA 4way 冷却ハンディファンPROは風量・静音性を見てから。\n\n【PR】\nhttps://hb.afl.rakuten.co.jp/hgc/g00sa332.5dkfaffc.g00sa332.5dkfb63a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcicib%2Fe1-2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcicib%2Fi%2F10003314%2F&rafcid=wsc_i_is_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
@@ -3418,10 +3201,10 @@
         "saleDay": "【PR】CICIBELLA 4way 冷却ハンディファンPRO\n【ここにセール情報：確認日時つきの価格・キャンペーン名】\nhttps://hb.afl.rakuten.co.jp/hgc/g00sa332.5dkfaffc.g00sa332.5dkfb63a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcicib%2Fe1-2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcicib%2Fi%2F10003314%2F&rafcid=wsc_i_is_4983bc6c-1131-4fb7-83e5-3dab8e588d76"
       },
       {
-        "articleId": "article:research:2026-12-02:cicibella-4way-handy-fan-pro:avoid",
+        "articleId": "article:research:2026-12-03:cicibella-4way-handy-fan-pro:avoid",
         "status": "確認待ち",
         "autoPost": false,
-        "generatedAt": "2026-12-02T18:00:59.501Z",
+        "generatedAt": "2026-12-03T21:59:19.827Z",
         "xPosts": [
           "通勤・買い物・屋外イベントで持ち運べる暑さ対策を探している人へ。\n\nCICIBELLA 4way 冷却ハンディファンPROを選ぶ前に、風量を確認すると失敗しにくい。\n\n【PR】\nhttps://hb.afl.rakuten.co.jp/hgc/g00sa332.5dkfaffc.g00sa332.5dkfb63a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcicib%2Fe1-2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcicib%2Fi%2F10003314%2F&rafcid=wsc_i_is_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
           "買う前に確認したいのは、価格だけじゃない。\nCICIBELLA 4way 冷却ハンディファンPROは風量・静音性を見てから。\n\n【PR】\nhttps://hb.afl.rakuten.co.jp/hgc/g00sa332.5dkfaffc.g00sa332.5dkfb63a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcicib%2Fe1-2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcicib%2Fi%2F10003314%2F&rafcid=wsc_i_is_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
