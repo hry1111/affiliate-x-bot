@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T16:25:17.845Z",
+  "generatedAt": "2026-12-16T10:05:02.966Z",
   "genres": [
     "キッチン・調理",
     "スマホ・PC周辺",
@@ -118,99 +118,18 @@
       ]
     },
     {
-      "id": "trend:storage-interior:zoff:10004562",
-      "candidateType": "discovery",
-      "genre": "収納・インテリア",
-      "target": "部屋をすっきり使いたい人",
-      "problem": "収納用品や生活家具のサイズ選びで迷う",
-      "reason": "収納・インテリアの候補として、楽天市場リアルタイムランキング7位の商品。",
-      "caution": "設置場所の寸法・耐荷重・組み立て条件を確認してください。",
-      "postMode": "discovery",
-      "sourceReferences": [
-        {
-          "publisher": "楽天市場",
-          "title": "収納・インテリア / リアルタイムランキング 7位",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00s2yh2.5dkfa57f.g00s2yh2.5dkfb5cb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fzoff%2Flucky_bag_ec%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76"
-        }
-      ],
-      "primaryOffer": {
-        "provider": "rakuten",
-        "label": "楽天市場",
-        "name": "|【Zoff 福袋2027 】〈27年1月上旬頃から順次発送〉ゾフ店舗で使える10,000円のメガネ券・調光レンズクーポン付き！ 在庫なくなり次第販売終了 LISA LARSON メガネラグ メガネマット メガネ置き リサラーソン マイキー メガネ 福袋 レディース メンズ ブラックフライデー",
-        "price": "6600",
-        "url": "https://hb.afl.rakuten.co.jp/hgc/g00s2yh2.5dkfa57f.g00s2yh2.5dkfb5cb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fzoff%2Flucky_bag_ec%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-        "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/zoff/cabinet/mail/2027fuku_1006.jpg?_ex=128x128",
-        "shopName": "Zoff （ゾフ）　楽天市場店",
-        "rank": 7,
-        "reviewCount": 1125,
-        "reviewAverage": 4.32
-      },
-      "purchaseOptions": [
-        {
-          "provider": "rakuten",
-          "label": "楽天市場",
-          "name": "|【Zoff 福袋2027 】〈27年1月上旬頃から順次発送〉ゾフ店舗で使える10,000円のメガネ券・調光レンズクーポン付き！ 在庫なくなり次第販売終了 LISA LARSON メガネラグ メガネマット メガネ置き リサラーソン マイキー メガネ 福袋 レディース メンズ ブラックフライデー",
-          "price": "6600",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00s2yh2.5dkfa57f.g00s2yh2.5dkfb5cb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fzoff%2Flucky_bag_ec%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-          "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/zoff/cabinet/mail/2027fuku_1006.jpg?_ex=128x128",
-          "shopName": "Zoff （ゾフ）　楽天市場店",
-          "rank": 7,
-          "reviewCount": 1125,
-          "reviewAverage": 4.32
-        }
-      ],
-      "copyVariants": [],
-      "selectionSummary": "収納・インテリア / 楽天リアルタイム 7位 / 評価 4.32（1125件）",
-      "reviewDraft": "{\n  \"id\": \"review-storage-interior-zoff-10004562\",\n  \"enabled\": false,\n  \"priority\": 60,\n  \"genre\": \"収納・インテリア\",\n  \"target\": \"部屋をすっきり使いたい人\",\n  \"problem\": \"収納用品や生活家具のサイズ選びで迷う\",\n  \"postMode\": \"research\",\n  \"reason\": \"比較記事と商品仕様を確認した上で、自分の言葉で選定理由を入力してください。\",\n  \"caution\": \"設置場所の寸法・耐荷重・組み立て条件を確認してください。\",\n  \"primaryProvider\": \"rakuten\",\n  \"sourceReferences\": [],\n  \"rakuten\": {\n    \"itemCode\": \"zoff:10004562\"\n  }\n}",
-      "score": 113,
-      "socialStrategy": {
-        "version": "1.0",
-        "post_type": "REJECT",
-        "value_score": {
-          "price_advantage": 5,
-          "utility": 3,
-          "functionality": 2,
-          "time_saving": 1,
-          "comparative_advantage": 4,
-          "trust": 5,
-          "total": 20
-        },
-        "discovery_score": {
-          "instant_understanding": 4,
-          "novelty": 2,
-          "desirability": 3,
-          "social_visual": 2,
-          "giftability": 0,
-          "value_story": 5,
-          "total": 16
-        },
-        "x_score": {
-          "scroll_stop": 2,
-          "short_copy_fit": 0,
-          "conversation_potential": 1,
-          "click_intent": 1,
-          "total": 4
-        },
-        "value_reason": "価格情報 ¥6,600、確認可能な根拠 1件。価格だけでなく実用面も比較できる。",
-        "discovery_reason": "商品画像URLあり（画像内容は未解析）。",
-        "reason_to_post": "X Score 4/10。投稿基準または確認根拠が不足している。",
-        "hook": "| 〈27年1月上旬頃から順次発送〉ゾフ店舗で使える10,000円…は、紹介前に根拠をもう少し確認したい。",
-        "confidence": "high"
-      }
-    },
-    {
       "id": "trend:storage-interior:e-kurashi:10048736",
       "candidateType": "discovery",
       "genre": "収納・インテリア",
       "target": "部屋をすっきり使いたい人",
       "problem": "収納用品や生活家具のサイズ選びで迷う",
-      "reason": "収納・インテリアの候補として、楽天市場リアルタイムランキング8位の商品。",
+      "reason": "収納・インテリアの候補として、楽天市場リアルタイムランキング22位の商品。",
       "caution": "設置場所の寸法・耐荷重・組み立て条件を確認してください。",
       "postMode": "discovery",
       "sourceReferences": [
         {
           "publisher": "楽天市場",
-          "title": "収納・インテリア / リアルタイムランキング 8位",
+          "title": "収納・インテリア / リアルタイムランキング 22位",
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00pui92.5dkfa7ef.g00pui92.5dkfb5dc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-kurashi%2Fs1u57%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76"
         }
       ],
@@ -222,8 +141,8 @@
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00pui92.5dkfa7ef.g00pui92.5dkfb5dc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-kurashi%2Fs1u57%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
         "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/e-kurashi/cabinet/rank-img/021/main-xaedt-01.jpg?_ex=128x128",
         "shopName": "くらしのeショップ",
-        "rank": 8,
-        "reviewCount": 7292,
+        "rank": 22,
+        "reviewCount": 7301,
         "reviewAverage": 4.42
       },
       "purchaseOptions": [
@@ -235,15 +154,15 @@
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00pui92.5dkfa7ef.g00pui92.5dkfb5dc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-kurashi%2Fs1u57%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
           "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/e-kurashi/cabinet/rank-img/021/main-xaedt-01.jpg?_ex=128x128",
           "shopName": "くらしのeショップ",
-          "rank": 8,
-          "reviewCount": 7292,
+          "rank": 22,
+          "reviewCount": 7301,
           "reviewAverage": 4.42
         }
       ],
       "copyVariants": [],
-      "selectionSummary": "収納・インテリア / 楽天リアルタイム 8位 / 評価 4.42（7292件）",
+      "selectionSummary": "収納・インテリア / 楽天リアルタイム 22位 / 評価 4.42（7301件）",
       "reviewDraft": "{\n  \"id\": \"review-storage-interior-e-kurashi-10048736\",\n  \"enabled\": false,\n  \"priority\": 60,\n  \"genre\": \"収納・インテリア\",\n  \"target\": \"部屋をすっきり使いたい人\",\n  \"problem\": \"収納用品や生活家具のサイズ選びで迷う\",\n  \"postMode\": \"research\",\n  \"reason\": \"比較記事と商品仕様を確認した上で、自分の言葉で選定理由を入力してください。\",\n  \"caution\": \"設置場所の寸法・耐荷重・組み立て条件を確認してください。\",\n  \"primaryProvider\": \"rakuten\",\n  \"sourceReferences\": [],\n  \"rakuten\": {\n    \"itemCode\": \"e-kurashi:10048736\"\n  }\n}",
-      "score": 112,
+      "score": 98,
       "socialStrategy": {
         "version": "1.0",
         "post_type": "REJECT",
@@ -252,9 +171,9 @@
           "utility": 3,
           "functionality": 2,
           "time_saving": 1,
-          "comparative_advantage": 4,
+          "comparative_advantage": 3,
           "trust": 5,
-          "total": 17
+          "total": 16
         },
         "discovery_score": {
           "instant_understanding": 4,
@@ -280,180 +199,18 @@
       }
     },
     {
-      "id": "trend:pet-care:dog-kan:10000208",
-      "candidateType": "discovery",
-      "genre": "ペット用品",
-      "target": "犬や猫の生活用品を見直したい人",
-      "problem": "ペット用品を安全性やサイズで選びきれない",
-      "reason": "ペット用品の候補として、楽天市場リアルタイムランキング13位の商品。",
-      "caution": "年齢・体格・健康状態に合うか、商品説明を確認してください。",
-      "postMode": "discovery",
-      "sourceReferences": [
-        {
-          "publisher": "楽天市場",
-          "title": "ペット用品 / リアルタイムランキング 13位",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00pr3z2.5dkfa373.g00pr3z2.5dkfb427/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdog-kan%2F9214398%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76"
-        }
-      ],
-      "primaryOffer": {
-        "provider": "rakuten",
-        "label": "楽天市場",
-        "name": "【セットはさらにお得！】ロイヤルカナン 猫 キトン 2kg 成長後期の子猫専用キャットフード FHN まとめ買い 生後12ヶ月齢までの子猫用 プレミアムフード ドライ ドライフード 仔猫 3182550702423 ≪正規品≫ 【rccf11】",
-        "price": "3960",
-        "url": "https://hb.afl.rakuten.co.jp/hgc/g00pr3z2.5dkfa373.g00pr3z2.5dkfb427/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdog-kan%2F9214398%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-        "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/dog-kan/cabinet/royalcanin/9214398main.jpg?_ex=128x128",
-        "shopName": "Pet館〜ペット館〜",
-        "rank": 13,
-        "reviewCount": 533,
-        "reviewAverage": 4.87
-      },
-      "purchaseOptions": [
-        {
-          "provider": "rakuten",
-          "label": "楽天市場",
-          "name": "【セットはさらにお得！】ロイヤルカナン 猫 キトン 2kg 成長後期の子猫専用キャットフード FHN まとめ買い 生後12ヶ月齢までの子猫用 プレミアムフード ドライ ドライフード 仔猫 3182550702423 ≪正規品≫ 【rccf11】",
-          "price": "3960",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00pr3z2.5dkfa373.g00pr3z2.5dkfb427/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdog-kan%2F9214398%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-          "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/dog-kan/cabinet/royalcanin/9214398main.jpg?_ex=128x128",
-          "shopName": "Pet館〜ペット館〜",
-          "rank": 13,
-          "reviewCount": 533,
-          "reviewAverage": 4.87
-        }
-      ],
-      "copyVariants": [],
-      "selectionSummary": "ペット用品 / 楽天リアルタイム 13位 / 評価 4.87（533件）",
-      "reviewDraft": "{\n  \"id\": \"review-pet-care-dog-kan-10000208\",\n  \"enabled\": false,\n  \"priority\": 55,\n  \"genre\": \"ペット用品\",\n  \"target\": \"犬や猫の生活用品を見直したい人\",\n  \"problem\": \"ペット用品を安全性やサイズで選びきれない\",\n  \"postMode\": \"research\",\n  \"reason\": \"比較記事と商品仕様を確認した上で、自分の言葉で選定理由を入力してください。\",\n  \"caution\": \"年齢・体格・健康状態に合うか、商品説明を確認してください。\",\n  \"primaryProvider\": \"rakuten\",\n  \"sourceReferences\": [],\n  \"rakuten\": {\n    \"itemCode\": \"dog-kan:10000208\"\n  }\n}",
-      "score": 98,
-      "socialStrategy": {
-        "version": "1.0",
-        "post_type": "REJECT",
-        "value_score": {
-          "price_advantage": 2,
-          "utility": 2,
-          "functionality": 3,
-          "time_saving": 1,
-          "comparative_advantage": 3,
-          "trust": 4,
-          "total": 15
-        },
-        "discovery_score": {
-          "instant_understanding": 4,
-          "novelty": 2,
-          "desirability": 3,
-          "social_visual": 2,
-          "giftability": 0,
-          "value_story": 5,
-          "total": 16
-        },
-        "x_score": {
-          "scroll_stop": 1,
-          "short_copy_fit": 0,
-          "conversation_potential": 1,
-          "click_intent": 1,
-          "total": 3
-        },
-        "value_reason": "価格情報 ¥3,960、確認可能な根拠 1件。価格だけでなく実用面も比較できる。",
-        "discovery_reason": "商品画像URLあり（画像内容は未解析）。",
-        "reason_to_post": "X Score 3/10。投稿基準または確認根拠が不足している。",
-        "hook": "ロイヤルカナン 猫 キトン 2kg 成長後期の子猫専用キャットフー…は、紹介前に根拠をもう少し確認したい。",
-        "confidence": "high"
-      }
-    },
-    {
-      "id": "trend:baby-kids:recred-online:10000005",
-      "candidateType": "discovery",
-      "genre": "子育て・ベビー",
-      "target": "子どもの生活用品を効率よく選びたい人",
-      "problem": "ベビー・キッズ用品のサイズや用途で迷う",
-      "reason": "子育て・ベビーの候補として、楽天市場リアルタイムランキング17位の商品。",
-      "caution": "対象年齢・サイズ・安全上の注意を販売ページで確認してください。",
-      "postMode": "discovery",
-      "sourceReferences": [
-        {
-          "publisher": "楽天市場",
-          "title": "子育て・ベビー / リアルタイムランキング 17位",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00uf6f2.5dkfa46b.g00uf6f2.5dkfbf8d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frecred-online%2Fminipic-pb%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76"
-        }
-      ],
-      "primaryOffer": {
-        "provider": "rakuten",
-        "label": "楽天市場",
-        "name": "15日限定クーポン【公式】MiNiPiC®【No.1受賞】レビュー10000件突破☆4.55 ◆日本企業◆最大1年保証 【さらに改善】キッズカメラ ミニピク 【スマホ転送可能】大容量SDカード付き ゲームなし 大人＆お子さま専用説明書 【使い方がわかりやすい】 知育玩具",
-        "price": "6980",
-        "url": "https://hb.afl.rakuten.co.jp/hgc/g00uf6f2.5dkfa46b.g00uf6f2.5dkfbf8d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frecred-online%2Fminipic-pb%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-        "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/recred-online/cabinet/minipic001/ss_minipic_3.jpg?_ex=128x128",
-        "shopName": "レクリッドオンライン",
-        "rank": 17,
-        "reviewCount": 10106,
-        "reviewAverage": 4.55
-      },
-      "purchaseOptions": [
-        {
-          "provider": "rakuten",
-          "label": "楽天市場",
-          "name": "15日限定クーポン【公式】MiNiPiC®【No.1受賞】レビュー10000件突破☆4.55 ◆日本企業◆最大1年保証 【さらに改善】キッズカメラ ミニピク 【スマホ転送可能】大容量SDカード付き ゲームなし 大人＆お子さま専用説明書 【使い方がわかりやすい】 知育玩具",
-          "price": "6980",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00uf6f2.5dkfa46b.g00uf6f2.5dkfbf8d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frecred-online%2Fminipic-pb%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-          "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/recred-online/cabinet/minipic001/ss_minipic_3.jpg?_ex=128x128",
-          "shopName": "レクリッドオンライン",
-          "rank": 17,
-          "reviewCount": 10106,
-          "reviewAverage": 4.55
-        }
-      ],
-      "copyVariants": [],
-      "selectionSummary": "子育て・ベビー / 楽天リアルタイム 17位 / 評価 4.55（10106件）",
-      "reviewDraft": "{\n  \"id\": \"review-baby-kids-recred-online-10000005\",\n  \"enabled\": false,\n  \"priority\": 55,\n  \"genre\": \"子育て・ベビー\",\n  \"target\": \"子どもの生活用品を効率よく選びたい人\",\n  \"problem\": \"ベビー・キッズ用品のサイズや用途で迷う\",\n  \"postMode\": \"research\",\n  \"reason\": \"比較記事と商品仕様を確認した上で、自分の言葉で選定理由を入力してください。\",\n  \"caution\": \"対象年齢・サイズ・安全上の注意を販売ページで確認してください。\",\n  \"primaryProvider\": \"rakuten\",\n  \"sourceReferences\": [],\n  \"rakuten\": {\n    \"itemCode\": \"recred-online:10000005\"\n  }\n}",
-      "score": 98,
-      "socialStrategy": {
-        "version": "1.0",
-        "post_type": "REJECT",
-        "value_score": {
-          "price_advantage": 5,
-          "utility": 2,
-          "functionality": 3,
-          "time_saving": 1,
-          "comparative_advantage": 3,
-          "trust": 5,
-          "total": 19
-        },
-        "discovery_score": {
-          "instant_understanding": 4,
-          "novelty": 4,
-          "desirability": 3,
-          "social_visual": 3,
-          "giftability": 0,
-          "value_story": 5,
-          "total": 19
-        },
-        "x_score": {
-          "scroll_stop": 2,
-          "short_copy_fit": 0,
-          "conversation_potential": 2,
-          "click_intent": 1,
-          "total": 5
-        },
-        "value_reason": "価格情報 ¥6,980、確認可能な根拠 1件。価格だけでなく実用面も比較できる。",
-        "discovery_reason": "商品名・説明に意外性の根拠がある、商品画像URLあり（画像内容は未解析）。",
-        "reason_to_post": "X Score 5/10。投稿基準または確認根拠が不足している。",
-        "hook": "15日限定クーポン MiNiPiC® レビュー10000件突破☆4…は、紹介前に根拠をもう少し確認したい。",
-        "confidence": "high"
-      }
-    },
-    {
       "id": "trend:pet-care:okazari:10000920",
       "candidateType": "discovery",
       "genre": "ペット用品",
       "target": "犬や猫の生活用品を見直したい人",
       "problem": "ペット用品を安全性やサイズで選びきれない",
-      "reason": "ペット用品の候補として、楽天市場リアルタイムランキング11位の商品。",
+      "reason": "ペット用品の候補として、楽天市場リアルタイムランキング12位の商品。",
       "caution": "年齢・体格・健康状態に合うか、商品説明を確認してください。",
       "postMode": "discovery",
       "sourceReferences": [
         {
           "publisher": "楽天市場",
-          "title": "ペット用品 / リアルタイムランキング 11位",
+          "title": "ペット用品 / リアルタイムランキング 12位",
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00t6z42.5dkfac3d.g00t6z42.5dkfb3b8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fokazari%2Fr-pn%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76"
         }
       ],
@@ -465,8 +222,8 @@
         "url": "https://hb.afl.rakuten.co.jp/hgc/g00t6z42.5dkfac3d.g00t6z42.5dkfb3b8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fokazari%2Fr-pn%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
         "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/okazari/cabinet/item/lease/r-pn_92.jpg?_ex=128x128",
         "shopName": "正月飾り・しめ縄　お飾り屋さん",
-        "rank": 11,
-        "reviewCount": 93,
+        "rank": 12,
+        "reviewCount": 95,
         "reviewAverage": 4.82
       },
       "purchaseOptions": [
@@ -478,15 +235,15 @@
           "url": "https://hb.afl.rakuten.co.jp/hgc/g00t6z42.5dkfac3d.g00t6z42.5dkfb3b8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fokazari%2Fr-pn%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
           "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/okazari/cabinet/item/lease/r-pn_92.jpg?_ex=128x128",
           "shopName": "正月飾り・しめ縄　お飾り屋さん",
-          "rank": 11,
-          "reviewCount": 93,
+          "rank": 12,
+          "reviewCount": 95,
           "reviewAverage": 4.82
         }
       ],
       "copyVariants": [],
-      "selectionSummary": "ペット用品 / 楽天リアルタイム 11位 / 評価 4.82（93件）",
+      "selectionSummary": "ペット用品 / 楽天リアルタイム 12位 / 評価 4.82（95件）",
       "reviewDraft": "{\n  \"id\": \"review-pet-care-okazari-10000920\",\n  \"enabled\": false,\n  \"priority\": 55,\n  \"genre\": \"ペット用品\",\n  \"target\": \"犬や猫の生活用品を見直したい人\",\n  \"problem\": \"ペット用品を安全性やサイズで選びきれない\",\n  \"postMode\": \"research\",\n  \"reason\": \"比較記事と商品仕様を確認した上で、自分の言葉で選定理由を入力してください。\",\n  \"caution\": \"年齢・体格・健康状態に合うか、商品説明を確認してください。\",\n  \"primaryProvider\": \"rakuten\",\n  \"sourceReferences\": [],\n  \"rakuten\": {\n    \"itemCode\": \"okazari:10000920\"\n  }\n}",
-      "score": 95,
+      "score": 94,
       "socialStrategy": {
         "version": "1.0",
         "post_type": "REJECT",
@@ -523,50 +280,50 @@
       }
     },
     {
-      "id": "trend:beauty-grooming:shuuemura:10000018",
+      "id": "trend:pet-care:haloaboxart:10000850",
       "candidateType": "discovery",
-      "genre": "美容・身だしなみ",
-      "target": "毎日の身だしなみ用品を見直したい人",
-      "problem": "定番のケア用品を自分に合うものへ替えたい",
-      "reason": "美容・身だしなみの候補として、楽天市場リアルタイムランキング29位の商品。",
-      "caution": "肌質・香り・成分との相性はあるため、商品説明を確認してください。",
+      "genre": "ペット用品",
+      "target": "犬や猫の生活用品を見直したい人",
+      "problem": "ペット用品を安全性やサイズで選びきれない",
+      "reason": "ペット用品の候補として、楽天市場リアルタイムランキング14位の商品。",
+      "caution": "年齢・体格・健康状態に合うか、商品説明を確認してください。",
       "postMode": "discovery",
       "sourceReferences": [
         {
           "publisher": "楽天市場",
-          "title": "美容・身だしなみ / リアルタイムランキング 29位",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00tl4n2.5dkfa941.g00tl4n2.5dkfb291/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshuuemura%2Fshu30001jp%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76"
+          "title": "ペット用品 / リアルタイムランキング 14位",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00qcf82.5dkfa9e0.g00qcf82.5dkfb16e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhaloaboxart%2Finv1611%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76"
         }
       ],
       "primaryOffer": {
         "provider": "rakuten",
         "label": "楽天市場",
-        "name": "【ポイント10倍 12/13 10:00～12/15 23:59まで】アルティム8∞ ベストセラーキット / ブライト クレンジングオイル キット | シュウウエムラクレンジング クレンジング 楽天市場店限定 洗顔 メイク落とし 毛穴 洗顔料 スキンケア 美容 化粧落とし 送料無料 楽天ベストコスメ",
-        "price": "13200",
-        "url": "https://hb.afl.rakuten.co.jp/hgc/g00tl4n2.5dkfa941.g00tl4n2.5dkfb291/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshuuemura%2Fshu30001jp%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-        "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/shuuemura/cabinet/12824584/12825927/14173013/imgrc0144873782.jpg?_ex=128x128",
-        "shopName": "シュウ ウエムラ 公式ショップ",
-        "rank": 29,
-        "reviewCount": 36949,
-        "reviewAverage": 4.84
+        "name": "イノベーターアルミ　スーツケース innovator inv1611stp 42L アルミキャリーケース ビジネスキャリー 横型 キャリーバッグ アルミボデー 北欧 ビジネス 出張 送料無料",
+        "price": "29700",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00qcf82.5dkfa9e0.g00qcf82.5dkfb16e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhaloaboxart%2Finv1611%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+        "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/haloaboxart/cabinet/06425281/14304106/1611.jpg?_ex=128x128",
+        "shopName": "HALOA BOX ART",
+        "rank": 14,
+        "reviewCount": 105,
+        "reviewAverage": 4.7
       },
       "purchaseOptions": [
         {
           "provider": "rakuten",
           "label": "楽天市場",
-          "name": "【ポイント10倍 12/13 10:00～12/15 23:59まで】アルティム8∞ ベストセラーキット / ブライト クレンジングオイル キット | シュウウエムラクレンジング クレンジング 楽天市場店限定 洗顔 メイク落とし 毛穴 洗顔料 スキンケア 美容 化粧落とし 送料無料 楽天ベストコスメ",
-          "price": "13200",
-          "url": "https://hb.afl.rakuten.co.jp/hgc/g00tl4n2.5dkfa941.g00tl4n2.5dkfb291/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshuuemura%2Fshu30001jp%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
-          "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/shuuemura/cabinet/12824584/12825927/14173013/imgrc0144873782.jpg?_ex=128x128",
-          "shopName": "シュウ ウエムラ 公式ショップ",
-          "rank": 29,
-          "reviewCount": 36949,
-          "reviewAverage": 4.84
+          "name": "イノベーターアルミ　スーツケース innovator inv1611stp 42L アルミキャリーケース ビジネスキャリー 横型 キャリーバッグ アルミボデー 北欧 ビジネス 出張 送料無料",
+          "price": "29700",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00qcf82.5dkfa9e0.g00qcf82.5dkfb16e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhaloaboxart%2Finv1611%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/haloaboxart/cabinet/06425281/14304106/1611.jpg?_ex=128x128",
+          "shopName": "HALOA BOX ART",
+          "rank": 14,
+          "reviewCount": 105,
+          "reviewAverage": 4.7
         }
       ],
       "copyVariants": [],
-      "selectionSummary": "美容・身だしなみ / 楽天リアルタイム 29位 / 評価 4.84（36949件）",
-      "reviewDraft": "{\n  \"id\": \"review-beauty-grooming-shuuemura-10000018\",\n  \"enabled\": false,\n  \"priority\": 60,\n  \"genre\": \"美容・身だしなみ\",\n  \"target\": \"毎日の身だしなみ用品を見直したい人\",\n  \"problem\": \"定番のケア用品を自分に合うものへ替えたい\",\n  \"postMode\": \"research\",\n  \"reason\": \"比較記事と商品仕様を確認した上で、自分の言葉で選定理由を入力してください。\",\n  \"caution\": \"肌質・香り・成分との相性はあるため、商品説明を確認してください。\",\n  \"primaryProvider\": \"rakuten\",\n  \"sourceReferences\": [],\n  \"rakuten\": {\n    \"itemCode\": \"shuuemura:10000018\"\n  }\n}",
+      "selectionSummary": "ペット用品 / 楽天リアルタイム 14位 / 評価 4.7（105件）",
+      "reviewDraft": "{\n  \"id\": \"review-pet-care-haloaboxart-10000850\",\n  \"enabled\": false,\n  \"priority\": 55,\n  \"genre\": \"ペット用品\",\n  \"target\": \"犬や猫の生活用品を見直したい人\",\n  \"problem\": \"ペット用品を安全性やサイズで選びきれない\",\n  \"postMode\": \"research\",\n  \"reason\": \"比較記事と商品仕様を確認した上で、自分の言葉で選定理由を入力してください。\",\n  \"caution\": \"年齢・体格・健康状態に合うか、商品説明を確認してください。\",\n  \"primaryProvider\": \"rakuten\",\n  \"sourceReferences\": [],\n  \"rakuten\": {\n    \"itemCode\": \"haloaboxart:10000850\"\n  }\n}",
       "score": 92,
       "socialStrategy": {
         "version": "1.0",
@@ -577,29 +334,272 @@
           "functionality": 2,
           "time_saving": 1,
           "comparative_advantage": 3,
-          "trust": 5,
-          "total": 14
+          "trust": 4,
+          "total": 13
         },
         "discovery_score": {
           "instant_understanding": 4,
-          "novelty": 4,
-          "desirability": 3,
+          "novelty": 2,
+          "desirability": 2,
           "social_visual": 2,
           "giftability": 0,
           "value_story": 5,
-          "total": 18
+          "total": 15
+        },
+        "x_score": {
+          "scroll_stop": 1,
+          "short_copy_fit": 2,
+          "conversation_potential": 1,
+          "click_intent": 1,
+          "total": 5
+        },
+        "value_reason": "価格情報 ¥29,700、確認可能な根拠 1件。価格だけでなく実用面も比較できる。",
+        "discovery_reason": "商品画像URLあり（画像内容は未解析）。",
+        "reason_to_post": "X Score 5/10。投稿基準または確認根拠が不足している。",
+        "hook": "イノベーターアルミ スーツケース innovator inv161…は、紹介前に根拠をもう少し確認したい。",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "trend:daily-household:nanobig:10000898",
+      "candidateType": "discovery",
+      "genre": "日用品・家事",
+      "target": "毎日の家事を少し楽にしたい人",
+      "problem": "日用品を値段だけで選んで失敗したくない",
+      "reason": "日用品・家事の候補として、楽天市場リアルタイムランキング144位の商品。",
+      "caution": "素材との相性と使用方法を販売ページで確認してください。",
+      "postMode": "discovery",
+      "sourceReferences": [
+        {
+          "publisher": "楽天市場",
+          "title": "日用品・家事 / リアルタイムランキング 144位",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00rdz22.5dkfab8f.g00rdz22.5dkfb44e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnanobig%2Fcleaner-cordless-rr11%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76"
+        }
+      ],
+      "primaryOffer": {
+        "provider": "rakuten",
+        "label": "楽天市場",
+        "name": "【クーポンで2000円オフ】2027新モデル【2年保証】orage RR11 Orage史上 超高性能 掃除機 コードレス掃除機 軽量 人気 1位 自立 自走式 スティック クリーナー サイクロン 強力吸引 充電式 掃除機 ジェネリック家電 布団クリーナー 福袋",
+        "price": "13500",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00rdz22.5dkfab8f.g00rdz22.5dkfb44e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnanobig%2Fcleaner-cordless-rr11%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+        "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/nanobig/cabinet/02988222/oragerr11/oragerr11_main.jpg?_ex=128x128",
+        "shopName": "ナノビッグ楽天市場店",
+        "rank": 144,
+        "reviewCount": 3952,
+        "reviewAverage": 4.51
+      },
+      "purchaseOptions": [
+        {
+          "provider": "rakuten",
+          "label": "楽天市場",
+          "name": "【クーポンで2000円オフ】2027新モデル【2年保証】orage RR11 Orage史上 超高性能 掃除機 コードレス掃除機 軽量 人気 1位 自立 自走式 スティック クリーナー サイクロン 強力吸引 充電式 掃除機 ジェネリック家電 布団クリーナー 福袋",
+          "price": "13500",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00rdz22.5dkfab8f.g00rdz22.5dkfb44e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnanobig%2Fcleaner-cordless-rr11%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/nanobig/cabinet/02988222/oragerr11/oragerr11_main.jpg?_ex=128x128",
+          "shopName": "ナノビッグ楽天市場店",
+          "rank": 144,
+          "reviewCount": 3952,
+          "reviewAverage": 4.51
+        }
+      ],
+      "copyVariants": [],
+      "selectionSummary": "日用品・家事 / 楽天リアルタイム 144位 / 評価 4.51（3952件）",
+      "reviewDraft": "{\n  \"id\": \"review-daily-household-nanobig-10000898\",\n  \"enabled\": false,\n  \"priority\": 65,\n  \"genre\": \"日用品・家事\",\n  \"target\": \"毎日の家事を少し楽にしたい人\",\n  \"problem\": \"日用品を値段だけで選んで失敗したくない\",\n  \"postMode\": \"research\",\n  \"reason\": \"比較記事と商品仕様を確認した上で、自分の言葉で選定理由を入力してください。\",\n  \"caution\": \"素材との相性と使用方法を販売ページで確認してください。\",\n  \"primaryProvider\": \"rakuten\",\n  \"sourceReferences\": [],\n  \"rakuten\": {\n    \"itemCode\": \"nanobig:10000898\"\n  }\n}",
+      "score": 84,
+      "socialStrategy": {
+        "version": "1.0",
+        "post_type": "REJECT",
+        "value_score": {
+          "price_advantage": 5,
+          "utility": 5,
+          "functionality": 4,
+          "time_saving": 2,
+          "comparative_advantage": 3,
+          "trust": 5,
+          "total": 24
+        },
+        "discovery_score": {
+          "instant_understanding": 4,
+          "novelty": 2,
+          "desirability": 4,
+          "social_visual": 2,
+          "giftability": 0,
+          "value_story": 5,
+          "total": 17
         },
         "x_score": {
           "scroll_stop": 2,
           "short_copy_fit": 0,
-          "conversation_potential": 2,
-          "click_intent": 1,
+          "conversation_potential": 1,
+          "click_intent": 2,
           "total": 5
         },
-        "value_reason": "価格情報 ¥13,200、確認可能な根拠 1件。価格だけでなく実用面も比較できる。",
-        "discovery_reason": "商品名・説明に意外性の根拠がある、商品画像URLあり（画像内容は未解析）。",
+        "value_reason": "価格情報 ¥13,500、機能情報が具体的、確認可能な根拠 1件。価格だけでなく実用面も比較できる。",
+        "discovery_reason": "商品画像URLあり（画像内容は未解析）。",
         "reason_to_post": "X Score 5/10。投稿基準または確認根拠が不足している。",
-        "hook": "アルティム8∞ ベストセラーキット / ブライト クレンジングオイ…は、紹介前に根拠をもう少し確認したい。",
+        "hook": "2027新モデル orage RR11 Orage史上 超高性能 …は、紹介前に根拠をもう少し確認したい。",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "trend:mobile-pc:hopestar:10000035",
+      "candidateType": "discovery",
+      "genre": "スマホ・PC周辺",
+      "target": "スマホやPCを快適に使いたい人",
+      "problem": "充電・持ち運び・周辺機器の買い替えで迷う",
+      "reason": "スマホ・PC周辺の候補として、楽天市場リアルタイムランキング169位の商品。",
+      "caution": "対応端子・対応機種・出力条件を販売ページで確認してください。",
+      "postMode": "discovery",
+      "sourceReferences": [
+        {
+          "publisher": "楽天市場",
+          "title": "スマホ・PC周辺 / リアルタイムランキング 169位",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00u1wb2.5dkfa214.g00u1wb2.5dkfb583/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhopestar%2Fle-piano-88-0010%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76"
+        }
+      ],
+      "primaryOffer": {
+        "provider": "rakuten",
+        "label": "楽天市場",
+        "name": "【人気シリーズSWAN-S】電子ピアノ 88鍵盤 セット買い ニコマク NikoMaku 日本語表記パネル 充電型 MIDI対応 コンパクト 高音質 スリムデザイン 軽量 初心者 ケース付き ペダル 練習用イヤホン 鍵盤シール付き【1年保証】",
+        "price": "15800",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00u1wb2.5dkfa214.g00u1wb2.5dkfb583/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhopestar%2Fle-piano-88-0010%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+        "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/hopestar/cabinet/08372972/09257770/imgrc0107486737.jpg?_ex=128x128",
+        "shopName": "HopeStarショップ",
+        "rank": 169,
+        "reviewCount": 1412,
+        "reviewAverage": 4.54
+      },
+      "purchaseOptions": [
+        {
+          "provider": "rakuten",
+          "label": "楽天市場",
+          "name": "【人気シリーズSWAN-S】電子ピアノ 88鍵盤 セット買い ニコマク NikoMaku 日本語表記パネル 充電型 MIDI対応 コンパクト 高音質 スリムデザイン 軽量 初心者 ケース付き ペダル 練習用イヤホン 鍵盤シール付き【1年保証】",
+          "price": "15800",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00u1wb2.5dkfa214.g00u1wb2.5dkfb583/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhopestar%2Fle-piano-88-0010%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/hopestar/cabinet/08372972/09257770/imgrc0107486737.jpg?_ex=128x128",
+          "shopName": "HopeStarショップ",
+          "rank": 169,
+          "reviewCount": 1412,
+          "reviewAverage": 4.54
+        }
+      ],
+      "copyVariants": [],
+      "selectionSummary": "スマホ・PC周辺 / 楽天リアルタイム 169位 / 評価 4.54（1412件）",
+      "reviewDraft": "{\n  \"id\": \"review-mobile-pc-hopestar-10000035\",\n  \"enabled\": false,\n  \"priority\": 65,\n  \"genre\": \"スマホ・PC周辺\",\n  \"target\": \"スマホやPCを快適に使いたい人\",\n  \"problem\": \"充電・持ち運び・周辺機器の買い替えで迷う\",\n  \"postMode\": \"research\",\n  \"reason\": \"比較記事と商品仕様を確認した上で、自分の言葉で選定理由を入力してください。\",\n  \"caution\": \"対応端子・対応機種・出力条件を販売ページで確認してください。\",\n  \"primaryProvider\": \"rakuten\",\n  \"sourceReferences\": [],\n  \"rakuten\": {\n    \"itemCode\": \"hopestar:10000035\"\n  }\n}",
+      "score": 84,
+      "socialStrategy": {
+        "version": "1.0",
+        "post_type": "REJECT",
+        "value_score": {
+          "price_advantage": 1,
+          "utility": 4,
+          "functionality": 5,
+          "time_saving": 2,
+          "comparative_advantage": 3,
+          "trust": 5,
+          "total": 20
+        },
+        "discovery_score": {
+          "instant_understanding": 4,
+          "novelty": 2,
+          "desirability": 5,
+          "social_visual": 5,
+          "giftability": 0,
+          "value_story": 5,
+          "total": 21
+        },
+        "x_score": {
+          "scroll_stop": 2,
+          "short_copy_fit": 0,
+          "conversation_potential": 1,
+          "click_intent": 2,
+          "total": 5
+        },
+        "value_reason": "価格情報 ¥15,800、機能情報が具体的、確認可能な根拠 1件。価格だけでなく実用面も比較できる。",
+        "discovery_reason": "商品画像URLあり（画像内容は未解析）。",
+        "reason_to_post": "X Score 5/10。投稿基準または確認根拠が不足している。",
+        "hook": "電子ピアノ 88鍵盤 セット買い ニコマク NikoMaku 日本…は、紹介前に根拠をもう少し確認したい。",
+        "confidence": "high"
+      }
+    },
+    {
+      "id": "trend:daily-household:jyousui:10004280",
+      "candidateType": "discovery",
+      "genre": "日用品・家事",
+      "target": "毎日の家事を少し楽にしたい人",
+      "problem": "日用品を値段だけで選んで失敗したくない",
+      "reason": "日用品・家事の候補として、楽天市場リアルタイムランキング131位の商品。",
+      "caution": "素材との相性と使用方法を販売ページで確認してください。",
+      "postMode": "discovery",
+      "sourceReferences": [
+        {
+          "publisher": "楽天市場",
+          "title": "日用品・家事 / リアルタイムランキング 131位",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00qdvo2.5dkfaf42.g00qdvo2.5dkfba33/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjyousui%2F5603-01%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76"
+        }
+      ],
+      "primaryOffer": {
+        "provider": "rakuten",
+        "label": "楽天市場",
+        "name": "掃除機 日本製【吸引力がすごい ランキング1位獲得】人気の三菱電機 紙パック式 おすすめ掃除機 コードレス式 ハンディ式 サイクロン式と比べ最強クラス 超強力に吸引力の強い掃除機＜三菱 比較＞キャニスター型 コード式クリーナー 軽量で吸引力が強い 高性能Be-K TC-FRX1",
+        "price": "24970",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00qdvo2.5dkfaf42.g00qdvo2.5dkfba33/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjyousui%2F5603-01%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+        "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/jyousui/cabinet/shouhin/souziki/tc-frx1/tc-frx1top09.jpg?_ex=128x128",
+        "shopName": "ショップ　NIC家電",
+        "rank": 131,
+        "reviewCount": 8293,
+        "reviewAverage": 4.74
+      },
+      "purchaseOptions": [
+        {
+          "provider": "rakuten",
+          "label": "楽天市場",
+          "name": "掃除機 日本製【吸引力がすごい ランキング1位獲得】人気の三菱電機 紙パック式 おすすめ掃除機 コードレス式 ハンディ式 サイクロン式と比べ最強クラス 超強力に吸引力の強い掃除機＜三菱 比較＞キャニスター型 コード式クリーナー 軽量で吸引力が強い 高性能Be-K TC-FRX1",
+          "price": "24970",
+          "url": "https://hb.afl.rakuten.co.jp/hgc/g00qdvo2.5dkfaf42.g00qdvo2.5dkfba33/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjyousui%2F5603-01%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/jyousui/cabinet/shouhin/souziki/tc-frx1/tc-frx1top09.jpg?_ex=128x128",
+          "shopName": "ショップ　NIC家電",
+          "rank": 131,
+          "reviewCount": 8293,
+          "reviewAverage": 4.74
+        }
+      ],
+      "copyVariants": [],
+      "selectionSummary": "日用品・家事 / 楽天リアルタイム 131位 / 評価 4.74（8293件）",
+      "reviewDraft": "{\n  \"id\": \"review-daily-household-jyousui-10004280\",\n  \"enabled\": false,\n  \"priority\": 65,\n  \"genre\": \"日用品・家事\",\n  \"target\": \"毎日の家事を少し楽にしたい人\",\n  \"problem\": \"日用品を値段だけで選んで失敗したくない\",\n  \"postMode\": \"research\",\n  \"reason\": \"比較記事と商品仕様を確認した上で、自分の言葉で選定理由を入力してください。\",\n  \"caution\": \"素材との相性と使用方法を販売ページで確認してください。\",\n  \"primaryProvider\": \"rakuten\",\n  \"sourceReferences\": [],\n  \"rakuten\": {\n    \"itemCode\": \"jyousui:10004280\"\n  }\n}",
+      "score": 84,
+      "socialStrategy": {
+        "version": "1.0",
+        "post_type": "REJECT",
+        "value_score": {
+          "price_advantage": 1,
+          "utility": 4,
+          "functionality": 3,
+          "time_saving": 2,
+          "comparative_advantage": 3,
+          "trust": 5,
+          "total": 18
+        },
+        "discovery_score": {
+          "instant_understanding": 4,
+          "novelty": 2,
+          "desirability": 4,
+          "social_visual": 2,
+          "giftability": 0,
+          "value_story": 5,
+          "total": 17
+        },
+        "x_score": {
+          "scroll_stop": 2,
+          "short_copy_fit": 0,
+          "conversation_potential": 1,
+          "click_intent": 1,
+          "total": 4
+        },
+        "value_reason": "価格情報 ¥24,970、確認可能な根拠 1件。価格だけでなく実用面も比較できる。",
+        "discovery_reason": "商品画像URLあり（画像内容は未解析）。",
+        "reason_to_post": "X Score 4/10。投稿基準または確認根拠が不足している。",
+        "hook": "掃除機 日本製 人気の三菱電機 紙パック式 おすすめ掃除機 コード…は、紹介前に根拠をもう少し確認したい。",
         "confidence": "high"
       }
     }
