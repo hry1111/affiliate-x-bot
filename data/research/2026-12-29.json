@@ -1,0 +1,2761 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-29T04:34:10.166Z",
+  "candidateDataGeneratedAt": "2026-12-29T04:34:10.104Z",
+  "rankingSnapshotGeneratedAt": "2026-12-29T04:34:10.104Z",
+  "opportunities": [
+    {
+      "id": "research:2026-12-29:trend:daily-household:dyson:10002092",
+      "candidateId": "trend:daily-household:dyson:10002092",
+      "genre": "日用品・家事",
+      "target": "毎日の家事を少し楽にしたい人",
+      "candidateType": "discovery",
+      "selectionStatus": "確認待ち",
+      "offer": {
+        "provider": "rakuten",
+        "name": "【特別価格】 ダイソン Dyson Cyclone V10 Fluffy 掃除機 コードレス掃除機 dyson SV58 AD-A NKLCPR ダイソン公式 新品 ダイソン掃除機 スティック掃除機 ハンディクリーナー ハンディ掃除機 コードレス サイクロン",
+        "price": 29900,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00s44m2.5dkfa9a2.g00s44m2.5dkfb79d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdyson%2F593813-01%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+        "shopName": "Dyson公式 楽天市場店",
+        "rank": 33,
+        "reviewCount": 219,
+        "reviewAverage": 4.12
+      },
+      "demandReason": [
+        "楽天ランキング33位を確認しました。",
+        "有効な季節テーマ「日用品・家事」に一致しています。",
+        "前回比: 順位8位上昇、レビュー6件増加。",
+        "評価4.12、レビュー219件を確認しました。"
+      ],
+      "demandEvidence": [
+        {
+          "type": "楽天ランキング",
+          "source": "https://hb.afl.rakuten.co.jp/hgc/g00s44m2.5dkfa9a2.g00s44m2.5dkfb79d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdyson%2F593813-01%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "checkedAt": "2026-12-29T04:34:10.166Z",
+          "detail": "日用品・家事 / リアルタイムランキング 33位"
+        }
+      ],
+      "searchDemand": {
+        "monthlySearchVolume": null,
+        "status": "未取得",
+        "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
+      },
+      "relatedProducts": [
+        {
+          "id": "trend:daily-household:yamayuu:10019814",
+          "name": "特典付 分別ごみ箱【 ソロウ ペダルオープン ツイン 45L 35L 20L スリム 13L ワイド45L 】SOLOW ゴミ箱45l 45リットル 35リットル ゴミ袋 縦 横 蓋付き キッチンゴミ箱 両開きゴミ箱 観音開き ペダル付き 足踏み 抗菌 カウンター下 公式 おしゃれ シンプル 公式 白黒 グレー",
+          "rank": 104
+        },
+        {
+          "id": "trend:daily-household:yamayuu:10021017",
+          "name": "特典付 tower【 山崎実業 分別ダストワゴン タワー 2分別 / 3分別 / 4分別 / スリム 】蓋付き目隠し分別ダストワゴン レジ袋 45L 30Lゴミ袋 分別ごみ箱 フレーム キッチン 台所 隠す 移動 キャスター付き 5977 1820 1822 11212 11214 11228 11230 公式 白黒 キッチンゴミ箱",
+          "rank": 110
+        },
+        {
+          "id": "trend:daily-household:scope:10005932",
+          "name": "【1月12日より2,800円に価格改定】ジョージ ジェンセン ダマスク エジプト ティータオル [ Georg Jensen Damask Egypt ] キッチンタオル 水切りマット キッチンクロス",
+          "rank": 124
+        },
+        {
+          "id": "trend:daily-household:shark:10000207",
+          "name": "35％OFF セール ポイント10倍 【Shark 公式】Shark シャーク EVOPOWER SYSTEM STD コードレススティッククリーナー エヴォパワーシステムスタンダード CS100J / 掃除機 コードレス コードレス掃除機 スティック掃除機 ハンディクリーナー ハンディー 吸引力 収納 布団",
+          "rank": 273
+        }
+      ],
+      "referenceArticles": [],
+      "topReasonAnalysis": [],
+      "structurePatterns": [],
+      "comparisonAxes": [],
+      "demandScore": {
+        "components": [
+          {
+            "name": "楽天ランキング",
+            "available": true,
+            "score": 27,
+            "max": 30,
+            "reason": "楽天ランキング33位を確認しました。"
+          },
+          {
+            "name": "季節一致度",
+            "available": true,
+            "score": 16,
+            "max": 25,
+            "reason": "有効な季節テーマ「日用品・家事」に一致しています。"
+          },
+          {
+            "name": "トレンド上昇",
+            "available": true,
+            "score": 16,
+            "max": 20,
+            "reason": "前回比: 順位8位上昇、レビュー6件増加。"
+          },
+          {
+            "name": "レビュー根拠",
+            "available": true,
+            "score": 9,
+            "max": 15,
+            "reason": "評価4.12、レビュー219件を確認しました。"
+          },
+          {
+            "name": "競合記事数",
+            "available": false,
+            "score": null,
+            "max": 10,
+            "reason": "競合記事数は未確認です。"
+          }
+        ],
+        "score": 68,
+        "max": 90,
+        "normalized": 76,
+        "priority": "高",
+        "confidence": "高"
+      },
+      "experience": {
+        "type": "none",
+        "experienceId": null,
+        "checkedAt": null
+      },
+      "articlePriority": "高",
+      "confidence": "高",
+      "checkedAt": "2026-12-29T04:34:10.166Z"
+    },
+    {
+      "id": "research:2026-12-29:trend:daily-household:yamayuu:10019814",
+      "candidateId": "trend:daily-household:yamayuu:10019814",
+      "genre": "日用品・家事",
+      "target": "毎日の家事を少し楽にしたい人",
+      "candidateType": "discovery",
+      "selectionStatus": "確認待ち",
+      "offer": {
+        "provider": "rakuten",
+        "name": "特典付 分別ごみ箱【 ソロウ ペダルオープン ツイン 45L 35L 20L スリム 13L ワイド45L 】SOLOW ゴミ箱45l 45リットル 35リットル ゴミ袋 縦 横 蓋付き キッチンゴミ箱 両開きゴミ箱 観音開き ペダル付き 足踏み 抗菌 カウンター下 公式 おしゃれ シンプル 公式 白黒 グレー",
+        "price": 3850,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00qn4o2.5dkfa0e9.g00qn4o2.5dkfb360/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamayuu%2Fri-gslw0005%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+        "shopName": "くらしのもり",
+        "rank": 104,
+        "reviewCount": 5607,
+        "reviewAverage": 4.52
+      },
+      "demandReason": [
+        "楽天ランキング104位を確認しました。",
+        "有効な季節テーマ「日用品・家事」に一致しています。",
+        "評価4.52、レビュー5607件を確認しました。"
+      ],
+      "demandEvidence": [
+        {
+          "type": "楽天ランキング",
+          "source": "https://hb.afl.rakuten.co.jp/hgc/g00qn4o2.5dkfa0e9.g00qn4o2.5dkfb360/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamayuu%2Fri-gslw0005%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "checkedAt": "2026-12-29T04:34:10.166Z",
+          "detail": "日用品・家事 / リアルタイムランキング 104位"
+        }
+      ],
+      "searchDemand": {
+        "monthlySearchVolume": null,
+        "status": "未取得",
+        "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
+      },
+      "relatedProducts": [
+        {
+          "id": "trend:daily-household:dyson:10002092",
+          "name": "【特別価格】 ダイソン Dyson Cyclone V10 Fluffy 掃除機 コードレス掃除機 dyson SV58 AD-A NKLCPR ダイソン公式 新品 ダイソン掃除機 スティック掃除機 ハンディクリーナー ハンディ掃除機 コードレス サイクロン",
+          "rank": 33
+        },
+        {
+          "id": "trend:daily-household:yamayuu:10021017",
+          "name": "特典付 tower【 山崎実業 分別ダストワゴン タワー 2分別 / 3分別 / 4分別 / スリム 】蓋付き目隠し分別ダストワゴン レジ袋 45L 30Lゴミ袋 分別ごみ箱 フレーム キッチン 台所 隠す 移動 キャスター付き 5977 1820 1822 11212 11214 11228 11230 公式 白黒 キッチンゴミ箱",
+          "rank": 110
+        },
+        {
+          "id": "trend:daily-household:scope:10005932",
+          "name": "【1月12日より2,800円に価格改定】ジョージ ジェンセン ダマスク エジプト ティータオル [ Georg Jensen Damask Egypt ] キッチンタオル 水切りマット キッチンクロス",
+          "rank": 124
+        },
+        {
+          "id": "trend:daily-household:shark:10000207",
+          "name": "35％OFF セール ポイント10倍 【Shark 公式】Shark シャーク EVOPOWER SYSTEM STD コードレススティッククリーナー エヴォパワーシステムスタンダード CS100J / 掃除機 コードレス コードレス掃除機 スティック掃除機 ハンディクリーナー ハンディー 吸引力 収納 布団",
+          "rank": 273
+        }
+      ],
+      "referenceArticles": [],
+      "topReasonAnalysis": [],
+      "structurePatterns": [],
+      "comparisonAxes": [],
+      "demandScore": {
+        "components": [
+          {
+            "name": "楽天ランキング",
+            "available": true,
+            "score": 20,
+            "max": 30,
+            "reason": "楽天ランキング104位を確認しました。"
+          },
+          {
+            "name": "季節一致度",
+            "available": true,
+            "score": 16,
+            "max": 25,
+            "reason": "有効な季節テーマ「日用品・家事」に一致しています。"
+          },
+          {
+            "name": "トレンド上昇",
+            "available": false,
+            "score": null,
+            "max": 20,
+            "reason": "前回比較できる順位履歴がありません。"
+          },
+          {
+            "name": "レビュー根拠",
+            "available": true,
+            "score": 14,
+            "max": 15,
+            "reason": "評価4.52、レビュー5607件を確認しました。"
+          },
+          {
+            "name": "競合記事数",
+            "available": false,
+            "score": null,
+            "max": 10,
+            "reason": "競合記事数は未確認です。"
+          }
+        ],
+        "score": 50,
+        "max": 70,
+        "normalized": 71,
+        "priority": "中",
+        "confidence": "中"
+      },
+      "experience": {
+        "type": "none",
+        "experienceId": null,
+        "checkedAt": null
+      },
+      "articlePriority": "中",
+      "confidence": "中",
+      "checkedAt": "2026-12-29T04:34:10.166Z"
+    },
+    {
+      "id": "research:2026-12-29:trend:daily-household:yamayuu:10021017",
+      "candidateId": "trend:daily-household:yamayuu:10021017",
+      "genre": "日用品・家事",
+      "target": "毎日の家事を少し楽にしたい人",
+      "candidateType": "discovery",
+      "selectionStatus": "確認待ち",
+      "offer": {
+        "provider": "rakuten",
+        "name": "特典付 tower【 山崎実業 分別ダストワゴン タワー 2分別 / 3分別 / 4分別 / スリム 】蓋付き目隠し分別ダストワゴン レジ袋 45L 30Lゴミ袋 分別ごみ箱 フレーム キッチン 台所 隠す 移動 キャスター付き 5977 1820 1822 11212 11214 11228 11230 公式 白黒 キッチンゴミ箱",
+        "price": 6820,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00qn4o2.5dkfa0e9.g00qn4o2.5dkfb360/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamayuu%2Fyj-1820%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+        "shopName": "くらしのもり",
+        "rank": 110,
+        "reviewCount": 811,
+        "reviewAverage": 4.64
+      },
+      "demandReason": [
+        "楽天ランキング110位を確認しました。",
+        "有効な季節テーマ「日用品・家事」に一致しています。",
+        "評価4.64、レビュー811件を確認しました。"
+      ],
+      "demandEvidence": [
+        {
+          "type": "楽天ランキング",
+          "source": "https://hb.afl.rakuten.co.jp/hgc/g00qn4o2.5dkfa0e9.g00qn4o2.5dkfb360/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamayuu%2Fyj-1820%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "checkedAt": "2026-12-29T04:34:10.166Z",
+          "detail": "日用品・家事 / リアルタイムランキング 110位"
+        }
+      ],
+      "searchDemand": {
+        "monthlySearchVolume": null,
+        "status": "未取得",
+        "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
+      },
+      "relatedProducts": [
+        {
+          "id": "trend:daily-household:dyson:10002092",
+          "name": "【特別価格】 ダイソン Dyson Cyclone V10 Fluffy 掃除機 コードレス掃除機 dyson SV58 AD-A NKLCPR ダイソン公式 新品 ダイソン掃除機 スティック掃除機 ハンディクリーナー ハンディ掃除機 コードレス サイクロン",
+          "rank": 33
+        },
+        {
+          "id": "trend:daily-household:yamayuu:10019814",
+          "name": "特典付 分別ごみ箱【 ソロウ ペダルオープン ツイン 45L 35L 20L スリム 13L ワイド45L 】SOLOW ゴミ箱45l 45リットル 35リットル ゴミ袋 縦 横 蓋付き キッチンゴミ箱 両開きゴミ箱 観音開き ペダル付き 足踏み 抗菌 カウンター下 公式 おしゃれ シンプル 公式 白黒 グレー",
+          "rank": 104
+        },
+        {
+          "id": "trend:daily-household:scope:10005932",
+          "name": "【1月12日より2,800円に価格改定】ジョージ ジェンセン ダマスク エジプト ティータオル [ Georg Jensen Damask Egypt ] キッチンタオル 水切りマット キッチンクロス",
+          "rank": 124
+        },
+        {
+          "id": "trend:daily-household:shark:10000207",
+          "name": "35％OFF セール ポイント10倍 【Shark 公式】Shark シャーク EVOPOWER SYSTEM STD コードレススティッククリーナー エヴォパワーシステムスタンダード CS100J / 掃除機 コードレス コードレス掃除機 スティック掃除機 ハンディクリーナー ハンディー 吸引力 収納 布団",
+          "rank": 273
+        }
+      ],
+      "referenceArticles": [],
+      "topReasonAnalysis": [],
+      "structurePatterns": [],
+      "comparisonAxes": [],
+      "demandScore": {
+        "components": [
+          {
+            "name": "楽天ランキング",
+            "available": true,
+            "score": 19,
+            "max": 30,
+            "reason": "楽天ランキング110位を確認しました。"
+          },
+          {
+            "name": "季節一致度",
+            "available": true,
+            "score": 16,
+            "max": 25,
+            "reason": "有効な季節テーマ「日用品・家事」に一致しています。"
+          },
+          {
+            "name": "トレンド上昇",
+            "available": false,
+            "score": null,
+            "max": 20,
+            "reason": "前回比較できる順位履歴がありません。"
+          },
+          {
+            "name": "レビュー根拠",
+            "available": true,
+            "score": 11,
+            "max": 15,
+            "reason": "評価4.64、レビュー811件を確認しました。"
+          },
+          {
+            "name": "競合記事数",
+            "available": false,
+            "score": null,
+            "max": 10,
+            "reason": "競合記事数は未確認です。"
+          }
+        ],
+        "score": 46,
+        "max": 70,
+        "normalized": 66,
+        "priority": "中",
+        "confidence": "中"
+      },
+      "experience": {
+        "type": "none",
+        "experienceId": null,
+        "checkedAt": null
+      },
+      "articlePriority": "中",
+      "confidence": "中",
+      "checkedAt": "2026-12-29T04:34:10.166Z"
+    },
+    {
+      "id": "research:2026-12-29:trend:daily-household:scope:10005932",
+      "candidateId": "trend:daily-household:scope:10005932",
+      "genre": "日用品・家事",
+      "target": "毎日の家事を少し楽にしたい人",
+      "candidateType": "discovery",
+      "selectionStatus": "確認待ち",
+      "offer": {
+        "provider": "rakuten",
+        "name": "【1月12日より2,800円に価格改定】ジョージ ジェンセン ダマスク エジプト ティータオル [ Georg Jensen Damask Egypt ] キッチンタオル 水切りマット キッチンクロス",
+        "price": 1900,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00pkgg2.5dkfaa05.g00pkgg2.5dkfbb6a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fscope%2Fgj-410400%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+        "shopName": "scope version.R",
+        "rank": 124,
+        "reviewCount": 8485,
+        "reviewAverage": 4.73
+      },
+      "demandReason": [
+        "楽天ランキング124位を確認しました。",
+        "有効な季節テーマ「日用品・家事」に一致しています。",
+        "前回比: 順位18位上昇、レビュー5件増加。",
+        "評価4.73、レビュー8485件を確認しました。"
+      ],
+      "demandEvidence": [
+        {
+          "type": "楽天ランキング",
+          "source": "https://hb.afl.rakuten.co.jp/hgc/g00pkgg2.5dkfaa05.g00pkgg2.5dkfbb6a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fscope%2Fgj-410400%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "checkedAt": "2026-12-29T04:34:10.166Z",
+          "detail": "日用品・家事 / リアルタイムランキング 124位"
+        }
+      ],
+      "searchDemand": {
+        "monthlySearchVolume": null,
+        "status": "未取得",
+        "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
+      },
+      "relatedProducts": [
+        {
+          "id": "trend:daily-household:dyson:10002092",
+          "name": "【特別価格】 ダイソン Dyson Cyclone V10 Fluffy 掃除機 コードレス掃除機 dyson SV58 AD-A NKLCPR ダイソン公式 新品 ダイソン掃除機 スティック掃除機 ハンディクリーナー ハンディ掃除機 コードレス サイクロン",
+          "rank": 33
+        },
+        {
+          "id": "trend:daily-household:yamayuu:10019814",
+          "name": "特典付 分別ごみ箱【 ソロウ ペダルオープン ツイン 45L 35L 20L スリム 13L ワイド45L 】SOLOW ゴミ箱45l 45リットル 35リットル ゴミ袋 縦 横 蓋付き キッチンゴミ箱 両開きゴミ箱 観音開き ペダル付き 足踏み 抗菌 カウンター下 公式 おしゃれ シンプル 公式 白黒 グレー",
+          "rank": 104
+        },
+        {
+          "id": "trend:daily-household:yamayuu:10021017",
+          "name": "特典付 tower【 山崎実業 分別ダストワゴン タワー 2分別 / 3分別 / 4分別 / スリム 】蓋付き目隠し分別ダストワゴン レジ袋 45L 30Lゴミ袋 分別ごみ箱 フレーム キッチン 台所 隠す 移動 キャスター付き 5977 1820 1822 11212 11214 11228 11230 公式 白黒 キッチンゴミ箱",
+          "rank": 110
+        },
+        {
+          "id": "trend:daily-household:shark:10000207",
+          "name": "35％OFF セール ポイント10倍 【Shark 公式】Shark シャーク EVOPOWER SYSTEM STD コードレススティッククリーナー エヴォパワーシステムスタンダード CS100J / 掃除機 コードレス コードレス掃除機 スティック掃除機 ハンディクリーナー ハンディー 吸引力 収納 布団",
+          "rank": 273
+        }
+      ],
+      "referenceArticles": [],
+      "topReasonAnalysis": [],
+      "structurePatterns": [],
+      "comparisonAxes": [],
+      "demandScore": {
+        "components": [
+          {
+            "name": "楽天ランキング",
+            "available": true,
+            "score": 18,
+            "max": 30,
+            "reason": "楽天ランキング124位を確認しました。"
+          },
+          {
+            "name": "季節一致度",
+            "available": true,
+            "score": 16,
+            "max": 25,
+            "reason": "有効な季節テーマ「日用品・家事」に一致しています。"
+          },
+          {
+            "name": "トレンド上昇",
+            "available": true,
+            "score": 20,
+            "max": 20,
+            "reason": "前回比: 順位18位上昇、レビュー5件増加。"
+          },
+          {
+            "name": "レビュー根拠",
+            "available": true,
+            "score": 15,
+            "max": 15,
+            "reason": "評価4.73、レビュー8485件を確認しました。"
+          },
+          {
+            "name": "競合記事数",
+            "available": false,
+            "score": null,
+            "max": 10,
+            "reason": "競合記事数は未確認です。"
+          }
+        ],
+        "score": 69,
+        "max": 90,
+        "normalized": 77,
+        "priority": "高",
+        "confidence": "高"
+      },
+      "experience": {
+        "type": "none",
+        "experienceId": null,
+        "checkedAt": null
+      },
+      "articlePriority": "高",
+      "confidence": "高",
+      "checkedAt": "2026-12-29T04:34:10.166Z"
+    },
+    {
+      "id": "research:2026-12-29:trend:daily-household:shark:10000207",
+      "candidateId": "trend:daily-household:shark:10000207",
+      "genre": "日用品・家事",
+      "target": "毎日の家事を少し楽にしたい人",
+      "candidateType": "research",
+      "selectionStatus": "確認待ち",
+      "offer": {
+        "provider": "rakuten",
+        "name": "35％OFF セール ポイント10倍 【Shark 公式】Shark シャーク EVOPOWER SYSTEM STD コードレススティッククリーナー エヴォパワーシステムスタンダード CS100J / 掃除機 コードレス コードレス掃除機 スティック掃除機 ハンディクリーナー ハンディー 吸引力 収納 布団",
+        "price": 21450,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00toap2.5dkfafc0.g00toap2.5dkfbce1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshark%2Fcs100j%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+        "shopName": "SharkNinja公式楽天市場店",
+        "rank": 273,
+        "reviewCount": 496,
+        "reviewAverage": 4.45
+      },
+      "demandReason": [
+        "楽天ランキング273位を確認しました。",
+        "有効な季節テーマ「日用品・家事」に一致しています。",
+        "評価4.45、レビュー496件を確認しました。"
+      ],
+      "demandEvidence": [
+        {
+          "type": "楽天ランキング",
+          "source": "https://hb.afl.rakuten.co.jp/hgc/g00toap2.5dkfafc0.g00toap2.5dkfbce1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshark%2Fcs100j%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "checkedAt": "2026-12-29T04:34:10.166Z",
+          "detail": "日用品・家事 / リアルタイムランキング 273位"
+        }
+      ],
+      "searchDemand": {
+        "monthlySearchVolume": null,
+        "status": "未取得",
+        "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
+      },
+      "relatedProducts": [
+        {
+          "id": "trend:daily-household:dyson:10002092",
+          "name": "【特別価格】 ダイソン Dyson Cyclone V10 Fluffy 掃除機 コードレス掃除機 dyson SV58 AD-A NKLCPR ダイソン公式 新品 ダイソン掃除機 スティック掃除機 ハンディクリーナー ハンディ掃除機 コードレス サイクロン",
+          "rank": 33
+        },
+        {
+          "id": "trend:daily-household:yamayuu:10019814",
+          "name": "特典付 分別ごみ箱【 ソロウ ペダルオープン ツイン 45L 35L 20L スリム 13L ワイド45L 】SOLOW ゴミ箱45l 45リットル 35リットル ゴミ袋 縦 横 蓋付き キッチンゴミ箱 両開きゴミ箱 観音開き ペダル付き 足踏み 抗菌 カウンター下 公式 おしゃれ シンプル 公式 白黒 グレー",
+          "rank": 104
+        },
+        {
+          "id": "trend:daily-household:yamayuu:10021017",
+          "name": "特典付 tower【 山崎実業 分別ダストワゴン タワー 2分別 / 3分別 / 4分別 / スリム 】蓋付き目隠し分別ダストワゴン レジ袋 45L 30Lゴミ袋 分別ごみ箱 フレーム キッチン 台所 隠す 移動 キャスター付き 5977 1820 1822 11212 11214 11228 11230 公式 白黒 キッチンゴミ箱",
+          "rank": 110
+        },
+        {
+          "id": "trend:daily-household:scope:10005932",
+          "name": "【1月12日より2,800円に価格改定】ジョージ ジェンセン ダマスク エジプト ティータオル [ Georg Jensen Damask Egypt ] キッチンタオル 水切りマット キッチンクロス",
+          "rank": 124
+        }
+      ],
+      "referenceArticles": [],
+      "topReasonAnalysis": [],
+      "structurePatterns": [],
+      "comparisonAxes": [],
+      "demandScore": {
+        "components": [
+          {
+            "name": "楽天ランキング",
+            "available": true,
+            "score": 3,
+            "max": 30,
+            "reason": "楽天ランキング273位を確認しました。"
+          },
+          {
+            "name": "季節一致度",
+            "available": true,
+            "score": 16,
+            "max": 25,
+            "reason": "有効な季節テーマ「日用品・家事」に一致しています。"
+          },
+          {
+            "name": "トレンド上昇",
+            "available": false,
+            "score": null,
+            "max": 20,
+            "reason": "前回比較できる順位履歴がありません。"
+          },
+          {
+            "name": "レビュー根拠",
+            "available": true,
+            "score": 10,
+            "max": 15,
+            "reason": "評価4.45、レビュー496件を確認しました。"
+          },
+          {
+            "name": "競合記事数",
+            "available": false,
+            "score": null,
+            "max": 10,
+            "reason": "競合記事数は未確認です。"
+          }
+        ],
+        "score": 29,
+        "max": 70,
+        "normalized": 41,
+        "priority": "低",
+        "confidence": "中"
+      },
+      "experience": {
+        "type": "none",
+        "experienceId": null,
+        "checkedAt": null
+      },
+      "articlePriority": "低",
+      "confidence": "中",
+      "checkedAt": "2026-12-29T04:34:10.166Z"
+    },
+    {
+      "id": "research:2026-12-29:trend:kitchen:roomy:10018139",
+      "candidateId": "trend:kitchen:roomy:10018139",
+      "genre": "キッチン・調理",
+      "target": "料理や片付けを効率よくしたい人",
+      "candidateType": "research",
+      "selectionStatus": "確認待ち",
+      "offer": {
+        "provider": "rakuten",
+        "name": "【特典＋36種類レシピ付】レコルト スープメーカー 豆乳メーカー スープ 全自動 豆乳機 自動調理 ポタージュメーカー ミキサー ブレンダー 保温 豆乳 おかゆ お粥 離乳食 自動調理器 スムージー 味噌汁 レシピ 800mL 1L 大容量 RSY-3［ recolte 自動調理ポット ラージ ］",
+        "price": 19800,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00qb0l2.5dkfab4f.g00qb0l2.5dkfbdbb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Froomy%2Fwin26feb09a01%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+        "shopName": "インテリアショップ roomy",
+        "rank": 115,
+        "reviewCount": 952,
+        "reviewAverage": 4.71
+      },
+      "demandReason": [
+        "楽天ランキング115位を確認しました。",
+        "有効な季節テーマ「キッチン・調理」に一致しています。",
+        "評価4.71、レビュー952件を確認しました。"
+      ],
+      "demandEvidence": [
+        {
+          "type": "楽天ランキング",
+          "source": "https://hb.afl.rakuten.co.jp/hgc/g00qb0l2.5dkfab4f.g00qb0l2.5dkfbdbb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Froomy%2Fwin26feb09a01%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "checkedAt": "2026-12-29T04:34:10.166Z",
+          "detail": "キッチン・調理 / リアルタイムランキング 115位"
+        }
+      ],
+      "searchDemand": {
+        "monthlySearchVolume": null,
+        "status": "未取得",
+        "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
+      },
+      "relatedProducts": [
+        {
+          "id": "trend:kitchen:sa-ku-ra-ku:10000108",
+          "name": "＼55％OFFクーポン！1/1！Happy New Year／sakuraku 水切りラック L型＼食洗器対応／折りたたみ◎伸縮◎／＼お皿も 水筒も 立てかけられる／",
+          "rank": 257
+        },
+        {
+          "id": "trend:kitchen:eclity:10025758",
+          "name": "【軽量タイプ登場 公式認定】evercook エバークック フライパン エクリティ限定モデル アイボリー 玉子焼 20cm 22cm 24cm 26cm 28cm 深型 ／ IH対応 フライパン 深型 卵焼き PFOA不使用 ハンドル 着脱 取っ手が取れる 母の日",
+          "rank": 193
+        },
+        {
+          "id": "trend:kitchen:shark:10000580",
+          "name": "ポイント10倍 【Ninja 公式】 Ninja SOUPi オートスープメーカー QH201J / 公式レシピ付き シャークニンジャ 自動調理ポット 自動調理家電 ポタージュ ミキサー ブレンダー 保温 スムージー 豆乳 離乳食 煮込み ほったらかし 時短家電 洗いやすい",
+          "rank": 197
+        }
+      ],
+      "referenceArticles": [],
+      "topReasonAnalysis": [],
+      "structurePatterns": [],
+      "comparisonAxes": [],
+      "demandScore": {
+        "components": [
+          {
+            "name": "楽天ランキング",
+            "available": true,
+            "score": 19,
+            "max": 30,
+            "reason": "楽天ランキング115位を確認しました。"
+          },
+          {
+            "name": "季節一致度",
+            "available": true,
+            "score": 15,
+            "max": 25,
+            "reason": "有効な季節テーマ「キッチン・調理」に一致しています。"
+          },
+          {
+            "name": "トレンド上昇",
+            "available": false,
+            "score": null,
+            "max": 20,
+            "reason": "前回比較できる順位履歴がありません。"
+          },
+          {
+            "name": "レビュー根拠",
+            "available": true,
+            "score": 11,
+            "max": 15,
+            "reason": "評価4.71、レビュー952件を確認しました。"
+          },
+          {
+            "name": "競合記事数",
+            "available": false,
+            "score": null,
+            "max": 10,
+            "reason": "競合記事数は未確認です。"
+          }
+        ],
+        "score": 45,
+        "max": 70,
+        "normalized": 64,
+        "priority": "中",
+        "confidence": "中"
+      },
+      "experience": {
+        "type": "none",
+        "experienceId": null,
+        "checkedAt": null
+      },
+      "articlePriority": "中",
+      "confidence": "中",
+      "checkedAt": "2026-12-29T04:34:10.166Z"
+    },
+    {
+      "id": "research:2026-12-29:trend:kitchen:sa-ku-ra-ku:10000108",
+      "candidateId": "trend:kitchen:sa-ku-ra-ku:10000108",
+      "genre": "キッチン・調理",
+      "target": "料理や片付けを効率よくしたい人",
+      "candidateType": "research",
+      "selectionStatus": "確認待ち",
+      "offer": {
+        "provider": "rakuten",
+        "name": "＼55％OFFクーポン！1/1！Happy New Year／sakuraku 水切りラック L型＼食洗器対応／折りたたみ◎伸縮◎／＼お皿も 水筒も 立てかけられる／",
+        "price": 6500,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00u1tv2.5dkfa97d.g00u1tv2.5dkfbe46/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsa-ku-ra-ku%2Fjin-603%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+        "shopName": "SAKuRAKu（サクラク）",
+        "rank": 257,
+        "reviewCount": 874,
+        "reviewAverage": 4.7
+      },
+      "demandReason": [
+        "楽天ランキング257位を確認しました。",
+        "有効な季節テーマ「キッチン・調理」に一致しています。",
+        "評価4.7、レビュー874件を確認しました。"
+      ],
+      "demandEvidence": [
+        {
+          "type": "楽天ランキング",
+          "source": "https://hb.afl.rakuten.co.jp/hgc/g00u1tv2.5dkfa97d.g00u1tv2.5dkfbe46/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsa-ku-ra-ku%2Fjin-603%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "checkedAt": "2026-12-29T04:34:10.166Z",
+          "detail": "キッチン・調理 / リアルタイムランキング 257位"
+        }
+      ],
+      "searchDemand": {
+        "monthlySearchVolume": null,
+        "status": "未取得",
+        "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
+      },
+      "relatedProducts": [
+        {
+          "id": "trend:kitchen:roomy:10018139",
+          "name": "【特典＋36種類レシピ付】レコルト スープメーカー 豆乳メーカー スープ 全自動 豆乳機 自動調理 ポタージュメーカー ミキサー ブレンダー 保温 豆乳 おかゆ お粥 離乳食 自動調理器 スムージー 味噌汁 レシピ 800mL 1L 大容量 RSY-3［ recolte 自動調理ポット ラージ ］",
+          "rank": 115
+        },
+        {
+          "id": "trend:kitchen:eclity:10025758",
+          "name": "【軽量タイプ登場 公式認定】evercook エバークック フライパン エクリティ限定モデル アイボリー 玉子焼 20cm 22cm 24cm 26cm 28cm 深型 ／ IH対応 フライパン 深型 卵焼き PFOA不使用 ハンドル 着脱 取っ手が取れる 母の日",
+          "rank": 193
+        },
+        {
+          "id": "trend:kitchen:shark:10000580",
+          "name": "ポイント10倍 【Ninja 公式】 Ninja SOUPi オートスープメーカー QH201J / 公式レシピ付き シャークニンジャ 自動調理ポット 自動調理家電 ポタージュ ミキサー ブレンダー 保温 スムージー 豆乳 離乳食 煮込み ほったらかし 時短家電 洗いやすい",
+          "rank": 197
+        }
+      ],
+      "referenceArticles": [],
+      "topReasonAnalysis": [],
+      "structurePatterns": [],
+      "comparisonAxes": [],
+      "demandScore": {
+        "components": [
+          {
+            "name": "楽天ランキング",
+            "available": true,
+            "score": 4,
+            "max": 30,
+            "reason": "楽天ランキング257位を確認しました。"
+          },
+          {
+            "name": "季節一致度",
+            "available": true,
+            "score": 15,
+            "max": 25,
+            "reason": "有効な季節テーマ「キッチン・調理」に一致しています。"
+          },
+          {
+            "name": "トレンド上昇",
+            "available": false,
+            "score": null,
+            "max": 20,
+            "reason": "前回比較できる順位履歴がありません。"
+          },
+          {
+            "name": "レビュー根拠",
+            "available": true,
+            "score": 11,
+            "max": 15,
+            "reason": "評価4.7、レビュー874件を確認しました。"
+          },
+          {
+            "name": "競合記事数",
+            "available": false,
+            "score": null,
+            "max": 10,
+            "reason": "競合記事数は未確認です。"
+          }
+        ],
+        "score": 30,
+        "max": 70,
+        "normalized": 43,
+        "priority": "低",
+        "confidence": "中"
+      },
+      "experience": {
+        "type": "none",
+        "experienceId": null,
+        "checkedAt": null
+      },
+      "articlePriority": "低",
+      "confidence": "中",
+      "checkedAt": "2026-12-29T04:34:10.166Z"
+    },
+    {
+      "id": "research:2026-12-29:trend:kitchen:eclity:10025758",
+      "candidateId": "trend:kitchen:eclity:10025758",
+      "genre": "キッチン・調理",
+      "target": "料理や片付けを効率よくしたい人",
+      "candidateType": "research",
+      "selectionStatus": "確認待ち",
+      "offer": {
+        "provider": "rakuten",
+        "name": "【軽量タイプ登場 公式認定】evercook エバークック フライパン エクリティ限定モデル アイボリー 玉子焼 20cm 22cm 24cm 26cm 28cm 深型 ／ IH対応 フライパン 深型 卵焼き PFOA不使用 ハンドル 着脱 取っ手が取れる 母の日",
+        "price": 2480,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00qdzc2.5dkfa150.g00qdzc2.5dkfb456/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Feclity%2Fdss-efpn26-iv%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+        "shopName": "生活雑貨とフライパンのエクリティ",
+        "rank": 193,
+        "reviewCount": 2276,
+        "reviewAverage": 4.65
+      },
+      "demandReason": [
+        "楽天ランキング193位を確認しました。",
+        "有効な季節テーマ「キッチン・調理」に一致しています。",
+        "評価4.65、レビュー2276件を確認しました。"
+      ],
+      "demandEvidence": [
+        {
+          "type": "楽天ランキング",
+          "source": "https://hb.afl.rakuten.co.jp/hgc/g00qdzc2.5dkfa150.g00qdzc2.5dkfb456/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Feclity%2Fdss-efpn26-iv%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "checkedAt": "2026-12-29T04:34:10.166Z",
+          "detail": "キッチン・調理 / リアルタイムランキング 193位"
+        }
+      ],
+      "searchDemand": {
+        "monthlySearchVolume": null,
+        "status": "未取得",
+        "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
+      },
+      "relatedProducts": [
+        {
+          "id": "trend:kitchen:roomy:10018139",
+          "name": "【特典＋36種類レシピ付】レコルト スープメーカー 豆乳メーカー スープ 全自動 豆乳機 自動調理 ポタージュメーカー ミキサー ブレンダー 保温 豆乳 おかゆ お粥 離乳食 自動調理器 スムージー 味噌汁 レシピ 800mL 1L 大容量 RSY-3［ recolte 自動調理ポット ラージ ］",
+          "rank": 115
+        },
+        {
+          "id": "trend:kitchen:sa-ku-ra-ku:10000108",
+          "name": "＼55％OFFクーポン！1/1！Happy New Year／sakuraku 水切りラック L型＼食洗器対応／折りたたみ◎伸縮◎／＼お皿も 水筒も 立てかけられる／",
+          "rank": 257
+        },
+        {
+          "id": "trend:kitchen:shark:10000580",
+          "name": "ポイント10倍 【Ninja 公式】 Ninja SOUPi オートスープメーカー QH201J / 公式レシピ付き シャークニンジャ 自動調理ポット 自動調理家電 ポタージュ ミキサー ブレンダー 保温 スムージー 豆乳 離乳食 煮込み ほったらかし 時短家電 洗いやすい",
+          "rank": 197
+        }
+      ],
+      "referenceArticles": [],
+      "topReasonAnalysis": [],
+      "structurePatterns": [],
+      "comparisonAxes": [],
+      "demandScore": {
+        "components": [
+          {
+            "name": "楽天ランキング",
+            "available": true,
+            "score": 11,
+            "max": 30,
+            "reason": "楽天ランキング193位を確認しました。"
+          },
+          {
+            "name": "季節一致度",
+            "available": true,
+            "score": 15,
+            "max": 25,
+            "reason": "有効な季節テーマ「キッチン・調理」に一致しています。"
+          },
+          {
+            "name": "トレンド上昇",
+            "available": false,
+            "score": null,
+            "max": 20,
+            "reason": "前回比較できる順位履歴がありません。"
+          },
+          {
+            "name": "レビュー根拠",
+            "available": true,
+            "score": 13,
+            "max": 15,
+            "reason": "評価4.65、レビュー2276件を確認しました。"
+          },
+          {
+            "name": "競合記事数",
+            "available": false,
+            "score": null,
+            "max": 10,
+            "reason": "競合記事数は未確認です。"
+          }
+        ],
+        "score": 39,
+        "max": 70,
+        "normalized": 56,
+        "priority": "中",
+        "confidence": "中"
+      },
+      "experience": {
+        "type": "none",
+        "experienceId": null,
+        "checkedAt": null
+      },
+      "articlePriority": "中",
+      "confidence": "中",
+      "checkedAt": "2026-12-29T04:34:10.166Z"
+    },
+    {
+      "id": "research:2026-12-29:trend:kitchen:shark:10000580",
+      "candidateId": "trend:kitchen:shark:10000580",
+      "genre": "キッチン・調理",
+      "target": "料理や片付けを効率よくしたい人",
+      "candidateType": "research",
+      "selectionStatus": "確認待ち",
+      "offer": {
+        "provider": "rakuten",
+        "name": "ポイント10倍 【Ninja 公式】 Ninja SOUPi オートスープメーカー QH201J / 公式レシピ付き シャークニンジャ 自動調理ポット 自動調理家電 ポタージュ ミキサー ブレンダー 保温 スムージー 豆乳 離乳食 煮込み ほったらかし 時短家電 洗いやすい",
+        "price": 9900,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00toap2.5dkfafc0.g00toap2.5dkfbce1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshark%2Fqh201j%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+        "shopName": "SharkNinja公式楽天市場店",
+        "rank": 197,
+        "reviewCount": 174,
+        "reviewAverage": 4.57
+      },
+      "demandReason": [
+        "楽天ランキング197位を確認しました。",
+        "有効な季節テーマ「キッチン・調理」に一致しています。",
+        "評価4.57、レビュー174件を確認しました。"
+      ],
+      "demandEvidence": [
+        {
+          "type": "楽天ランキング",
+          "source": "https://hb.afl.rakuten.co.jp/hgc/g00toap2.5dkfafc0.g00toap2.5dkfbce1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshark%2Fqh201j%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "checkedAt": "2026-12-29T04:34:10.166Z",
+          "detail": "キッチン・調理 / リアルタイムランキング 197位"
+        }
+      ],
+      "searchDemand": {
+        "monthlySearchVolume": null,
+        "status": "未取得",
+        "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
+      },
+      "relatedProducts": [
+        {
+          "id": "trend:kitchen:roomy:10018139",
+          "name": "【特典＋36種類レシピ付】レコルト スープメーカー 豆乳メーカー スープ 全自動 豆乳機 自動調理 ポタージュメーカー ミキサー ブレンダー 保温 豆乳 おかゆ お粥 離乳食 自動調理器 スムージー 味噌汁 レシピ 800mL 1L 大容量 RSY-3［ recolte 自動調理ポット ラージ ］",
+          "rank": 115
+        },
+        {
+          "id": "trend:kitchen:sa-ku-ra-ku:10000108",
+          "name": "＼55％OFFクーポン！1/1！Happy New Year／sakuraku 水切りラック L型＼食洗器対応／折りたたみ◎伸縮◎／＼お皿も 水筒も 立てかけられる／",
+          "rank": 257
+        },
+        {
+          "id": "trend:kitchen:eclity:10025758",
+          "name": "【軽量タイプ登場 公式認定】evercook エバークック フライパン エクリティ限定モデル アイボリー 玉子焼 20cm 22cm 24cm 26cm 28cm 深型 ／ IH対応 フライパン 深型 卵焼き PFOA不使用 ハンドル 着脱 取っ手が取れる 母の日",
+          "rank": 193
+        }
+      ],
+      "referenceArticles": [],
+      "topReasonAnalysis": [],
+      "structurePatterns": [],
+      "comparisonAxes": [],
+      "demandScore": {
+        "components": [
+          {
+            "name": "楽天ランキング",
+            "available": true,
+            "score": 10,
+            "max": 30,
+            "reason": "楽天ランキング197位を確認しました。"
+          },
+          {
+            "name": "季節一致度",
+            "available": true,
+            "score": 15,
+            "max": 25,
+            "reason": "有効な季節テーマ「キッチン・調理」に一致しています。"
+          },
+          {
+            "name": "トレンド上昇",
+            "available": false,
+            "score": null,
+            "max": 20,
+            "reason": "前回比較できる順位履歴がありません。"
+          },
+          {
+            "name": "レビュー根拠",
+            "available": true,
+            "score": 8,
+            "max": 15,
+            "reason": "評価4.57、レビュー174件を確認しました。"
+          },
+          {
+            "name": "競合記事数",
+            "available": false,
+            "score": null,
+            "max": 10,
+            "reason": "競合記事数は未確認です。"
+          }
+        ],
+        "score": 33,
+        "max": 70,
+        "normalized": 47,
+        "priority": "中",
+        "confidence": "中"
+      },
+      "experience": {
+        "type": "none",
+        "experienceId": null,
+        "checkedAt": null
+      },
+      "articlePriority": "中",
+      "confidence": "中",
+      "checkedAt": "2026-12-29T04:34:10.166Z"
+    },
+    {
+      "id": "research:2026-12-29:trend:storage-interior:e-kurashi:10048736",
+      "candidateId": "trend:storage-interior:e-kurashi:10048736",
+      "genre": "収納・インテリア",
+      "target": "部屋をすっきり使いたい人",
+      "candidateType": "discovery",
+      "selectionStatus": "確認待ち",
+      "offer": {
+        "provider": "rakuten",
+        "name": "コロ脚 中が透けない ホコリが入りにくい 壁付き チェスト スリム/ワイド 幅34/54 奥行41.5/41.7 高さ66.1/86.1/106.1cm 衣装ケース 収納ケース プラスチック 引き出し 洗面所 収納 子供部屋 クローゼット ランドリーチェスト 壁付きチェスト 日本製 【送料無料】",
+        "price": 4999,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00pui92.5dkfa7ef.g00pui92.5dkfb5dc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-kurashi%2Fs1u57%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+        "shopName": "くらしのeショップ",
+        "rank": 25,
+        "reviewCount": 7419,
+        "reviewAverage": 4.42
+      },
+      "demandReason": [
+        "楽天ランキング25位を確認しました。",
+        "有効な季節テーマ「収納・インテリア」に一致しています。",
+        "前回比: 順位48位上昇、レビュー9件増加。",
+        "評価4.42、レビュー7419件を確認しました。"
+      ],
+      "demandEvidence": [
+        {
+          "type": "楽天ランキング",
+          "source": "https://hb.afl.rakuten.co.jp/hgc/g00pui92.5dkfa7ef.g00pui92.5dkfb5dc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-kurashi%2Fs1u57%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "checkedAt": "2026-12-29T04:34:10.166Z",
+          "detail": "収納・インテリア / リアルタイムランキング 25位"
+        }
+      ],
+      "searchDemand": {
+        "monthlySearchVolume": null,
+        "status": "未取得",
+        "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
+      },
+      "relatedProducts": [
+        {
+          "id": "trend:storage-interior:vesync:10000022",
+          "name": "COSORI DCモーター搭載 ノンフライヤー 6L 大容量 95%オイルカット 最高230℃まで 360°熱風循環 ヘルシー トレーニング 体重管理 大人数向け 家庭用 パーティー 特典レシピ本付き TurboBlaze CAF-DC601 ブラック メーカー保証2年",
+          "rank": 129
+        },
+        {
+          "id": "trend:storage-interior:myhome:10002175",
+          "name": "【56冠】ロフトベッド 階段 2way ベッド シングル パイプベッド ベッドフレーム システムベッド 分離 左右組み換え ハイタイプ ハイベッド 耐荷重120kg シングルベッド 木 収納 北欧風 子供部屋 省スペース コンパクト スチール",
+          "rank": 150
+        },
+        {
+          "id": "trend:storage-interior:sa-ku-ra-ku:10000108",
+          "name": "＼55％OFFクーポン！1/1！Happy New Year／sakuraku 水切りラック L型＼食洗器対応／折りたたみ◎伸縮◎／＼お皿も 水筒も 立てかけられる／",
+          "rank": 188
+        }
+      ],
+      "referenceArticles": [],
+      "topReasonAnalysis": [],
+      "structurePatterns": [],
+      "comparisonAxes": [],
+      "demandScore": {
+        "components": [
+          {
+            "name": "楽天ランキング",
+            "available": true,
+            "score": 28,
+            "max": 30,
+            "reason": "楽天ランキング25位を確認しました。"
+          },
+          {
+            "name": "季節一致度",
+            "available": true,
+            "score": 15,
+            "max": 25,
+            "reason": "有効な季節テーマ「収納・インテリア」に一致しています。"
+          },
+          {
+            "name": "トレンド上昇",
+            "available": true,
+            "score": 20,
+            "max": 20,
+            "reason": "前回比: 順位48位上昇、レビュー9件増加。"
+          },
+          {
+            "name": "レビュー根拠",
+            "available": true,
+            "score": 15,
+            "max": 15,
+            "reason": "評価4.42、レビュー7419件を確認しました。"
+          },
+          {
+            "name": "競合記事数",
+            "available": false,
+            "score": null,
+            "max": 10,
+            "reason": "競合記事数は未確認です。"
+          }
+        ],
+        "score": 78,
+        "max": 90,
+        "normalized": 87,
+        "priority": "高",
+        "confidence": "高"
+      },
+      "experience": {
+        "type": "none",
+        "experienceId": null,
+        "checkedAt": null
+      },
+      "articlePriority": "高",
+      "confidence": "高",
+      "checkedAt": "2026-12-29T04:34:10.166Z"
+    },
+    {
+      "id": "research:2026-12-29:trend:storage-interior:vesync:10000022",
+      "candidateId": "trend:storage-interior:vesync:10000022",
+      "genre": "収納・インテリア",
+      "target": "部屋をすっきり使いたい人",
+      "candidateType": "research",
+      "selectionStatus": "確認待ち",
+      "offer": {
+        "provider": "rakuten",
+        "name": "COSORI DCモーター搭載 ノンフライヤー 6L 大容量 95%オイルカット 最高230℃まで 360°熱風循環 ヘルシー トレーニング 体重管理 大人数向け 家庭用 パーティー 特典レシピ本付き TurboBlaze CAF-DC601 ブラック メーカー保証2年",
+        "price": 19980,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00u8eb2.5dkfae13.g00u8eb2.5dkfb4ab/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvesync%2Fkaapafcsnjp0106y%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+        "shopName": "Vesync公式　楽天市場店",
+        "rank": 129,
+        "reviewCount": 1077,
+        "reviewAverage": 4.74
+      },
+      "demandReason": [
+        "楽天ランキング129位を確認しました。",
+        "有効な季節テーマ「収納・インテリア」に一致しています。",
+        "評価4.74、レビュー1077件を確認しました。"
+      ],
+      "demandEvidence": [
+        {
+          "type": "楽天ランキング",
+          "source": "https://hb.afl.rakuten.co.jp/hgc/g00u8eb2.5dkfae13.g00u8eb2.5dkfb4ab/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvesync%2Fkaapafcsnjp0106y%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "checkedAt": "2026-12-29T04:34:10.166Z",
+          "detail": "収納・インテリア / リアルタイムランキング 129位"
+        }
+      ],
+      "searchDemand": {
+        "monthlySearchVolume": null,
+        "status": "未取得",
+        "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
+      },
+      "relatedProducts": [
+        {
+          "id": "trend:storage-interior:e-kurashi:10048736",
+          "name": "コロ脚 中が透けない ホコリが入りにくい 壁付き チェスト スリム/ワイド 幅34/54 奥行41.5/41.7 高さ66.1/86.1/106.1cm 衣装ケース 収納ケース プラスチック 引き出し 洗面所 収納 子供部屋 クローゼット ランドリーチェスト 壁付きチェスト 日本製 【送料無料】",
+          "rank": 25
+        },
+        {
+          "id": "trend:storage-interior:myhome:10002175",
+          "name": "【56冠】ロフトベッド 階段 2way ベッド シングル パイプベッド ベッドフレーム システムベッド 分離 左右組み換え ハイタイプ ハイベッド 耐荷重120kg シングルベッド 木 収納 北欧風 子供部屋 省スペース コンパクト スチール",
+          "rank": 150
+        },
+        {
+          "id": "trend:storage-interior:sa-ku-ra-ku:10000108",
+          "name": "＼55％OFFクーポン！1/1！Happy New Year／sakuraku 水切りラック L型＼食洗器対応／折りたたみ◎伸縮◎／＼お皿も 水筒も 立てかけられる／",
+          "rank": 188
+        }
+      ],
+      "referenceArticles": [],
+      "topReasonAnalysis": [],
+      "structurePatterns": [],
+      "comparisonAxes": [],
+      "demandScore": {
+        "components": [
+          {
+            "name": "楽天ランキング",
+            "available": true,
+            "score": 17,
+            "max": 30,
+            "reason": "楽天ランキング129位を確認しました。"
+          },
+          {
+            "name": "季節一致度",
+            "available": true,
+            "score": 15,
+            "max": 25,
+            "reason": "有効な季節テーマ「収納・インテリア」に一致しています。"
+          },
+          {
+            "name": "トレンド上昇",
+            "available": false,
+            "score": null,
+            "max": 20,
+            "reason": "前回比較できる順位履歴がありません。"
+          },
+          {
+            "name": "レビュー根拠",
+            "available": true,
+            "score": 12,
+            "max": 15,
+            "reason": "評価4.74、レビュー1077件を確認しました。"
+          },
+          {
+            "name": "競合記事数",
+            "available": false,
+            "score": null,
+            "max": 10,
+            "reason": "競合記事数は未確認です。"
+          }
+        ],
+        "score": 44,
+        "max": 70,
+        "normalized": 63,
+        "priority": "中",
+        "confidence": "中"
+      },
+      "experience": {
+        "type": "none",
+        "experienceId": null,
+        "checkedAt": null
+      },
+      "articlePriority": "中",
+      "confidence": "中",
+      "checkedAt": "2026-12-29T04:34:10.166Z"
+    },
+    {
+      "id": "research:2026-12-29:trend:storage-interior:myhome:10002175",
+      "candidateId": "trend:storage-interior:myhome:10002175",
+      "genre": "収納・インテリア",
+      "target": "部屋をすっきり使いたい人",
+      "candidateType": "research",
+      "selectionStatus": "確認待ち",
+      "offer": {
+        "provider": "rakuten",
+        "name": "【56冠】ロフトベッド 階段 2way ベッド シングル パイプベッド ベッドフレーム システムベッド 分離 左右組み換え ハイタイプ ハイベッド 耐荷重120kg シングルベッド 木 収納 北欧風 子供部屋 省スペース コンパクト スチール",
+        "price": 20980,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00rrie2.5dkfad5c.g00rrie2.5dkfbc3b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmyhome%2Fwf308463%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+        "shopName": "家具・インテリア直販店MyHome",
+        "rank": 150,
+        "reviewCount": 260,
+        "reviewAverage": 4.06
+      },
+      "demandReason": [
+        "楽天ランキング150位を確認しました。",
+        "有効な季節テーマ「収納・インテリア」に一致しています。",
+        "評価4.06、レビュー260件を確認しました。"
+      ],
+      "demandEvidence": [
+        {
+          "type": "楽天ランキング",
+          "source": "https://hb.afl.rakuten.co.jp/hgc/g00rrie2.5dkfad5c.g00rrie2.5dkfbc3b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmyhome%2Fwf308463%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "checkedAt": "2026-12-29T04:34:10.166Z",
+          "detail": "収納・インテリア / リアルタイムランキング 150位"
+        }
+      ],
+      "searchDemand": {
+        "monthlySearchVolume": null,
+        "status": "未取得",
+        "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
+      },
+      "relatedProducts": [
+        {
+          "id": "trend:storage-interior:e-kurashi:10048736",
+          "name": "コロ脚 中が透けない ホコリが入りにくい 壁付き チェスト スリム/ワイド 幅34/54 奥行41.5/41.7 高さ66.1/86.1/106.1cm 衣装ケース 収納ケース プラスチック 引き出し 洗面所 収納 子供部屋 クローゼット ランドリーチェスト 壁付きチェスト 日本製 【送料無料】",
+          "rank": 25
+        },
+        {
+          "id": "trend:storage-interior:vesync:10000022",
+          "name": "COSORI DCモーター搭載 ノンフライヤー 6L 大容量 95%オイルカット 最高230℃まで 360°熱風循環 ヘルシー トレーニング 体重管理 大人数向け 家庭用 パーティー 特典レシピ本付き TurboBlaze CAF-DC601 ブラック メーカー保証2年",
+          "rank": 129
+        },
+        {
+          "id": "trend:storage-interior:sa-ku-ra-ku:10000108",
+          "name": "＼55％OFFクーポン！1/1！Happy New Year／sakuraku 水切りラック L型＼食洗器対応／折りたたみ◎伸縮◎／＼お皿も 水筒も 立てかけられる／",
+          "rank": 188
+        }
+      ],
+      "referenceArticles": [],
+      "topReasonAnalysis": [],
+      "structurePatterns": [],
+      "comparisonAxes": [],
+      "demandScore": {
+        "components": [
+          {
+            "name": "楽天ランキング",
+            "available": true,
+            "score": 15,
+            "max": 30,
+            "reason": "楽天ランキング150位を確認しました。"
+          },
+          {
+            "name": "季節一致度",
+            "available": true,
+            "score": 15,
+            "max": 25,
+            "reason": "有効な季節テーマ「収納・インテリア」に一致しています。"
+          },
+          {
+            "name": "トレンド上昇",
+            "available": false,
+            "score": null,
+            "max": 20,
+            "reason": "前回比較できる順位履歴がありません。"
+          },
+          {
+            "name": "レビュー根拠",
+            "available": true,
+            "score": 9,
+            "max": 15,
+            "reason": "評価4.06、レビュー260件を確認しました。"
+          },
+          {
+            "name": "競合記事数",
+            "available": false,
+            "score": null,
+            "max": 10,
+            "reason": "競合記事数は未確認です。"
+          }
+        ],
+        "score": 39,
+        "max": 70,
+        "normalized": 56,
+        "priority": "中",
+        "confidence": "中"
+      },
+      "experience": {
+        "type": "none",
+        "experienceId": null,
+        "checkedAt": null
+      },
+      "articlePriority": "中",
+      "confidence": "中",
+      "checkedAt": "2026-12-29T04:34:10.166Z"
+    },
+    {
+      "id": "research:2026-12-29:trend:storage-interior:sa-ku-ra-ku:10000108",
+      "candidateId": "trend:storage-interior:sa-ku-ra-ku:10000108",
+      "genre": "収納・インテリア",
+      "target": "部屋をすっきり使いたい人",
+      "candidateType": "research",
+      "selectionStatus": "確認待ち",
+      "offer": {
+        "provider": "rakuten",
+        "name": "＼55％OFFクーポン！1/1！Happy New Year／sakuraku 水切りラック L型＼食洗器対応／折りたたみ◎伸縮◎／＼お皿も 水筒も 立てかけられる／",
+        "price": 6500,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00u1tv2.5dkfa97d.g00u1tv2.5dkfbe46/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsa-ku-ra-ku%2Fjin-603%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+        "shopName": "SAKuRAKu（サクラク）",
+        "rank": 188,
+        "reviewCount": 874,
+        "reviewAverage": 4.7
+      },
+      "demandReason": [
+        "楽天ランキング188位を確認しました。",
+        "有効な季節テーマ「収納・インテリア」に一致しています。",
+        "評価4.7、レビュー874件を確認しました。"
+      ],
+      "demandEvidence": [
+        {
+          "type": "楽天ランキング",
+          "source": "https://hb.afl.rakuten.co.jp/hgc/g00u1tv2.5dkfa97d.g00u1tv2.5dkfbe46/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsa-ku-ra-ku%2Fjin-603%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "checkedAt": "2026-12-29T04:34:10.166Z",
+          "detail": "収納・インテリア / リアルタイムランキング 188位"
+        }
+      ],
+      "searchDemand": {
+        "monthlySearchVolume": null,
+        "status": "未取得",
+        "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
+      },
+      "relatedProducts": [
+        {
+          "id": "trend:storage-interior:e-kurashi:10048736",
+          "name": "コロ脚 中が透けない ホコリが入りにくい 壁付き チェスト スリム/ワイド 幅34/54 奥行41.5/41.7 高さ66.1/86.1/106.1cm 衣装ケース 収納ケース プラスチック 引き出し 洗面所 収納 子供部屋 クローゼット ランドリーチェスト 壁付きチェスト 日本製 【送料無料】",
+          "rank": 25
+        },
+        {
+          "id": "trend:storage-interior:vesync:10000022",
+          "name": "COSORI DCモーター搭載 ノンフライヤー 6L 大容量 95%オイルカット 最高230℃まで 360°熱風循環 ヘルシー トレーニング 体重管理 大人数向け 家庭用 パーティー 特典レシピ本付き TurboBlaze CAF-DC601 ブラック メーカー保証2年",
+          "rank": 129
+        },
+        {
+          "id": "trend:storage-interior:myhome:10002175",
+          "name": "【56冠】ロフトベッド 階段 2way ベッド シングル パイプベッド ベッドフレーム システムベッド 分離 左右組み換え ハイタイプ ハイベッド 耐荷重120kg シングルベッド 木 収納 北欧風 子供部屋 省スペース コンパクト スチール",
+          "rank": 150
+        }
+      ],
+      "referenceArticles": [],
+      "topReasonAnalysis": [],
+      "structurePatterns": [],
+      "comparisonAxes": [],
+      "demandScore": {
+        "components": [
+          {
+            "name": "楽天ランキング",
+            "available": true,
+            "score": 11,
+            "max": 30,
+            "reason": "楽天ランキング188位を確認しました。"
+          },
+          {
+            "name": "季節一致度",
+            "available": true,
+            "score": 15,
+            "max": 25,
+            "reason": "有効な季節テーマ「収納・インテリア」に一致しています。"
+          },
+          {
+            "name": "トレンド上昇",
+            "available": false,
+            "score": null,
+            "max": 20,
+            "reason": "前回比較できる順位履歴がありません。"
+          },
+          {
+            "name": "レビュー根拠",
+            "available": true,
+            "score": 11,
+            "max": 15,
+            "reason": "評価4.7、レビュー874件を確認しました。"
+          },
+          {
+            "name": "競合記事数",
+            "available": false,
+            "score": null,
+            "max": 10,
+            "reason": "競合記事数は未確認です。"
+          }
+        ],
+        "score": 37,
+        "max": 70,
+        "normalized": 53,
+        "priority": "中",
+        "confidence": "中"
+      },
+      "experience": {
+        "type": "none",
+        "experienceId": null,
+        "checkedAt": null
+      },
+      "articlePriority": "中",
+      "confidence": "中",
+      "checkedAt": "2026-12-29T04:34:10.166Z"
+    },
+    {
+      "id": "research:2026-12-29:trend:beauty-grooming:sk-ii:10003862",
+      "candidateId": "trend:beauty-grooming:sk-ii:10003862",
+      "genre": "美容・身だしなみ",
+      "target": "毎日の身だしなみ用品を見直したい人",
+      "candidateType": "research",
+      "selectionStatus": "確認待ち",
+      "offer": {
+        "provider": "rakuten",
+        "name": "【公式】SK-II フェイシャル トリートメント セラム コフレ 2026 ホリデーコレクション SK-2 / SK-II（エスケーツー） 正規品 送料無料 SK2 SKII ピテラ 美容液 スキンケア 誕生日 女性 化粧品 コスメ 妻 誕生日 rs01",
+        "price": 29920,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00siy32.5dkfa5f4.g00siy32.5dkfbac9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsk-ii%2Fset-ftsc-holiday2026%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+        "shopName": "SK-II 公式ショップ楽天市場店",
+        "rank": 203,
+        "reviewCount": 22,
+        "reviewAverage": 4.77
+      },
+      "demandReason": [
+        "楽天ランキング203位を確認しました。",
+        "有効な季節テーマ「美容・身だしなみ」に一致しています。",
+        "評価4.77、レビュー22件を確認しました。"
+      ],
+      "demandEvidence": [
+        {
+          "type": "楽天ランキング",
+          "source": "https://hb.afl.rakuten.co.jp/hgc/g00siy32.5dkfa5f4.g00siy32.5dkfbac9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsk-ii%2Fset-ftsc-holiday2026%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "checkedAt": "2026-12-29T04:34:10.166Z",
+          "detail": "美容・身だしなみ / リアルタイムランキング 203位"
+        }
+      ],
+      "searchDemand": {
+        "monthlySearchVolume": null,
+        "status": "未取得",
+        "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
+      },
+      "relatedProducts": [],
+      "referenceArticles": [],
+      "topReasonAnalysis": [],
+      "structurePatterns": [],
+      "comparisonAxes": [],
+      "demandScore": {
+        "components": [
+          {
+            "name": "楽天ランキング",
+            "available": true,
+            "score": 10,
+            "max": 30,
+            "reason": "楽天ランキング203位を確認しました。"
+          },
+          {
+            "name": "季節一致度",
+            "available": true,
+            "score": 15,
+            "max": 25,
+            "reason": "有効な季節テーマ「美容・身だしなみ」に一致しています。"
+          },
+          {
+            "name": "トレンド上昇",
+            "available": false,
+            "score": null,
+            "max": 20,
+            "reason": "前回比較できる順位履歴がありません。"
+          },
+          {
+            "name": "レビュー根拠",
+            "available": true,
+            "score": 5,
+            "max": 15,
+            "reason": "評価4.77、レビュー22件を確認しました。"
+          },
+          {
+            "name": "競合記事数",
+            "available": false,
+            "score": null,
+            "max": 10,
+            "reason": "競合記事数は未確認です。"
+          }
+        ],
+        "score": 30,
+        "max": 70,
+        "normalized": 43,
+        "priority": "低",
+        "confidence": "中"
+      },
+      "experience": {
+        "type": "none",
+        "experienceId": null,
+        "checkedAt": null
+      },
+      "articlePriority": "低",
+      "confidence": "中",
+      "checkedAt": "2026-12-29T04:34:10.166Z"
+    },
+    {
+      "id": "research:2026-12-29:trend:mobile-pc:b4u-shop:10002773",
+      "candidateId": "trend:mobile-pc:b4u-shop:10002773",
+      "genre": "スマホ・PC周辺",
+      "target": "スマホやPCを快適に使いたい人",
+      "candidateType": "discovery",
+      "selectionStatus": "確認待ち",
+      "offer": {
+        "provider": "rakuten",
+        "name": "【200円OFF 29日配布 ZIPで紹介!】B4U 公式 新 キャリーケース 機内持ち込み スーツケース TSAロック フロントオープン ストッパー付き 前開き ベージュ ピンク 2泊3日 3泊4日 Sサイズ Mサイズ 20インチ 24インチ USB充電 カップホルダー 静音 軽量 大容量 RFID保護 1年保証",
+        "price": 9980,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00u01m2.5dkfac43.g00u01m2.5dkfb882/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fb4u-shop%2F2zk1127e%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+        "shopName": "B4U",
+        "rank": 51,
+        "reviewCount": 9784,
+        "reviewAverage": 4.48
+      },
+      "demandReason": [
+        "楽天ランキング51位を確認しました。",
+        "有効な季節テーマ「スマホ・PC周辺」に一致しています。",
+        "評価4.48、レビュー9784件を確認しました。"
+      ],
+      "demandEvidence": [
+        {
+          "type": "楽天ランキング",
+          "source": "https://hb.afl.rakuten.co.jp/hgc/g00u01m2.5dkfac43.g00u01m2.5dkfb882/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fb4u-shop%2F2zk1127e%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "checkedAt": "2026-12-29T04:34:10.166Z",
+          "detail": "スマホ・PC周辺 / リアルタイムランキング 51位"
+        }
+      ],
+      "searchDemand": {
+        "monthlySearchVolume": null,
+        "status": "未取得",
+        "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
+      },
+      "relatedProducts": [
+        {
+          "id": "trend:mobile-pc:jesimaik:10000098",
+          "name": "＼【楽天1位】大雪・寒波対策／ナトリウムイオン電池 燃えない JESIMAIK（ジェスマイク）ジャンプスターター N01 モバイルバッテリー 12V バッテリー上がり 10400mAh 超大容量 高安全性 長寿命 急速充電 メンテナンス不要 コンパクト クリスマスギフト",
+          "rank": 85
+        },
+        {
+          "id": "trend:mobile-pc:anker:10002334",
+          "name": "Anker Soundcore Liberty 5（Bluetooth 5.4）【完全ワイヤレスイヤホン/ウルトラノイズキャンセリング 3.5/3Dオーディオ/Dolby Audio対応/ワイヤレス充電/マルチポイント接続/外音取り込み/最大48時間再生/ハイレゾ/IP55 防塵・防水】",
+          "rank": 170
+        }
+      ],
+      "referenceArticles": [],
+      "topReasonAnalysis": [],
+      "structurePatterns": [],
+      "comparisonAxes": [],
+      "demandScore": {
+        "components": [
+          {
+            "name": "楽天ランキング",
+            "available": true,
+            "score": 25,
+            "max": 30,
+            "reason": "楽天ランキング51位を確認しました。"
+          },
+          {
+            "name": "季節一致度",
+            "available": true,
+            "score": 16,
+            "max": 25,
+            "reason": "有効な季節テーマ「スマホ・PC周辺」に一致しています。"
+          },
+          {
+            "name": "トレンド上昇",
+            "available": false,
+            "score": null,
+            "max": 20,
+            "reason": "前回比較できる順位履歴がありません。"
+          },
+          {
+            "name": "レビュー根拠",
+            "available": true,
+            "score": 15,
+            "max": 15,
+            "reason": "評価4.48、レビュー9784件を確認しました。"
+          },
+          {
+            "name": "競合記事数",
+            "available": false,
+            "score": null,
+            "max": 10,
+            "reason": "競合記事数は未確認です。"
+          }
+        ],
+        "score": 56,
+        "max": 70,
+        "normalized": 80,
+        "priority": "高",
+        "confidence": "中"
+      },
+      "experience": {
+        "type": "none",
+        "experienceId": null,
+        "checkedAt": null
+      },
+      "articlePriority": "高",
+      "confidence": "中",
+      "checkedAt": "2026-12-29T04:34:10.166Z"
+    },
+    {
+      "id": "research:2026-12-29:trend:mobile-pc:jesimaik:10000098",
+      "candidateId": "trend:mobile-pc:jesimaik:10000098",
+      "genre": "スマホ・PC周辺",
+      "target": "スマホやPCを快適に使いたい人",
+      "candidateType": "research",
+      "selectionStatus": "確認待ち",
+      "offer": {
+        "provider": "rakuten",
+        "name": "＼【楽天1位】大雪・寒波対策／ナトリウムイオン電池 燃えない JESIMAIK（ジェスマイク）ジャンプスターター N01 モバイルバッテリー 12V バッテリー上がり 10400mAh 超大容量 高安全性 長寿命 急速充電 メンテナンス不要 コンパクト クリスマスギフト",
+        "price": 9980,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00uugs2.5dkfa584.g00uugs2.5dkfbd05/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjesimaik%2Fn01-1840210001%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+        "shopName": "JESIMAIK 公式楽天市場店",
+        "rank": 85,
+        "reviewCount": 336,
+        "reviewAverage": 4.57
+      },
+      "demandReason": [
+        "楽天ランキング85位を確認しました。",
+        "有効な季節テーマ「スマホ・PC周辺」に一致しています。",
+        "前回比: 順位141位上昇、レビュー5件増加。",
+        "評価4.57、レビュー336件を確認しました。"
+      ],
+      "demandEvidence": [
+        {
+          "type": "楽天ランキング",
+          "source": "https://hb.afl.rakuten.co.jp/hgc/g00uugs2.5dkfa584.g00uugs2.5dkfbd05/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjesimaik%2Fn01-1840210001%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "checkedAt": "2026-12-29T04:34:10.166Z",
+          "detail": "スマホ・PC周辺 / リアルタイムランキング 85位"
+        }
+      ],
+      "searchDemand": {
+        "monthlySearchVolume": null,
+        "status": "未取得",
+        "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
+      },
+      "relatedProducts": [
+        {
+          "id": "trend:mobile-pc:b4u-shop:10002773",
+          "name": "【200円OFF 29日配布 ZIPで紹介!】B4U 公式 新 キャリーケース 機内持ち込み スーツケース TSAロック フロントオープン ストッパー付き 前開き ベージュ ピンク 2泊3日 3泊4日 Sサイズ Mサイズ 20インチ 24インチ USB充電 カップホルダー 静音 軽量 大容量 RFID保護 1年保証",
+          "rank": 51
+        },
+        {
+          "id": "trend:mobile-pc:anker:10002334",
+          "name": "Anker Soundcore Liberty 5（Bluetooth 5.4）【完全ワイヤレスイヤホン/ウルトラノイズキャンセリング 3.5/3Dオーディオ/Dolby Audio対応/ワイヤレス充電/マルチポイント接続/外音取り込み/最大48時間再生/ハイレゾ/IP55 防塵・防水】",
+          "rank": 170
+        }
+      ],
+      "referenceArticles": [],
+      "topReasonAnalysis": [],
+      "structurePatterns": [],
+      "comparisonAxes": [],
+      "demandScore": {
+        "components": [
+          {
+            "name": "楽天ランキング",
+            "available": true,
+            "score": 22,
+            "max": 30,
+            "reason": "楽天ランキング85位を確認しました。"
+          },
+          {
+            "name": "季節一致度",
+            "available": true,
+            "score": 16,
+            "max": 25,
+            "reason": "有効な季節テーマ「スマホ・PC周辺」に一致しています。"
+          },
+          {
+            "name": "トレンド上昇",
+            "available": true,
+            "score": 20,
+            "max": 20,
+            "reason": "前回比: 順位141位上昇、レビュー5件増加。"
+          },
+          {
+            "name": "レビュー根拠",
+            "available": true,
+            "score": 10,
+            "max": 15,
+            "reason": "評価4.57、レビュー336件を確認しました。"
+          },
+          {
+            "name": "競合記事数",
+            "available": false,
+            "score": null,
+            "max": 10,
+            "reason": "競合記事数は未確認です。"
+          }
+        ],
+        "score": 68,
+        "max": 90,
+        "normalized": 76,
+        "priority": "高",
+        "confidence": "高"
+      },
+      "experience": {
+        "type": "none",
+        "experienceId": null,
+        "checkedAt": null
+      },
+      "articlePriority": "高",
+      "confidence": "高",
+      "checkedAt": "2026-12-29T04:34:10.166Z"
+    },
+    {
+      "id": "research:2026-12-29:trend:mobile-pc:anker:10002334",
+      "candidateId": "trend:mobile-pc:anker:10002334",
+      "genre": "スマホ・PC周辺",
+      "target": "スマホやPCを快適に使いたい人",
+      "candidateType": "research",
+      "selectionStatus": "確認待ち",
+      "offer": {
+        "provider": "rakuten",
+        "name": "Anker Soundcore Liberty 5（Bluetooth 5.4）【完全ワイヤレスイヤホン/ウルトラノイズキャンセリング 3.5/3Dオーディオ/Dolby Audio対応/ワイヤレス充電/マルチポイント接続/外音取り込み/最大48時間再生/ハイレゾ/IP55 防塵・防水】",
+        "price": 14990,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00rr092.5dkfadb0.g00rr092.5dkfbe71/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fanker%2Fa3957%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+        "shopName": "アンカー・ダイレクト楽天市場店",
+        "rank": 170,
+        "reviewCount": 406,
+        "reviewAverage": 4.53
+      },
+      "demandReason": [
+        "楽天ランキング170位を確認しました。",
+        "有効な季節テーマ「スマホ・PC周辺」に一致しています。",
+        "評価4.53、レビュー406件を確認しました。"
+      ],
+      "demandEvidence": [
+        {
+          "type": "楽天ランキング",
+          "source": "https://hb.afl.rakuten.co.jp/hgc/g00rr092.5dkfadb0.g00rr092.5dkfbe71/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fanker%2Fa3957%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "checkedAt": "2026-12-29T04:34:10.166Z",
+          "detail": "スマホ・PC周辺 / リアルタイムランキング 170位"
+        }
+      ],
+      "searchDemand": {
+        "monthlySearchVolume": null,
+        "status": "未取得",
+        "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
+      },
+      "relatedProducts": [
+        {
+          "id": "trend:mobile-pc:b4u-shop:10002773",
+          "name": "【200円OFF 29日配布 ZIPで紹介!】B4U 公式 新 キャリーケース 機内持ち込み スーツケース TSAロック フロントオープン ストッパー付き 前開き ベージュ ピンク 2泊3日 3泊4日 Sサイズ Mサイズ 20インチ 24インチ USB充電 カップホルダー 静音 軽量 大容量 RFID保護 1年保証",
+          "rank": 51
+        },
+        {
+          "id": "trend:mobile-pc:jesimaik:10000098",
+          "name": "＼【楽天1位】大雪・寒波対策／ナトリウムイオン電池 燃えない JESIMAIK（ジェスマイク）ジャンプスターター N01 モバイルバッテリー 12V バッテリー上がり 10400mAh 超大容量 高安全性 長寿命 急速充電 メンテナンス不要 コンパクト クリスマスギフト",
+          "rank": 85
+        }
+      ],
+      "referenceArticles": [],
+      "topReasonAnalysis": [],
+      "structurePatterns": [],
+      "comparisonAxes": [],
+      "demandScore": {
+        "components": [
+          {
+            "name": "楽天ランキング",
+            "available": true,
+            "score": 13,
+            "max": 30,
+            "reason": "楽天ランキング170位を確認しました。"
+          },
+          {
+            "name": "季節一致度",
+            "available": true,
+            "score": 16,
+            "max": 25,
+            "reason": "有効な季節テーマ「スマホ・PC周辺」に一致しています。"
+          },
+          {
+            "name": "トレンド上昇",
+            "available": false,
+            "score": null,
+            "max": 20,
+            "reason": "前回比較できる順位履歴がありません。"
+          },
+          {
+            "name": "レビュー根拠",
+            "available": true,
+            "score": 10,
+            "max": 15,
+            "reason": "評価4.53、レビュー406件を確認しました。"
+          },
+          {
+            "name": "競合記事数",
+            "available": false,
+            "score": null,
+            "max": 10,
+            "reason": "競合記事数は未確認です。"
+          }
+        ],
+        "score": 39,
+        "max": 70,
+        "normalized": 56,
+        "priority": "中",
+        "confidence": "中"
+      },
+      "experience": {
+        "type": "none",
+        "experienceId": null,
+        "checkedAt": null
+      },
+      "articlePriority": "中",
+      "confidence": "中",
+      "checkedAt": "2026-12-29T04:34:10.166Z"
+    },
+    {
+      "id": "research:2026-12-29:trend:pet-care:euphoric:10000029",
+      "candidateId": "trend:pet-care:euphoric:10000029",
+      "genre": "ペット用品",
+      "target": "犬や猫の生活用品を見直したい人",
+      "candidateType": "research",
+      "selectionStatus": "確認待ち",
+      "offer": {
+        "provider": "rakuten",
+        "name": "【最大100%P還元+500円OFF】★TVメディアで紹介★正規品 スーツケース キャリーケース キャリーバッグ 機内持ち込み 1泊2日 2泊3日 3泊4日 【累計販売台数10万台突破】 軽量 旅行 出張 海外旅行 ssサイズ sサイズ Mサイズ Lサイズ【30日返品返金】12/30 0:00~12/30 23:59",
+        "price": 12990,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00ufre2.5dkfa742.g00ufre2.5dkfbefd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Feuphoric%2F10000010%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+        "shopName": "C.jutro【公式】楽天市場店",
+        "rank": 65,
+        "reviewCount": 5420,
+        "reviewAverage": 4.59
+      },
+      "demandReason": [
+        "楽天ランキング65位を確認しました。",
+        "有効な季節テーマ「ペット用品」に一致しています。",
+        "評価4.59、レビュー5420件を確認しました。"
+      ],
+      "demandEvidence": [
+        {
+          "type": "楽天ランキング",
+          "source": "https://hb.afl.rakuten.co.jp/hgc/g00ufre2.5dkfa742.g00ufre2.5dkfbefd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Feuphoric%2F10000010%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "checkedAt": "2026-12-29T04:34:10.166Z",
+          "detail": "ペット用品 / リアルタイムランキング 65位"
+        }
+      ],
+      "searchDemand": {
+        "monthlySearchVolume": null,
+        "status": "未取得",
+        "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
+      },
+      "relatedProducts": [
+        {
+          "id": "trend:pet-care:b4u-shop:10002773",
+          "name": "【200円OFF 29日配布 ZIPで紹介!】B4U 公式 新 キャリーケース 機内持ち込み スーツケース TSAロック フロントオープン ストッパー付き 前開き ベージュ ピンク 2泊3日 3泊4日 Sサイズ Mサイズ 20インチ 24インチ USB充電 カップホルダー 静音 軽量 大容量 RFID保護 1年保証",
+          "rank": 75
+        },
+        {
+          "id": "trend:pet-care:shaddy:10422410",
+          "name": "正規品 リファファインバブルU シャワーヘッド RS-BH-15A MTG ReFa FINE BUBBLE U ReFa リファ 頭皮 ケア マッサージ 美肌 美髪 うるおい スキンケア アトピー 節水 愛犬 ペット 止水 美容家電 バス シャワー シャワーヘッド ギフト プレゼント お祝い 贈り物 誕生日 png",
+          "rank": 174
+        }
+      ],
+      "referenceArticles": [],
+      "topReasonAnalysis": [],
+      "structurePatterns": [],
+      "comparisonAxes": [],
+      "demandScore": {
+        "components": [
+          {
+            "name": "楽天ランキング",
+            "available": true,
+            "score": 24,
+            "max": 30,
+            "reason": "楽天ランキング65位を確認しました。"
+          },
+          {
+            "name": "季節一致度",
+            "available": true,
+            "score": 14,
+            "max": 25,
+            "reason": "有効な季節テーマ「ペット用品」に一致しています。"
+          },
+          {
+            "name": "トレンド上昇",
+            "available": false,
+            "score": null,
+            "max": 20,
+            "reason": "前回比較できる順位履歴がありません。"
+          },
+          {
+            "name": "レビュー根拠",
+            "available": true,
+            "score": 14,
+            "max": 15,
+            "reason": "評価4.59、レビュー5420件を確認しました。"
+          },
+          {
+            "name": "競合記事数",
+            "available": false,
+            "score": null,
+            "max": 10,
+            "reason": "競合記事数は未確認です。"
+          }
+        ],
+        "score": 52,
+        "max": 70,
+        "normalized": 74,
+        "priority": "中",
+        "confidence": "中"
+      },
+      "experience": {
+        "type": "none",
+        "experienceId": null,
+        "checkedAt": null
+      },
+      "articlePriority": "中",
+      "confidence": "中",
+      "checkedAt": "2026-12-29T04:34:10.166Z"
+    },
+    {
+      "id": "research:2026-12-29:trend:pet-care:b4u-shop:10002773",
+      "candidateId": "trend:pet-care:b4u-shop:10002773",
+      "genre": "ペット用品",
+      "target": "犬や猫の生活用品を見直したい人",
+      "candidateType": "research",
+      "selectionStatus": "確認待ち",
+      "offer": {
+        "provider": "rakuten",
+        "name": "【200円OFF 29日配布 ZIPで紹介!】B4U 公式 新 キャリーケース 機内持ち込み スーツケース TSAロック フロントオープン ストッパー付き 前開き ベージュ ピンク 2泊3日 3泊4日 Sサイズ Mサイズ 20インチ 24インチ USB充電 カップホルダー 静音 軽量 大容量 RFID保護 1年保証",
+        "price": 9980,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00u01m2.5dkfac43.g00u01m2.5dkfb882/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fb4u-shop%2F2zk1127e%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+        "shopName": "B4U",
+        "rank": 75,
+        "reviewCount": 9783,
+        "reviewAverage": 4.48
+      },
+      "demandReason": [
+        "楽天ランキング75位を確認しました。",
+        "有効な季節テーマ「ペット用品」に一致しています。",
+        "評価4.48、レビュー9783件を確認しました。"
+      ],
+      "demandEvidence": [
+        {
+          "type": "楽天ランキング",
+          "source": "https://hb.afl.rakuten.co.jp/hgc/g00u01m2.5dkfac43.g00u01m2.5dkfb882/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fb4u-shop%2F2zk1127e%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "checkedAt": "2026-12-29T04:34:10.166Z",
+          "detail": "ペット用品 / リアルタイムランキング 75位"
+        }
+      ],
+      "searchDemand": {
+        "monthlySearchVolume": null,
+        "status": "未取得",
+        "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
+      },
+      "relatedProducts": [
+        {
+          "id": "trend:pet-care:euphoric:10000029",
+          "name": "【最大100%P還元+500円OFF】★TVメディアで紹介★正規品 スーツケース キャリーケース キャリーバッグ 機内持ち込み 1泊2日 2泊3日 3泊4日 【累計販売台数10万台突破】 軽量 旅行 出張 海外旅行 ssサイズ sサイズ Mサイズ Lサイズ【30日返品返金】12/30 0:00~12/30 23:59",
+          "rank": 65
+        },
+        {
+          "id": "trend:pet-care:shaddy:10422410",
+          "name": "正規品 リファファインバブルU シャワーヘッド RS-BH-15A MTG ReFa FINE BUBBLE U ReFa リファ 頭皮 ケア マッサージ 美肌 美髪 うるおい スキンケア アトピー 節水 愛犬 ペット 止水 美容家電 バス シャワー シャワーヘッド ギフト プレゼント お祝い 贈り物 誕生日 png",
+          "rank": 174
+        }
+      ],
+      "referenceArticles": [],
+      "topReasonAnalysis": [],
+      "structurePatterns": [],
+      "comparisonAxes": [],
+      "demandScore": {
+        "components": [
+          {
+            "name": "楽天ランキング",
+            "available": true,
+            "score": 23,
+            "max": 30,
+            "reason": "楽天ランキング75位を確認しました。"
+          },
+          {
+            "name": "季節一致度",
+            "available": true,
+            "score": 14,
+            "max": 25,
+            "reason": "有効な季節テーマ「ペット用品」に一致しています。"
+          },
+          {
+            "name": "トレンド上昇",
+            "available": false,
+            "score": null,
+            "max": 20,
+            "reason": "前回比較できる順位履歴がありません。"
+          },
+          {
+            "name": "レビュー根拠",
+            "available": true,
+            "score": 15,
+            "max": 15,
+            "reason": "評価4.48、レビュー9783件を確認しました。"
+          },
+          {
+            "name": "競合記事数",
+            "available": false,
+            "score": null,
+            "max": 10,
+            "reason": "競合記事数は未確認です。"
+          }
+        ],
+        "score": 52,
+        "max": 70,
+        "normalized": 74,
+        "priority": "中",
+        "confidence": "中"
+      },
+      "experience": {
+        "type": "none",
+        "experienceId": null,
+        "checkedAt": null
+      },
+      "articlePriority": "中",
+      "confidence": "中",
+      "checkedAt": "2026-12-29T04:34:10.166Z"
+    },
+    {
+      "id": "research:2026-12-29:trend:pet-care:shaddy:10422410",
+      "candidateId": "trend:pet-care:shaddy:10422410",
+      "genre": "ペット用品",
+      "target": "犬や猫の生活用品を見直したい人",
+      "candidateType": "research",
+      "selectionStatus": "確認待ち",
+      "offer": {
+        "provider": "rakuten",
+        "name": "正規品 リファファインバブルU シャワーヘッド RS-BH-15A MTG ReFa FINE BUBBLE U ReFa リファ 頭皮 ケア マッサージ 美肌 美髪 うるおい スキンケア アトピー 節水 愛犬 ペット 止水 美容家電 バス シャワー シャワーヘッド ギフト プレゼント お祝い 贈り物 誕生日 png",
+        "price": 30000,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00q4h82.5dkfa1da.g00q4h82.5dkfb687/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshaddy%2F001749148%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+        "shopName": "ギフトのお店 シャディ 楽天市場店",
+        "rank": 174,
+        "reviewCount": 72,
+        "reviewAverage": 4.54
+      },
+      "demandReason": [
+        "楽天ランキング174位を確認しました。",
+        "有効な季節テーマ「ペット用品」に一致しています。",
+        "評価4.54、レビュー72件を確認しました。"
+      ],
+      "demandEvidence": [
+        {
+          "type": "楽天ランキング",
+          "source": "https://hb.afl.rakuten.co.jp/hgc/g00q4h82.5dkfa1da.g00q4h82.5dkfb687/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fshaddy%2F001749148%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "checkedAt": "2026-12-29T04:34:10.166Z",
+          "detail": "ペット用品 / リアルタイムランキング 174位"
+        }
+      ],
+      "searchDemand": {
+        "monthlySearchVolume": null,
+        "status": "未取得",
+        "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
+      },
+      "relatedProducts": [
+        {
+          "id": "trend:pet-care:euphoric:10000029",
+          "name": "【最大100%P還元+500円OFF】★TVメディアで紹介★正規品 スーツケース キャリーケース キャリーバッグ 機内持ち込み 1泊2日 2泊3日 3泊4日 【累計販売台数10万台突破】 軽量 旅行 出張 海外旅行 ssサイズ sサイズ Mサイズ Lサイズ【30日返品返金】12/30 0:00~12/30 23:59",
+          "rank": 65
+        },
+        {
+          "id": "trend:pet-care:b4u-shop:10002773",
+          "name": "【200円OFF 29日配布 ZIPで紹介!】B4U 公式 新 キャリーケース 機内持ち込み スーツケース TSAロック フロントオープン ストッパー付き 前開き ベージュ ピンク 2泊3日 3泊4日 Sサイズ Mサイズ 20インチ 24インチ USB充電 カップホルダー 静音 軽量 大容量 RFID保護 1年保証",
+          "rank": 75
+        }
+      ],
+      "referenceArticles": [],
+      "topReasonAnalysis": [],
+      "structurePatterns": [],
+      "comparisonAxes": [],
+      "demandScore": {
+        "components": [
+          {
+            "name": "楽天ランキング",
+            "available": true,
+            "score": 13,
+            "max": 30,
+            "reason": "楽天ランキング174位を確認しました。"
+          },
+          {
+            "name": "季節一致度",
+            "available": true,
+            "score": 14,
+            "max": 25,
+            "reason": "有効な季節テーマ「ペット用品」に一致しています。"
+          },
+          {
+            "name": "トレンド上昇",
+            "available": false,
+            "score": null,
+            "max": 20,
+            "reason": "前回比較できる順位履歴がありません。"
+          },
+          {
+            "name": "レビュー根拠",
+            "available": true,
+            "score": 7,
+            "max": 15,
+            "reason": "評価4.54、レビュー72件を確認しました。"
+          },
+          {
+            "name": "競合記事数",
+            "available": false,
+            "score": null,
+            "max": 10,
+            "reason": "競合記事数は未確認です。"
+          }
+        ],
+        "score": 34,
+        "max": 70,
+        "normalized": 49,
+        "priority": "中",
+        "confidence": "中"
+      },
+      "experience": {
+        "type": "none",
+        "experienceId": null,
+        "checkedAt": null
+      },
+      "articlePriority": "中",
+      "confidence": "中",
+      "checkedAt": "2026-12-29T04:34:10.166Z"
+    },
+    {
+      "id": "research:2026-12-29:trend:baby-kids:e-kurashi:10048736",
+      "candidateId": "trend:baby-kids:e-kurashi:10048736",
+      "genre": "子育て・ベビー",
+      "target": "子どもの生活用品を効率よく選びたい人",
+      "candidateType": "research",
+      "selectionStatus": "確認待ち",
+      "offer": {
+        "provider": "rakuten",
+        "name": "コロ脚 中が透けない ホコリが入りにくい 壁付き チェスト スリム/ワイド 幅34/54 奥行41.5/41.7 高さ66.1/86.1/106.1cm 衣装ケース 収納ケース プラスチック 引き出し 洗面所 収納 子供部屋 クローゼット ランドリーチェスト 壁付きチェスト 日本製 【送料無料】",
+        "price": 4999,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00pui92.5dkfa7ef.g00pui92.5dkfb5dc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-kurashi%2Fs1u57%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+        "shopName": "くらしのeショップ",
+        "rank": 40,
+        "reviewCount": 7420,
+        "reviewAverage": 4.42
+      },
+      "demandReason": [
+        "楽天ランキング40位を確認しました。",
+        "有効な季節テーマ「子育て・ベビー」に一致しています。",
+        "前回比: 順位33位上昇、レビュー10件増加。",
+        "評価4.42、レビュー7420件を確認しました。"
+      ],
+      "demandEvidence": [
+        {
+          "type": "楽天ランキング",
+          "source": "https://hb.afl.rakuten.co.jp/hgc/g00pui92.5dkfa7ef.g00pui92.5dkfb5dc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-kurashi%2Fs1u57%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "checkedAt": "2026-12-29T04:34:10.166Z",
+          "detail": "子育て・ベビー / リアルタイムランキング 40位"
+        }
+      ],
+      "searchDemand": {
+        "monthlySearchVolume": null,
+        "status": "未取得",
+        "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
+      },
+      "relatedProducts": [
+        {
+          "id": "trend:baby-kids:x-plosion:10000023",
+          "name": "プロテイン WPC エクスプロージョン 3kg ミルクチョコレート味 ホエイプロテイン 3キロ 最安値 大容量 筋肉 タンパク質 高たんぱく 運動 ダイエット 置き換え 男性 女性 子供 こども",
+          "rank": 71
+        },
+        {
+          "id": "trend:baby-kids:myhome:10002175",
+          "name": "【56冠】ロフトベッド 階段 2way ベッド シングル パイプベッド ベッドフレーム システムベッド 分離 左右組み換え ハイタイプ ハイベッド 耐荷重120kg シングルベッド 木 収納 北欧風 子供部屋 省スペース コンパクト スチール",
+          "rank": 150
+        },
+        {
+          "id": "trend:baby-kids:e-kurashi:10017080",
+          "name": "ラック キッチンラック 木製棚板 5段 幅85.5/65 奥行41.5 高さ161cm ウッドシェルフ ディスプレイラック スチールラック ワイヤーラック オープンラック シェルフ 棚 収納 リビング 子供部屋 キッチン 洗面所 山善 YAMAZEN 【送料無料】",
+          "rank": 198
+        }
+      ],
+      "referenceArticles": [],
+      "topReasonAnalysis": [],
+      "structurePatterns": [],
+      "comparisonAxes": [],
+      "demandScore": {
+        "components": [
+          {
+            "name": "楽天ランキング",
+            "available": true,
+            "score": 26,
+            "max": 30,
+            "reason": "楽天ランキング40位を確認しました。"
+          },
+          {
+            "name": "季節一致度",
+            "available": true,
+            "score": 14,
+            "max": 25,
+            "reason": "有効な季節テーマ「子育て・ベビー」に一致しています。"
+          },
+          {
+            "name": "トレンド上昇",
+            "available": true,
+            "score": 20,
+            "max": 20,
+            "reason": "前回比: 順位33位上昇、レビュー10件増加。"
+          },
+          {
+            "name": "レビュー根拠",
+            "available": true,
+            "score": 15,
+            "max": 15,
+            "reason": "評価4.42、レビュー7420件を確認しました。"
+          },
+          {
+            "name": "競合記事数",
+            "available": false,
+            "score": null,
+            "max": 10,
+            "reason": "競合記事数は未確認です。"
+          }
+        ],
+        "score": 75,
+        "max": 90,
+        "normalized": 83,
+        "priority": "高",
+        "confidence": "高"
+      },
+      "experience": {
+        "type": "none",
+        "experienceId": null,
+        "checkedAt": null
+      },
+      "articlePriority": "高",
+      "confidence": "高",
+      "checkedAt": "2026-12-29T04:34:10.166Z"
+    },
+    {
+      "id": "research:2026-12-29:trend:baby-kids:x-plosion:10000023",
+      "candidateId": "trend:baby-kids:x-plosion:10000023",
+      "genre": "子育て・ベビー",
+      "target": "子どもの生活用品を効率よく選びたい人",
+      "candidateType": "research",
+      "selectionStatus": "確認待ち",
+      "offer": {
+        "provider": "rakuten",
+        "name": "プロテイン WPC エクスプロージョン 3kg ミルクチョコレート味 ホエイプロテイン 3キロ 最安値 大容量 筋肉 タンパク質 高たんぱく 運動 ダイエット 置き換え 男性 女性 子供 こども",
+        "price": 13790,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00sxk42.5dkfacca.g00sxk42.5dkfb4c0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fx-plosion%2F10000019%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+        "shopName": "X-PLOSION 公式オンラインショップ",
+        "rank": 71,
+        "reviewCount": 2482,
+        "reviewAverage": 4.44
+      },
+      "demandReason": [
+        "楽天ランキング71位を確認しました。",
+        "有効な季節テーマ「子育て・ベビー」に一致しています。",
+        "評価4.44、レビュー2482件を確認しました。"
+      ],
+      "demandEvidence": [
+        {
+          "type": "楽天ランキング",
+          "source": "https://hb.afl.rakuten.co.jp/hgc/g00sxk42.5dkfacca.g00sxk42.5dkfb4c0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fx-plosion%2F10000019%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "checkedAt": "2026-12-29T04:34:10.166Z",
+          "detail": "子育て・ベビー / リアルタイムランキング 71位"
+        }
+      ],
+      "searchDemand": {
+        "monthlySearchVolume": null,
+        "status": "未取得",
+        "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
+      },
+      "relatedProducts": [
+        {
+          "id": "trend:baby-kids:e-kurashi:10048736",
+          "name": "コロ脚 中が透けない ホコリが入りにくい 壁付き チェスト スリム/ワイド 幅34/54 奥行41.5/41.7 高さ66.1/86.1/106.1cm 衣装ケース 収納ケース プラスチック 引き出し 洗面所 収納 子供部屋 クローゼット ランドリーチェスト 壁付きチェスト 日本製 【送料無料】",
+          "rank": 40
+        },
+        {
+          "id": "trend:baby-kids:myhome:10002175",
+          "name": "【56冠】ロフトベッド 階段 2way ベッド シングル パイプベッド ベッドフレーム システムベッド 分離 左右組み換え ハイタイプ ハイベッド 耐荷重120kg シングルベッド 木 収納 北欧風 子供部屋 省スペース コンパクト スチール",
+          "rank": 150
+        },
+        {
+          "id": "trend:baby-kids:e-kurashi:10017080",
+          "name": "ラック キッチンラック 木製棚板 5段 幅85.5/65 奥行41.5 高さ161cm ウッドシェルフ ディスプレイラック スチールラック ワイヤーラック オープンラック シェルフ 棚 収納 リビング 子供部屋 キッチン 洗面所 山善 YAMAZEN 【送料無料】",
+          "rank": 198
+        }
+      ],
+      "referenceArticles": [],
+      "topReasonAnalysis": [],
+      "structurePatterns": [],
+      "comparisonAxes": [],
+      "demandScore": {
+        "components": [
+          {
+            "name": "楽天ランキング",
+            "available": true,
+            "score": 23,
+            "max": 30,
+            "reason": "楽天ランキング71位を確認しました。"
+          },
+          {
+            "name": "季節一致度",
+            "available": true,
+            "score": 14,
+            "max": 25,
+            "reason": "有効な季節テーマ「子育て・ベビー」に一致しています。"
+          },
+          {
+            "name": "トレンド上昇",
+            "available": false,
+            "score": null,
+            "max": 20,
+            "reason": "前回比較できる順位履歴がありません。"
+          },
+          {
+            "name": "レビュー根拠",
+            "available": true,
+            "score": 13,
+            "max": 15,
+            "reason": "評価4.44、レビュー2482件を確認しました。"
+          },
+          {
+            "name": "競合記事数",
+            "available": false,
+            "score": null,
+            "max": 10,
+            "reason": "競合記事数は未確認です。"
+          }
+        ],
+        "score": 50,
+        "max": 70,
+        "normalized": 71,
+        "priority": "中",
+        "confidence": "中"
+      },
+      "experience": {
+        "type": "none",
+        "experienceId": null,
+        "checkedAt": null
+      },
+      "articlePriority": "中",
+      "confidence": "中",
+      "checkedAt": "2026-12-29T04:34:10.166Z"
+    },
+    {
+      "id": "research:2026-12-29:trend:baby-kids:myhome:10002175",
+      "candidateId": "trend:baby-kids:myhome:10002175",
+      "genre": "子育て・ベビー",
+      "target": "子どもの生活用品を効率よく選びたい人",
+      "candidateType": "research",
+      "selectionStatus": "確認待ち",
+      "offer": {
+        "provider": "rakuten",
+        "name": "【56冠】ロフトベッド 階段 2way ベッド シングル パイプベッド ベッドフレーム システムベッド 分離 左右組み換え ハイタイプ ハイベッド 耐荷重120kg シングルベッド 木 収納 北欧風 子供部屋 省スペース コンパクト スチール",
+        "price": 20980,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00rrie2.5dkfad5c.g00rrie2.5dkfbc3b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmyhome%2Fwf308463%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+        "shopName": "家具・インテリア直販店MyHome",
+        "rank": 150,
+        "reviewCount": 260,
+        "reviewAverage": 4.06
+      },
+      "demandReason": [
+        "楽天ランキング150位を確認しました。",
+        "有効な季節テーマ「子育て・ベビー」に一致しています。",
+        "評価4.06、レビュー260件を確認しました。"
+      ],
+      "demandEvidence": [
+        {
+          "type": "楽天ランキング",
+          "source": "https://hb.afl.rakuten.co.jp/hgc/g00rrie2.5dkfad5c.g00rrie2.5dkfbc3b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmyhome%2Fwf308463%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "checkedAt": "2026-12-29T04:34:10.166Z",
+          "detail": "子育て・ベビー / リアルタイムランキング 150位"
+        }
+      ],
+      "searchDemand": {
+        "monthlySearchVolume": null,
+        "status": "未取得",
+        "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
+      },
+      "relatedProducts": [
+        {
+          "id": "trend:baby-kids:e-kurashi:10048736",
+          "name": "コロ脚 中が透けない ホコリが入りにくい 壁付き チェスト スリム/ワイド 幅34/54 奥行41.5/41.7 高さ66.1/86.1/106.1cm 衣装ケース 収納ケース プラスチック 引き出し 洗面所 収納 子供部屋 クローゼット ランドリーチェスト 壁付きチェスト 日本製 【送料無料】",
+          "rank": 40
+        },
+        {
+          "id": "trend:baby-kids:x-plosion:10000023",
+          "name": "プロテイン WPC エクスプロージョン 3kg ミルクチョコレート味 ホエイプロテイン 3キロ 最安値 大容量 筋肉 タンパク質 高たんぱく 運動 ダイエット 置き換え 男性 女性 子供 こども",
+          "rank": 71
+        },
+        {
+          "id": "trend:baby-kids:e-kurashi:10017080",
+          "name": "ラック キッチンラック 木製棚板 5段 幅85.5/65 奥行41.5 高さ161cm ウッドシェルフ ディスプレイラック スチールラック ワイヤーラック オープンラック シェルフ 棚 収納 リビング 子供部屋 キッチン 洗面所 山善 YAMAZEN 【送料無料】",
+          "rank": 198
+        }
+      ],
+      "referenceArticles": [],
+      "topReasonAnalysis": [],
+      "structurePatterns": [],
+      "comparisonAxes": [],
+      "demandScore": {
+        "components": [
+          {
+            "name": "楽天ランキング",
+            "available": true,
+            "score": 15,
+            "max": 30,
+            "reason": "楽天ランキング150位を確認しました。"
+          },
+          {
+            "name": "季節一致度",
+            "available": true,
+            "score": 14,
+            "max": 25,
+            "reason": "有効な季節テーマ「子育て・ベビー」に一致しています。"
+          },
+          {
+            "name": "トレンド上昇",
+            "available": false,
+            "score": null,
+            "max": 20,
+            "reason": "前回比較できる順位履歴がありません。"
+          },
+          {
+            "name": "レビュー根拠",
+            "available": true,
+            "score": 9,
+            "max": 15,
+            "reason": "評価4.06、レビュー260件を確認しました。"
+          },
+          {
+            "name": "競合記事数",
+            "available": false,
+            "score": null,
+            "max": 10,
+            "reason": "競合記事数は未確認です。"
+          }
+        ],
+        "score": 38,
+        "max": 70,
+        "normalized": 54,
+        "priority": "中",
+        "confidence": "中"
+      },
+      "experience": {
+        "type": "none",
+        "experienceId": null,
+        "checkedAt": null
+      },
+      "articlePriority": "中",
+      "confidence": "中",
+      "checkedAt": "2026-12-29T04:34:10.166Z"
+    },
+    {
+      "id": "research:2026-12-29:trend:baby-kids:e-kurashi:10017080",
+      "candidateId": "trend:baby-kids:e-kurashi:10017080",
+      "genre": "子育て・ベビー",
+      "target": "子どもの生活用品を効率よく選びたい人",
+      "candidateType": "research",
+      "selectionStatus": "確認待ち",
+      "offer": {
+        "provider": "rakuten",
+        "name": "ラック キッチンラック 木製棚板 5段 幅85.5/65 奥行41.5 高さ161cm ウッドシェルフ ディスプレイラック スチールラック ワイヤーラック オープンラック シェルフ 棚 収納 リビング 子供部屋 キッチン 洗面所 山善 YAMAZEN 【送料無料】",
+        "price": 12999,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00pui92.5dkfa7ef.g00pui92.5dkfb5dc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-kurashi%2Fqw852%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+        "shopName": "くらしのeショップ",
+        "rank": 198,
+        "reviewCount": 547,
+        "reviewAverage": 4.28
+      },
+      "demandReason": [
+        "楽天ランキング198位を確認しました。",
+        "有効な季節テーマ「子育て・ベビー」に一致しています。",
+        "評価4.28、レビュー547件を確認しました。"
+      ],
+      "demandEvidence": [
+        {
+          "type": "楽天ランキング",
+          "source": "https://hb.afl.rakuten.co.jp/hgc/g00pui92.5dkfa7ef.g00pui92.5dkfb5dc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-kurashi%2Fqw852%2F&rafcid=wsc_i_ra_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+          "checkedAt": "2026-12-29T04:34:10.166Z",
+          "detail": "子育て・ベビー / リアルタイムランキング 198位"
+        }
+      ],
+      "searchDemand": {
+        "monthlySearchVolume": null,
+        "status": "未取得",
+        "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
+      },
+      "relatedProducts": [
+        {
+          "id": "trend:baby-kids:e-kurashi:10048736",
+          "name": "コロ脚 中が透けない ホコリが入りにくい 壁付き チェスト スリム/ワイド 幅34/54 奥行41.5/41.7 高さ66.1/86.1/106.1cm 衣装ケース 収納ケース プラスチック 引き出し 洗面所 収納 子供部屋 クローゼット ランドリーチェスト 壁付きチェスト 日本製 【送料無料】",
+          "rank": 40
+        },
+        {
+          "id": "trend:baby-kids:x-plosion:10000023",
+          "name": "プロテイン WPC エクスプロージョン 3kg ミルクチョコレート味 ホエイプロテイン 3キロ 最安値 大容量 筋肉 タンパク質 高たんぱく 運動 ダイエット 置き換え 男性 女性 子供 こども",
+          "rank": 71
+        },
+        {
+          "id": "trend:baby-kids:myhome:10002175",
+          "name": "【56冠】ロフトベッド 階段 2way ベッド シングル パイプベッド ベッドフレーム システムベッド 分離 左右組み換え ハイタイプ ハイベッド 耐荷重120kg シングルベッド 木 収納 北欧風 子供部屋 省スペース コンパクト スチール",
+          "rank": 150
+        }
+      ],
+      "referenceArticles": [],
+      "topReasonAnalysis": [],
+      "structurePatterns": [],
+      "comparisonAxes": [],
+      "demandScore": {
+        "components": [
+          {
+            "name": "楽天ランキング",
+            "available": true,
+            "score": 10,
+            "max": 30,
+            "reason": "楽天ランキング198位を確認しました。"
+          },
+          {
+            "name": "季節一致度",
+            "available": true,
+            "score": 14,
+            "max": 25,
+            "reason": "有効な季節テーマ「子育て・ベビー」に一致しています。"
+          },
+          {
+            "name": "トレンド上昇",
+            "available": false,
+            "score": null,
+            "max": 20,
+            "reason": "前回比較できる順位履歴がありません。"
+          },
+          {
+            "name": "レビュー根拠",
+            "available": true,
+            "score": 10,
+            "max": 15,
+            "reason": "評価4.28、レビュー547件を確認しました。"
+          },
+          {
+            "name": "競合記事数",
+            "available": false,
+            "score": null,
+            "max": 10,
+            "reason": "競合記事数は未確認です。"
+          }
+        ],
+        "score": 34,
+        "max": 70,
+        "normalized": 49,
+        "priority": "中",
+        "confidence": "中"
+      },
+      "experience": {
+        "type": "none",
+        "experienceId": null,
+        "checkedAt": null
+      },
+      "articlePriority": "中",
+      "confidence": "中",
+      "checkedAt": "2026-12-29T04:34:10.166Z"
+    },
+    {
+      "id": "research:2026-12-29:cicibella-4way-handy-fan-pro",
+      "candidateId": "cicibella-4way-handy-fan-pro",
+      "genre": "夏の暮らし",
+      "target": "通勤・買い物・屋外イベントで持ち運べる暑さ対策を探している人",
+      "candidateType": "ready",
+      "selectionStatus": "採用済み",
+      "offer": {
+        "provider": "rakuten",
+        "name": "CICIBELLA 4way 冷却ハンディファンPRO",
+        "price": 2780,
+        "url": "https://hb.afl.rakuten.co.jp/hgc/g00sa332.5dkfaffc.g00sa332.5dkfb63a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcicib%2Fe1-2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcicib%2Fi%2F10003314%2F&rafcid=wsc_i_is_4983bc6c-1131-4fb7-83e5-3dab8e588d76",
+        "shopName": "CICI BELLA",
+        "rank": null,
+        "reviewCount": null,
+        "reviewAverage": null
+      },
+      "demandReason": [
+        "有効な季節テーマ「夏の暑さ対策」に一致しています。",
+        "手動確認で競合記事0件として確認しました。"
+      ],
+      "demandEvidence": [
+        {
+          "type": "参考記事メタデータ",
+          "source": "https://360life.shinyusha.co.jp/articles/-/6667",
+          "checkedAt": "2026-07-28",
+          "detail": "360LiFE: 2026年 ハンディファンのおすすめランキング21選。冷却プレート付きなど多様なタイプの人気製品を比較"
+        },
+        {
+          "type": "参考記事メタデータ",
+          "source": "https://my-best.com/2226",
+          "checkedAt": "2026-07-28",
+          "detail": "mybest: 徹底比較 ハンディファン・ハンディ扇風機のおすすめ人気ランキング"
+        }
+      ],
+      "searchDemand": {
+        "monthlySearchVolume": null,
+        "status": "未取得",
+        "reason": "正確な検索数を取得するAPIを設定していないため、推測値は表示しません。"
+      },
+      "relatedProducts": [],
+      "referenceArticles": [
+        {
+          "url": "https://360life.shinyusha.co.jp/articles/-/6667",
+          "title": "2026年 ハンディファンのおすすめランキング21選。冷却プレート付きなど多様なタイプの人気製品を比較",
+          "publisher": "360LiFE",
+          "checkedAt": "2026-07-28",
+          "whyLikelyTop": "比較対象をタイプ別に分け、測定方法と比較項目を明示しているため、購入判断に必要な情報を探しやすい構成と分析する。",
+          "structurePatterns": [
+            "用途別の悩みを導入で整理する",
+            "選び方と比較軸を先に示す",
+            "タイプ別に候補を分ける",
+            "購入前の確認事項で締める"
+          ],
+          "comparisonAxes": [
+            "風量",
+            "静音性",
+            "冷却プレートの有無",
+            "持ち運びやすさ",
+            "連続使用時間"
+          ]
+        },
+        {
+          "url": "https://my-best.com/2226",
+          "title": "徹底比較 ハンディファン・ハンディ扇風機のおすすめ人気ランキング",
+          "publisher": "mybest",
+          "checkedAt": "2026-07-28",
+          "whyLikelyTop": "利用場面に対応する比較軸を複数示し、候補を同じ観点で見比べられる情報設計と分析する。",
+          "structurePatterns": [
+            "用途別の悩みを導入で整理する",
+            "選び方と比較軸を先に示す",
+            "購入前の確認事項で締める"
+          ],
+          "comparisonAxes": [
+            "風量",
+            "バッテリーの持ち",
+            "持ち運びやすさ",
+            "静かさ"
+          ]
+        }
+      ],
+      "topReasonAnalysis": [
+        "比較対象をタイプ別に分け、測定方法と比較項目を明示しているため、購入判断に必要な情報を探しやすい構成と分析する。",
+        "利用場面に対応する比較軸を複数示し、候補を同じ観点で見比べられる情報設計と分析する。"
+      ],
+      "structurePatterns": [
+        "用途別の悩みを導入で整理する",
+        "選び方と比較軸を先に示す",
+        "タイプ別に候補を分ける",
+        "購入前の確認事項で締める"
+      ],
+      "comparisonAxes": [
+        "風量",
+        "静音性",
+        "冷却プレートの有無",
+        "持ち運びやすさ",
+        "連続使用時間",
+        "バッテリーの持ち",
+        "静かさ"
+      ],
+      "demandScore": {
+        "components": [
+          {
+            "name": "楽天ランキング",
+            "available": false,
+            "score": null,
+            "max": 30,
+            "reason": "ランキング順位を取得できません。"
+          },
+          {
+            "name": "季節一致度",
+            "available": true,
+            "score": 20,
+            "max": 25,
+            "reason": "有効な季節テーマ「夏の暑さ対策」に一致しています。"
+          },
+          {
+            "name": "トレンド上昇",
+            "available": false,
+            "score": null,
+            "max": 20,
+            "reason": "前回比較できる順位履歴がありません。"
+          },
+          {
+            "name": "レビュー根拠",
+            "available": false,
+            "score": null,
+            "max": 15,
+            "reason": "レビュー件数を取得できません。"
+          },
+          {
+            "name": "競合記事数",
+            "available": true,
+            "score": 10,
+            "max": 10,
+            "reason": "手動確認で競合記事0件として確認しました。"
+          }
+        ],
+        "score": 30,
+        "max": 35,
+        "normalized": 86,
+        "priority": "高",
+        "confidence": "中"
+      },
+      "experience": {
+        "type": "none",
+        "experienceId": null,
+        "checkedAt": null
+      },
+      "articlePriority": "高",
+      "confidence": "中",
+      "checkedAt": "2026-12-29T04:34:10.166Z"
+    }
+  ]
+}
